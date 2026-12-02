@@ -295,8 +295,15 @@ section{position:relative}
   document.fonts.ready.then(function () {
     if (!RM) {
       document.querySelectorAll('[data-split]').forEach(function (el) {
-        var s = new SplitText(el, { type: 'words', aria: 'auto' });
-        gsap.from(s.words, {
+        // Separación propia en palabras: conserva los espacios en cualquier navegador
+        var txt = el.textContent.replace(/\s+/g, ' ').trim(), words = [];
+        el.setAttribute('aria-label', txt); el.textContent = '';
+        txt.split(' ').forEach(function (w, i) {
+          if (i) el.appendChild(document.createTextNode(' '));
+          var sp = document.createElement('span'); sp.className = 'sw'; sp.setAttribute('aria-hidden', 'true');
+          sp.style.display = 'inline-block'; sp.textContent = w; el.appendChild(sp); words.push(sp);
+        });
+        gsap.from(words, {
           opacity: 0, filter: 'blur(10px)', yPercent: 35, stagger: 0.055, duration: 0.95, ease: 'power3.out',
           scrollTrigger: { trigger: el, start: 'top 86%' }
         });
