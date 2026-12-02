@@ -4,7 +4,7 @@
 <meta name="description" content="Así se vería la nueva web de Escribanía Paurici &amp; Romero Pierri, en computadora y en celular.">
 <meta property="og:title" content="Tu web nueva, Escribanía Paurici &amp; Romero Pierri"><meta property="og:description" content="Mirala en computadora y en celular. Se recorre sola.">
 <meta name="robots" content="noindex">
-<style>@font-face{font-family:"Fraunces";src:url("https://cdn.jsdelivr.net/npm/@fontsource-variable/fraunces@5.3.0/files/fraunces-latin-full-normal.woff2") format("woff2");font-weight:100 900}@font-face{font-family:"Instrument Sans";src:url("https://cdn.jsdelivr.net/npm/@fontsource-variable/instrument-sans@5.3.0/files/instrument-sans-latin-wght-normal.woff2") format("woff2");font-weight:400 700}
+<style>@font-face{font-family:"Fraunces";src:url("fraunces.woff2") format("woff2");font-weight:100 900}@font-face{font-family:"Instrument Sans";src:url("instrument-sans.woff2") format("woff2");font-weight:400 700}
 :root{--tint:#0E3B5C;--tint2:#C29B5A}
 
 :root{--bg:#0E1013;--ink:#EEF0F2;--muted:#9BA3AD;--line:rgba(238,240,242,.12)}
@@ -112,8 +112,6 @@ footer{padding:0 0 40px;color:var(--muted);font-size:.85rem}
   document.querySelectorAll('[data-v]').forEach(function(b){ b.addEventListener('click', function(){ show(b.dataset.v); }); });
   window.addEventListener('resize', fit);
   show(small() ? 'phone' : 'both');
-  function again(){ if (frames.some(function(f){ return !f.src; })) show(stage.dataset.view === 'phone' && !small() ? 'both' : stage.dataset.view); }
-  window.addEventListener('load', again); document.addEventListener('visibilitychange', again); setTimeout(again, 1200);
   // barras de velocidad
   var io = new IntersectionObserver(function(es){ es.forEach(function(en){ if (en.isIntersecting) { en.target.querySelectorAll('b[data-w]').forEach(function(b, i){ setTimeout(function(){ b.style.width = b.dataset.w + '%'; }, i * 500); }); io.disconnect(); } }); }, { threshold: .4 });
   io.observe(document.querySelector('.bars'));
