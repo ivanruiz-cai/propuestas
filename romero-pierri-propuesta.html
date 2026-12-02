@@ -112,6 +112,8 @@ footer{padding:0 0 40px;color:var(--muted);font-size:.85rem}
   document.querySelectorAll('[data-v]').forEach(function(b){ b.addEventListener('click', function(){ show(b.dataset.v); }); });
   window.addEventListener('resize', fit);
   show(small() ? 'phone' : 'both');
+  function again(){ if (frames.some(function(f){ return !f.src; })) show(stage.dataset.view === 'phone' && !small() ? 'both' : stage.dataset.view); }
+  window.addEventListener('load', again); document.addEventListener('visibilitychange', again); setTimeout(again, 1200);
   // barras de velocidad
   var io = new IntersectionObserver(function(es){ es.forEach(function(en){ if (en.isIntersecting) { en.target.querySelectorAll('b[data-w]').forEach(function(b, i){ setTimeout(function(){ b.style.width = b.dataset.w + '%'; }, i * 500); }); io.disconnect(); } }); }, { threshold: .4 });
   io.observe(document.querySelector('.bars'));
