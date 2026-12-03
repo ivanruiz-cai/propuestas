@@ -41,7 +41,7 @@ def main():
             cel_antes_s=am.get("s"), cel_antes_nota=am.get("nota"), compu_antes_s=ad.get("s"), compu_antes_nota=ad.get("nota"),
             web_nueva=BASE + s + "/" if hecha else "", propuesta=prop,
             cel_despues_s=nm.get("s"), compu_despues_s=nd.get("s"),
-            estado_web=("Lista para enviar" if msg else "Midiendo" if hecha else "Por hacer"),
+            estado_web=("Publicada" if msg else "Midiendo" if hecha else "Por hacer"),
             nota_web=L.get("motivo", ""), mensaje=msg, link_whatsapp=link, lote=lote))
     (ROOT / "salida").mkdir(exist_ok=True)
     (ROOT / "salida/leads.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
