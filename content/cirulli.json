@@ -1,0 +1,22 @@
+{"slug":"cirulli","name":"Escribanía Cirulli","brand":"Escribanía Cirulli","registro":"175","barrio":"Villa Urquiza",
+"desc":"Escribanía en Villa Urquiza, Registro 175: sucesiones, compraventas, poderes y certificación de firmas. Turnos y consultas por WhatsApp.",
+"h1":["Sucesiones claras,","desde Villa Urquiza."],
+"lead":"Sucesiones, compraventas, poderes y sociedades en Villa Urquiza. Te escuchamos, te explicamos las alternativas y coordinamos el turno.",
+"street":"Av. Triunvirato 3892, 2.º piso, of. 1","addr_lines":["Av. Triunvirato 3892, 2.º piso,","oficina 1 · Villa Urquiza"],"email":"escribaniacirulli@gmail.com",
+"instagram":"https://www.instagram.com/escribaniacirulli","instagram_show":"@escribaniacirulli",
+"wa":"5491158213610","phones":[],"hours":[["Lunes a viernes","11 a 17 h"]],
+"facts":[["Registro notarial","N.º 175"],["Dirección","Av. Triunvirato 3892"],["Horario","Lunes a viernes, 11 a 17"],["WhatsApp","11 5821-3610"]],
+"groups":[
+ ["Familia y sucesiones",["Sucesiones","Donaciones","Testamentos","Particiones y adjudicaciones","Planificación familiar"]],
+ ["Inmuebles",["Compraventas","Hipotecas","Estudio de títulos"]],
+ ["Poderes y certificaciones",["Poderes generales, especiales y bancarios","Autorizaciones de viaje para menores","Certificación de firmas y copias","Actas de constatación","Protocolizaciones"]],
+ ["Empresas y contratos",["Constitución y reforma de sociedades","Actas de sociedades","Contratos privados"]]],
+"chips":["Sucesión","Compraventa","Poder","Viaje","Firma","Sociedad"],
+"tram_h2":"Lo que resolvemos en la escribanía","tram_lead":"Buscá tu trámite y pedí turno o consultalo por WhatsApp.",
+"process":{"kicker":"Sucesiones","nav":"Sucesiones","h2":"Así empieza una sucesión con nosotros","steps":[
+ {"h":"Nos contás tu caso","p":"Por WhatsApp, en pocas líneas: tu situación familiar y los bienes.","note":"Consulta inicial"},
+ {"h":"Te decimos qué juntar","p":"Documentación, requisitos y alternativas, explicados con claridad.","note":"Documentación lista"},
+ {"h":"Coordinamos con todos","p":"Los actos notariales, junto con los demás profesionales que intervienen.","note":"Actos coordinados"},
+ {"h":"Te acompañamos al final","p":"Turno acordado y seguimiento del trámite hasta completarlo.","note":"Trámite completo"}],
+ "paper":["CAUSANTE","HEREDEROS","BIENES","ADJUDICACIÓN","FIRMA"]},
+"ext":null,"contact_h2":"Contanos qué necesitás resolver","theme":"","lote":"2026-12-03"}
