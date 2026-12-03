@@ -1,0 +1,24 @@
+{
+ "slug": "reinke",
+ "nombre": "Reinke Abogados",
+ "barrio": "",
+ "web": "https://www.reinkeabogados.com.ar/",
+ "whatsapp": "5491140452782",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "reinkeabogados.com.ar",
+ "antes": {
+  "mob": {
+   "s": 26.0,
+   "nota": 60,
+   "cls": 0.001
+  },
+  "desk": {
+   "s": 3.7,
+   "nota": 56,
+   "cls": 0.717
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 26.0 s, nota 60"
+}

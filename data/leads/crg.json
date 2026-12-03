@@ -1,0 +1,10 @@
+{
+ "slug": "crg",
+ "nombre": "CRG Abogados",
+ "barrio": "",
+ "web": "https://www.crgabogados.com.ar/",
+ "whatsapp": "",
+ "rubro": "abogados",
+ "estado": "sin_web",
+ "motivo": "La web no abre: HTTPError"
+}

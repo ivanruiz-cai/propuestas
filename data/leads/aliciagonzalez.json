@@ -1,0 +1,24 @@
+{
+ "slug": "aliciagonzalez",
+ "nombre": "Dra. Alicia González",
+ "barrio": "",
+ "web": "https://aliciagonzalez.com.ar/",
+ "whatsapp": "5492233549075",
+ "rubro": "abogados",
+ "estado": "descartado",
+ "host": "aliciagonzalez.com.ar",
+ "antes": {
+  "mob": {
+   "s": 2.1,
+   "nota": 97,
+   "cls": 0.0
+  },
+  "desk": {
+   "s": 0.8,
+   "nota": 99,
+   "cls": 0.04
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Web rápida (celular 2.1 s, nota 97)"
+}

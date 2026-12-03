@@ -1,0 +1,24 @@
+{
+ "slug": "previsional",
+ "nombre": "Estudio Previsional Jurídico",
+ "barrio": "",
+ "web": "https://estudioprevisionaljuridico.com.ar/",
+ "whatsapp": "5493519089090",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "estudioprevisionaljuridico.com.ar",
+ "antes": {
+  "mob": {
+   "s": 11.0,
+   "nota": 59,
+   "cls": 0.007
+  },
+  "desk": {
+   "s": 1.9,
+   "nota": 87,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 11.0 s, nota 59"
+}

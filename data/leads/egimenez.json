@@ -1,0 +1,24 @@
+{
+ "slug": "egimenez",
+ "nombre": "Estudio Jurídico Giménez",
+ "barrio": "",
+ "web": "https://www.e-gimenez.com/",
+ "whatsapp": "5492213511610",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "e-gimenez.com",
+ "antes": {
+  "mob": {
+   "s": 5.3,
+   "nota": 76,
+   "cls": 0.002
+  },
+  "desk": {
+   "s": 1.2,
+   "nota": 97,
+   "cls": 0.004
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 5.3 s, nota 76"
+}

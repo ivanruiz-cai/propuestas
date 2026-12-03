@@ -1,0 +1,24 @@
+{
+ "slug": "castroabog",
+ "nombre": "Castro Abogados",
+ "barrio": "",
+ "web": "https://www.castro-abogados.com.ar/",
+ "whatsapp": "5491169320362",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "castro-abogados.com.ar",
+ "antes": {
+  "mob": {
+   "s": 10.8,
+   "nota": 61,
+   "cls": 0.026
+  },
+  "desk": {
+   "s": 1.8,
+   "nota": 85,
+   "cls": 0.019
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 10.8 s, nota 61"
+}

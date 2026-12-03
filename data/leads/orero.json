@@ -1,0 +1,24 @@
+{
+ "slug": "orero",
+ "nombre": "Estudio Jurídico Orero",
+ "barrio": "",
+ "web": "http://estudioorero.com.ar/",
+ "whatsapp": "5491122543499",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "estudioorero.com.ar",
+ "antes": {
+  "mob": {
+   "s": 7.3,
+   "nota": 70,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.9,
+   "nota": 97,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 7.3 s, nota 70"
+}

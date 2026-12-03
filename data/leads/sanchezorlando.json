@@ -1,0 +1,24 @@
+{
+ "slug": "sanchezorlando",
+ "nombre": "Estudio Sánchez Orlando",
+ "barrio": "",
+ "web": "https://estudiosanchezorlando.com.ar/",
+ "whatsapp": "5491135219116",
+ "rubro": "abogados",
+ "estado": "descartado",
+ "host": "estudiosanchezorlando.com.ar",
+ "antes": {
+  "mob": {
+   "s": 1.6,
+   "nota": 86,
+   "cls": 0.086
+  },
+  "desk": {
+   "s": 0.7,
+   "nota": 90,
+   "cls": 0.006
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Web rápida (celular 1.6 s, nota 86)"
+}

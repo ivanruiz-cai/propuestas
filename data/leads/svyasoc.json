@@ -1,0 +1,24 @@
+{
+ "slug": "svyasoc",
+ "nombre": "Salisky, Vaena & Asoc.",
+ "barrio": "Belgrano",
+ "web": "https://svyasociados.com.ar/",
+ "whatsapp": "5491124538863",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "svyasociados.com.ar",
+ "antes": {
+  "mob": {
+   "s": 15.2,
+   "nota": 60,
+   "cls": 0
+  },
+  "desk": {
+   "s": 2.5,
+   "nota": 81,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 15.2 s, nota 60"
+}

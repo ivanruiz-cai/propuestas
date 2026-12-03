@@ -1,0 +1,24 @@
+{
+ "slug": "bfg",
+ "nombre": "Estudio BFG",
+ "barrio": "",
+ "web": "https://estudiobfg.com.ar/",
+ "whatsapp": "",
+ "rubro": "abogados",
+ "estado": "descartado",
+ "host": "estudiobfg.com.ar",
+ "antes": {
+  "mob": {
+   "s": 9.3,
+   "nota": 70,
+   "cls": 0.017
+  },
+  "desk": {
+   "s": 1.6,
+   "nota": 93,
+   "cls": 0.0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}
