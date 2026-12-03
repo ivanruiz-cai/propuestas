@@ -1,0 +1,23 @@
+{
+ "slug": "dagostino",
+ "nombre": "Escribanía D'Agostino",
+ "barrio": "Núñez",
+ "web": "https://estudiokrell.blogspot.com/",
+ "whatsapp": "5491147016098",
+ "estado": "califica",
+ "host": "estudiokrell.blogspot.com",
+ "antes": {
+  "mob": {
+   "s": 8.1,
+   "nota": 74,
+   "cls": 0.0
+  },
+  "desk": {
+   "s": 0.8,
+   "nota": 99,
+   "cls": 0.0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 8.1 s, nota 74"
+}

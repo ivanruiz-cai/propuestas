@@ -1,0 +1,23 @@
+{
+ "slug": "crespo",
+ "nombre": "Escribanía Crespo",
+ "barrio": "Palermo",
+ "web": "https://escribaniacrespo.com.ar/",
+ "whatsapp": "",
+ "estado": "descartado",
+ "host": "escribaniacrespo.com.ar",
+ "antes": {
+  "mob": {
+   "s": 8.0,
+   "nota": 57,
+   "cls": 0.132
+  },
+  "desk": {
+   "s": 1.6,
+   "nota": 85,
+   "cls": 0.094
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

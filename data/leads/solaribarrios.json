@@ -1,0 +1,9 @@
+{
+ "slug": "solaribarrios",
+ "nombre": "Escribanía Solari Barrios",
+ "barrio": "Belgrano",
+ "web": "https://www.escribaniasolaribarrios.com.ar/",
+ "whatsapp": "",
+ "estado": "sin_web",
+ "motivo": "La web no abre: URLError"
+}

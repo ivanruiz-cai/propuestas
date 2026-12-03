@@ -1,0 +1,23 @@
+{
+ "slug": "serebrisky",
+ "nombre": "Escribanía Serebrisky",
+ "barrio": "Belgrano",
+ "web": "https://www.escribaniaserebrisky.com/",
+ "whatsapp": "",
+ "estado": "descartado",
+ "host": "escribaniaserebrisky.com",
+ "antes": {
+  "mob": {
+   "s": 2.4,
+   "nota": 97,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.7,
+   "nota": 100,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

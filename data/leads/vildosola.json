@@ -1,0 +1,23 @@
+{
+ "slug": "vildosola",
+ "nombre": "Escribanía Vildósola",
+ "barrio": "Palermo",
+ "web": "https://www.escribaniavildosola.com.ar/",
+ "whatsapp": "5491160205089",
+ "estado": "descartado",
+ "host": "escribaniavildosola.com.ar",
+ "antes": {
+  "mob": {
+   "s": 0.8,
+   "nota": 99,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.2,
+   "nota": 100,
+   "cls": 0.01
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Web rápida (celular 0.8 s, nota 99)"
+}

@@ -1,0 +1,9 @@
+{
+ "slug": "bruh",
+ "nombre": "Escribanía Bruh",
+ "barrio": "Belgrano",
+ "web": "https://www.escribaniaramosmejia.com.ar/",
+ "whatsapp": "",
+ "estado": "sin_web",
+ "motivo": "La web no abre: URLError"
+}

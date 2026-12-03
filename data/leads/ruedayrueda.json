@@ -1,0 +1,23 @@
+{
+ "slug": "ruedayrueda",
+ "nombre": "Escribanía Rueda & Rueda",
+ "barrio": "Palermo",
+ "web": "https://ruedayrueda.com.ar/",
+ "whatsapp": "5491165664589",
+ "estado": "descartado",
+ "host": "ruedayrueda.com.ar",
+ "antes": {
+  "mob": {
+   "s": 0.9,
+   "nota": 96,
+   "cls": 0.054
+  },
+  "desk": {
+   "s": 0.3,
+   "nota": 98,
+   "cls": 0.067
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Web rápida (celular 0.9 s, nota 96)"
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "canzani",
+ "nombre": "Escribanía C.C.",
+ "barrio": "Núñez",
+ "web": "https://escribaniacanzani.com/",
+ "whatsapp": "",
+ "estado": "descartado",
+ "host": "escribaniacanzani.com",
+ "antes": {
+  "mob": {
+   "s": 1.5,
+   "nota": 100,
+   "cls": 0.0
+  },
+  "desk": {
+   "s": 0.4,
+   "nota": 100,
+   "cls": 0.001
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

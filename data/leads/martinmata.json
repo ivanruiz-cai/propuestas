@@ -1,0 +1,23 @@
+{
+ "slug": "martinmata",
+ "nombre": "Escribanía Verónica Martín y Mata",
+ "barrio": "Belgrano",
+ "web": "https://www.escribaniavmartinmata.com.ar/",
+ "whatsapp": "5491149801266",
+ "estado": "descartado",
+ "host": "escribaniavmartinmata.com.ar",
+ "antes": {
+  "mob": {
+   "s": 2.0,
+   "nota": 93,
+   "cls": 0.035
+  },
+  "desk": {
+   "s": 1.9,
+   "nota": 88,
+   "cls": 0.004
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Web rápida (celular 2.0 s, nota 93)"
+}

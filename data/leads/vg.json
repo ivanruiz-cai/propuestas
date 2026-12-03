@@ -1,0 +1,23 @@
+{
+ "slug": "vg",
+ "nombre": "VG Escribanía",
+ "barrio": "Palermo",
+ "web": "https://vgescribania.com.ar/",
+ "whatsapp": "",
+ "estado": "descartado",
+ "host": "vgescribania.com.ar",
+ "antes": {
+  "mob": {
+   "s": 12.8,
+   "nota": 39,
+   "cls": 0.93
+  },
+  "desk": {
+   "s": 2.3,
+   "nota": 61,
+   "cls": 0.763
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "galdismith",
+ "nombre": "Escribanía Galdi & Smith",
+ "barrio": "Núñez",
+ "web": "https://www.escribaniasmith.com.ar/",
+ "whatsapp": "",
+ "estado": "descartado",
+ "host": "escribaniasmith.com.ar",
+ "antes": {
+  "mob": {
+   "s": 7.3,
+   "nota": 63,
+   "cls": 0
+  },
+  "desk": {
+   "s": 1.0,
+   "nota": 91,
+   "cls": 0.0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

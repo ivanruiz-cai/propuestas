@@ -1,0 +1,23 @@
+{
+ "slug": "bmg",
+ "nombre": "Escribanía Berro Madero & Guerrero",
+ "barrio": "Belgrano",
+ "web": "https://www.escribaniabmg.com.ar/",
+ "whatsapp": "",
+ "estado": "descartado",
+ "host": "escribaniabmg.com.ar",
+ "antes": {
+  "mob": {
+   "s": 8.3,
+   "nota": 65,
+   "cls": 0.002
+  },
+  "desk": {
+   "s": 1.8,
+   "nota": 87,
+   "cls": 0.005
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "copesscarano",
+ "nombre": "Escribanía Victoria Copes Scarano",
+ "barrio": "Palermo",
+ "web": "https://www.escribaniavictoriacopesscarano.com/",
+ "whatsapp": "5491124851951",
+ "estado": "descartado",
+ "host": "escribaniavictoriacopesscarano.com",
+ "antes": {
+  "mob": {
+   "s": 2.8,
+   "nota": 94,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.7,
+   "nota": 99,
+   "cls": 0.001
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Web rápida (celular 2.8 s, nota 94)"
+}

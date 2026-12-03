@@ -1,0 +1,23 @@
+{
+ "slug": "manganaro",
+ "nombre": "Escribanía Manganaro",
+ "barrio": "Palermo",
+ "web": "https://escribania.ar/",
+ "whatsapp": "",
+ "estado": "descartado",
+ "host": "escribania.ar",
+ "antes": {
+  "mob": {
+   "s": 2.0,
+   "nota": 98,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.6,
+   "nota": 100,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

@@ -1,0 +1,23 @@
+{
+ "slug": "caballero",
+ "nombre": "Caballero Escribanos",
+ "barrio": "Núñez",
+ "web": "https://www.caballeroescribanos.com/",
+ "whatsapp": "",
+ "estado": "descartado",
+ "host": "caballeroescribanos.com",
+ "antes": {
+  "mob": {
+   "s": 2.8,
+   "nota": 89,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.7,
+   "nota": 100,
+   "cls": 0.022
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

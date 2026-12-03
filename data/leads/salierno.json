@@ -1,0 +1,23 @@
+{
+ "slug": "salierno",
+ "nombre": "Escribanía Salierno",
+ "barrio": "Núñez",
+ "web": "https://escribaniasalierno.com.ar/",
+ "whatsapp": "5491125371585",
+ "estado": "descartado",
+ "host": "escribaniasalierno.com.ar",
+ "antes": {
+  "mob": {
+   "s": 1.5,
+   "nota": 97,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.6,
+   "nota": 97,
+   "cls": 0.062
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Web rápida (celular 1.5 s, nota 97)"
+}

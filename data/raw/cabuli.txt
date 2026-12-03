@@ -1,0 +1,8 @@
+WEB: http://www.ecabuli.com.ar/blog/
+WHATSAPP: 
+CORREOS: 
+INSTAGRAM: 
+TELÉFONOS: 
+
+=== http://www.ecabuli.com.ar/blog/ () ===
+Parece que tu instalación de PHP no cuenta con la extensión de MySQL, necesaria para hacer funcionar WordPress.

@@ -1,0 +1,23 @@
+{
+ "slug": "putignano",
+ "nombre": "Escribanía Virginia Putignano",
+ "barrio": "Palermo",
+ "web": "https://escribaniavp.com/",
+ "whatsapp": "5491135676597",
+ "estado": "califica",
+ "host": "escribaniavp.com",
+ "antes": {
+  "mob": {
+   "s": 12.3,
+   "nota": 60,
+   "cls": 0.002
+  },
+  "desk": {
+   "s": 1.3,
+   "nota": 89,
+   "cls": 0.0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 12.3 s, nota 60"
+}

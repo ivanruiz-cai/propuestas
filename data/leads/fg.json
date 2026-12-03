@@ -1,0 +1,23 @@
+{
+ "slug": "fg",
+ "nombre": "Escribanía FG",
+ "barrio": "Belgrano",
+ "web": "https://escribaniafg.com/",
+ "whatsapp": "",
+ "estado": "descartado",
+ "host": "escribaniafg.com",
+ "antes": {
+  "mob": {
+   "s": 5.2,
+   "nota": 79,
+   "cls": 0
+  },
+  "desk": {
+   "s": 1.2,
+   "nota": 97,
+   "cls": 0.0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

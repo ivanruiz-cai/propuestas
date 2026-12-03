@@ -1,0 +1,23 @@
+{
+ "slug": "cerianileyria",
+ "nombre": "Escribanía Ceriani, Leyria & Novaro",
+ "barrio": "Belgrano",
+ "web": "https://cerianicernadasleyrianovaro.com/",
+ "whatsapp": "",
+ "estado": "descartado",
+ "host": "cerianicernadasleyrianovaro.com",
+ "antes": {
+  "mob": {
+   "s": 1.5,
+   "nota": 84,
+   "cls": 0.296
+  },
+  "desk": {
+   "s": 0.4,
+   "nota": 95,
+   "cls": 0.127
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

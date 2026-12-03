@@ -1,0 +1,23 @@
+{
+ "slug": "grillo",
+ "nombre": "Escribanía Grillo",
+ "barrio": "Villa Urquiza",
+ "web": "https://escribaniagrillo.com/",
+ "whatsapp": "5491160445897",
+ "estado": "descartado",
+ "host": "escribaniagrillo.com",
+ "antes": {
+  "mob": {
+   "s": 2.5,
+   "nota": 97,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.7,
+   "nota": 100,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Web rápida (celular 2.5 s, nota 97)"
+}
