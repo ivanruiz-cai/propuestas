@@ -3,7 +3,7 @@ on:
   schedule:
     - cron: "0 2 * * *"   # 23:00 en Argentina
   push:
-    paths: ["data/cola.json"]
+    paths: ["data/cola.json", "fabrica/calificar.py"]
   workflow_dispatch:
 permissions:
   contents: write

@@ -84,12 +84,14 @@ def uno(c):
     f = ROOT / "data/leads" / f"{slug}.json"
     L = json.loads(f.read_text(encoding="utf-8")) if f.exists() else dict(slug=slug, nombre=c["nombre"], barrio=c.get("barrio", ""), web=c["web"], whatsapp=c.get("whatsapp", ""), estado="pendiente")
     raw = ROOT / "data/raw" / f"{slug}.txt"
+    raw.parent.mkdir(parents=True, exist_ok=True)
     try:
         final, nums, text = leer(c["web"])
         raw.write_text(text, encoding="utf-8")
         L["host"] = urllib.parse.urlparse(final).netloc.replace("www.", "")
         if not L.get("whatsapp") and nums: L["whatsapp"] = norm_ar(nums[0])
     except Exception as e:
+        print(slug, "no se pudo leer:", repr(e)[:200])
         if L.get("estado") == "pendiente":
             L.update(estado="sin_web", motivo=f"La web no abre: {type(e).__name__}")
         f.write_text(json.dumps(L, ensure_ascii=False, indent=1), encoding="utf-8")
