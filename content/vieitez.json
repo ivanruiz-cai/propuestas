@@ -1,0 +1,126 @@
+{
+ "slug": "vieitez",
+ "rubro": "abogados",
+ "name": "Gabriela Vieitez",
+ "brand": "Dra. Gabriela Vieitez",
+ "registro": "",
+ "barrio": "Belgrano R",
+ "kicker_hero": "Abogada de sucesiones · Belgrano R",
+ "desc": "Dra. Gabriela Vieitez, Sucre 3730, Belgrano R: sucesiones en CABA y Provincia, herencias con inmuebles y regularización para vender.",
+ "h1": [
+  "Sucesiones claras,",
+  "desde Belgrano R."
+ ],
+ "lead": "Sucesiones en CABA y Provincia, con presupuesto escrito y seguimiento semanal por WhatsApp. Abogada y martillera pública, en Belgrano R.",
+ "street": "Mariscal A. J. de Sucre 3730",
+ "addr_lines": [
+  "Mariscal A. J. de Sucre 3730,",
+  "Belgrano R, CABA"
+ ],
+ "email": "info@gabrielavieitez.com",
+ "instagram": "https://www.instagram.com/dra.gabrielavieitez",
+ "instagram_show": "@dra.gabrielavieitez",
+ "wa": "5491136700000",
+ "phones": [],
+ "hours": [],
+ "facts": [
+  [
+   "Matrícula",
+   "T.º 47 F.º 492 CPACF"
+  ],
+  [
+   "Ejercicio",
+   "Desde 1992"
+  ],
+  [
+   "Dirección",
+   "Sucre 3730, Belgrano R"
+  ],
+  [
+   "Martillera",
+   "Mat. CUCICBA 8708"
+  ]
+ ],
+ "groups": [
+  [
+   "Sucesiones",
+   [
+    "Sucesión de mis padres",
+    "Sucesión en CABA",
+    "Sucesión en Provincia de Buenos Aires",
+    "No tengo todos los papeles"
+   ]
+  ],
+  [
+   "Propiedades heredadas",
+   [
+    "Heredé una casa o un departamento",
+    "Ordenar y regularizar la documentación",
+    "Vender el inmueble heredado"
+   ]
+  ],
+  [
+   "Asesoramiento y seguimiento",
+   [
+    "Primera consulta y estrategia",
+    "Presupuesto escrito y detallado",
+    "Trámites documentales y registrales",
+    "Seguimiento semanal por WhatsApp"
+   ]
+  ],
+  [
+   "Para inmobiliarias",
+   [
+    "Derivación de casos sucesorios",
+    "Soporte legal en casos complejos"
+   ]
+  ]
+ ],
+ "chips": [
+  "Sucesión",
+  "Herencia",
+  "Propiedad",
+  "Venta",
+  "Inmobiliaria"
+ ],
+ "tram_h2": "Todo lo que lleva una sucesión",
+ "tram_lead": "Buscá tu caso y hacé tu consulta por WhatsApp o por correo.",
+ "process": {
+  "kicker": "Sucesiones",
+  "nav": "Tu sucesión",
+  "h2": "Cómo avanza tu sucesión",
+  "steps": [
+   {
+    "h": "Consulta inicial",
+    "p": "No hace falta tener todo resuelto: vemos tu situación y qué se necesita.",
+    "note": "Caso analizado"
+   },
+   {
+    "h": "Presupuesto por escrito",
+    "p": "Desde el inicio sabés cuánto va a costar el trámite.",
+    "note": "Costo claro"
+   },
+   {
+    "h": "Documentación en orden",
+    "p": "Reúno y tramito los papeles y registros, en forma directa.",
+    "note": "Papeles en orden"
+   },
+   {
+    "h": "Seguimiento semanal",
+    "p": "Te cuento por WhatsApp en qué etapa está y cuál es el próximo paso.",
+    "note": "Avances cada semana"
+   }
+  ],
+  "paper": [
+   "CAUSANTE",
+   "HEREDEROS",
+   "BIENES",
+   "DOCUMENTACIÓN",
+   "INSCRIPCIÓN"
+  ]
+ },
+ "ext": null,
+ "contact_h2": "Hacé tu consulta",
+ "theme": "cobalto",
+ "lote": "2026-12-03"
+}

@@ -1,0 +1,143 @@
+{
+ "slug": "spoltore",
+ "rubro": "abogados",
+ "name": "Spoltore Maurin Abogados",
+ "brand": "Spoltore Maurin Abogados",
+ "registro": "",
+ "barrio": "Núñez",
+ "kicker_hero": "Accidentes, penal y laboral · Núñez",
+ "desc": "Spoltore Maurin Abogados, Av. Cabildo 4566, Núñez: accidentes de tránsito, defensas penales y excarcelaciones, despidos y sucesiones.",
+ "h1": [
+  "Hablás con quien",
+  "lleva tu caso."
+ ],
+ "lead": "Accidentes de tránsito, causas penales y temas laborales en Av. Cabildo 4566, Núñez, y en Munro. Un mismo abogado sigue tu caso de principio a fin.",
+ "street": "Av. Cabildo 4566, piso 5",
+ "addr_lines": [
+  "Av. Cabildo 4566, piso 5,",
+  "Núñez, CABA"
+ ],
+ "email": "info@spoltoremaurin.com.ar",
+ "instagram": "https://www.instagram.com/spoltoremaurinabogados",
+ "instagram_show": "@spoltoremaurinabogados",
+ "wa": "5491166170708",
+ "phones": [
+  "5263-2450"
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "9 a 20 h"
+  ],
+  [
+   "Urgencias penales",
+   "24 h"
+  ]
+ ],
+ "facts": [
+  [
+   "Dirección",
+   "Av. Cabildo 4566, piso 5"
+  ],
+  [
+   "Horario",
+   "Lunes a viernes, 9 a 20"
+  ],
+  [
+   "Accidentes",
+   "Dr. Augusto N. Spoltore"
+  ],
+  [
+   "Penal",
+   "Dr. Juan Ignacio Maurin"
+  ]
+ ],
+ "groups": [
+  [
+   "Accidentes de tránsito",
+   [
+    "Tuve un choque, ¿cómo sigo?",
+    "¿Quién tuvo la culpa?",
+    "Indemnización por lesiones",
+    "Reclamo a la aseguradora",
+    "Latigazo cervical"
+   ]
+  ],
+  [
+   "Derecho penal",
+   [
+    "Detuvieron a un familiar",
+    "Me imputaron en una causa",
+    "Fui víctima de un delito",
+    "Me hicieron una denuncia falsa",
+    "Juicio oral",
+    "Urgencias penales 24 h"
+   ]
+  ],
+  [
+   "Trabajo",
+   [
+    "Me despidieron",
+    "Accidente de trabajo",
+    "Trabajo en negro",
+    "Asesoramiento laboral para empresas"
+   ]
+  ],
+  [
+   "Sucesiones e inmuebles",
+   [
+    "Sucesión de un familiar",
+    "Planificación patrimonial",
+    "Asesoramiento inmobiliario"
+   ]
+  ]
+ ],
+ "chips": [
+  "Choque",
+  "Despido",
+  "Detención",
+  "Querella",
+  "Sucesión",
+  "Seguro"
+ ],
+ "tram_h2": "Las áreas del estudio",
+ "tram_lead": "Buscá tu caso y contanos tu situación por WhatsApp.",
+ "process": {
+  "kicker": "Primera consulta",
+  "nav": "Cómo trabajamos",
+  "h2": "De la primera consulta al cierre del caso",
+  "steps": [
+   {
+    "h": "Contanos qué pasó",
+    "p": "Por WhatsApp, por teléfono o en Cabildo 4566, de lunes a viernes de 9 a 20.",
+    "note": "Secreto profesional"
+   },
+   {
+    "h": "Te explicamos el proceso",
+    "p": "Cada etapa en lenguaje simple, y qué opciones tenés.",
+    "note": "Etapas claras"
+   },
+   {
+    "h": "Cuantificamos el caso",
+    "p": "Con consultores en medicina legal, psicología e ingeniería mecánica.",
+    "note": "Daños medidos"
+   },
+   {
+    "h": "Un abogado, de principio a fin",
+    "p": "El mismo abogado sigue tu caso en todas las etapas.",
+    "note": "Mismo abogado"
+   }
+  ],
+  "paper": [
+   "CONSULTANTE",
+   "SINIESTRO",
+   "LESIONES",
+   "PERICIAS",
+   "RECLAMO"
+  ]
+ },
+ "ext": null,
+ "contact_h2": "Contanos tu situación",
+ "theme": "lacre",
+ "lote": "2026-12-03"
+}

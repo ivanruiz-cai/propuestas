@@ -1,0 +1,143 @@
+{
+ "slug": "galvan",
+ "rubro": "abogados",
+ "name": "Galván Abogados",
+ "brand": "Galván Abogados",
+ "registro": "",
+ "barrio": "Belgrano",
+ "kicker_hero": "Abogados penalistas · Belgrano",
+ "desc": "Galván Abogados, Echeverría 2782, Belgrano: defensa penal, reclamos de consumidores, despidos y sociedades. Primera consulta sin cargo.",
+ "h1": [
+  "Defensa penal,",
+  "desde Belgrano."
+ ],
+ "lead": "Defensa penal, reclamos de consumidores, temas laborales y de empresas en Echeverría 2782, Belgrano. Lo dirige el Dr. Martín Galván.",
+ "street": "Echeverría 2782",
+ "addr_lines": [
+  "Echeverría 2782,",
+  "Belgrano, CABA"
+ ],
+ "email": "",
+ "instagram": "https://www.instagram.com/martinrgalvanabogados",
+ "instagram_show": "@martinrgalvanabogados",
+ "wa": "5493874819166",
+ "phones": [],
+ "hours": [
+  [
+   "Lunes a sábado",
+   "8 a 17 h"
+  ],
+  [
+   "Domingo",
+   "Cerrado"
+  ]
+ ],
+ "facts": [
+  [
+   "Dirección",
+   "Echeverría 2782"
+  ],
+  [
+   "Horario",
+   "Lunes a sábado, 8 a 17"
+  ],
+  [
+   "A cargo",
+   "Dr. Martín Galván"
+  ],
+  [
+   "Formación",
+   "Magíster en Derecho Penal"
+  ]
+ ],
+ "groups": [
+  [
+   "Derecho penal",
+   [
+    "Me imputaron en una causa",
+    "Estafas y delitos económicos",
+    "Delitos informáticos y phishing",
+    "Causas federales",
+    "Un menor en una causa penal"
+   ]
+  ],
+  [
+   "Defensa del consumidor",
+   [
+    "Me estafaron en una compra online",
+    "Producto defectuoso o garantía no cumplida",
+    "Cobros indebidos o intereses abusivos",
+    "Facturas o cortes de un servicio público",
+    "Publicidad engañosa"
+   ]
+  ],
+  [
+   "Trabajo y accidentes",
+   [
+    "Me despidieron",
+    "Trabajo en negro",
+    "Horas extras no pagadas",
+    "Accidente de trabajo o ART",
+    "Acoso laboral",
+    "Choque y reclamo al seguro"
+   ]
+  ],
+  [
+   "Empresas",
+   [
+    "Armar una sociedad",
+    "Contratos comerciales",
+    "Concurso y deudas de la empresa",
+    "Registro de marca"
+   ]
+  ]
+ ],
+ "chips": [
+  "Despido",
+  "Estafa",
+  "Imputación",
+  "Consumidor",
+  "Sociedad",
+  "Choque"
+ ],
+ "tram_h2": "En qué te podemos ayudar",
+ "tram_lead": "Buscá tu caso y consultalo directo por WhatsApp.",
+ "process": {
+  "kicker": "Primera consulta",
+  "nav": "Primera consulta",
+  "h2": "Qué pasa cuando nos escribís",
+  "steps": [
+   {
+    "h": "Contanos tu caso",
+    "p": "Por WhatsApp o en Echeverría 2782, de lunes a sábado de 8 a 17.",
+    "note": "Consulta sin cargo"
+   },
+   {
+    "h": "Traé lo que tengas",
+    "p": "Citaciones, actas, telegramas o recibos: todo lo que tenga que ver con el caso.",
+    "note": "Papeles a mano"
+   },
+   {
+    "h": "Analizamos tu situación",
+    "p": "Te explicamos tus opciones y armamos la estrategia para tu caso.",
+    "note": "Estrategia definida"
+   },
+   {
+    "h": "Seguimos con vos",
+    "p": "Comunicación directa y seguimiento de cada etapa del proceso.",
+    "note": "Seguimiento directo"
+   }
+  ],
+  "paper": [
+   "CONSULTANTE",
+   "HECHOS",
+   "PRUEBAS",
+   "ESTRATEGIA",
+   "DEFENSA"
+  ]
+ },
+ "ext": null,
+ "contact_h2": "Vení a Echeverría 2782",
+ "theme": "lacre",
+ "lote": "2026-12-03"
+}

@@ -1,0 +1,122 @@
+{
+ "slug": "mwabogados",
+ "rubro": "abogados",
+ "name": "Estudio Jurídico MW",
+ "brand": "Estudio Jurídico MW",
+ "registro": "",
+ "barrio": "Palermo",
+ "kicker_hero": "Abogadas de familia · Palermo",
+ "desc": "Estudio Jurídico MW, Palermo: divorcios de común acuerdo, sucesiones con y sin testamento y amparos de salud contra prepagas. Consulta online.",
+ "h1": [
+  "Divorcio o sucesión,",
+  "sin salir de casa."
+ ],
+ "lead": "Divorcios, sucesiones y amparos de salud desde Palermo. Las abogadas Mariana Jaime y Wanda Chilinski te atienden online o en persona.",
+ "street": "",
+ "addr_lines": [
+  "Palermo, CABA",
+  "Consultas virtuales y presenciales"
+ ],
+ "email": "estjuridicomw@gmail.com",
+ "instagram": "https://www.instagram.com/estudiojuridicomwcaba",
+ "instagram_show": "@estudiojuridicomwcaba",
+ "wa": "5491136904112",
+ "phones": [],
+ "hours": [],
+ "facts": [
+  [
+   "Abogadas",
+   "Mariana Jaime y Wanda Chilinski"
+  ],
+  [
+   "Atención",
+   "Palermo y online"
+  ],
+  [
+   "WhatsApp",
+   "11 3690-4112"
+  ],
+  [
+   "Sucesiones",
+   "Honorarios al finalizar"
+  ]
+ ],
+ "groups": [
+  [
+   "Familia y divorcios",
+   [
+    "Divorcio de común acuerdo",
+    "Divorcio unilateral",
+    "División de bienes",
+    "Compensación económica"
+   ]
+  ],
+  [
+   "Sucesiones",
+   [
+    "Sucesión con testamento",
+    "Sucesión sin testamento",
+    "Planificar la herencia",
+    "Donaciones",
+    "Sucesión en el extranjero"
+   ]
+  ],
+  [
+   "Salud y discapacidad",
+   [
+    "La prepaga me niega cobertura",
+    "La obra social no cubre un tratamiento",
+    "Medicamentos y tratamientos",
+    "Prestaciones por discapacidad"
+   ]
+  ]
+ ],
+ "chips": [
+  "Divorcio",
+  "Sucesión",
+  "Herencia",
+  "Amparo",
+  "Prepaga",
+  "Discapacidad"
+ ],
+ "tram_h2": "Familia, sucesiones y salud",
+ "tram_lead": "Buscá tu caso y consultalo por WhatsApp o Telegram.",
+ "process": {
+  "kicker": "Consulta online",
+  "nav": "Cómo trabajamos",
+  "h2": "Tu trámite, sin moverte de tu casa",
+  "steps": [
+   {
+    "h": "Escribinos",
+    "p": "Por WhatsApp o Telegram. La consulta puede ser virtual o presencial.",
+    "note": "Consulta coordinada"
+   },
+   {
+    "h": "Evaluamos el caso",
+    "p": "Vemos tu situación y sus alternativas, también las extrajudiciales.",
+    "note": "Alternativas claras"
+   },
+   {
+    "h": "Firmas a domicilio",
+    "p": "Si hay que firmar o retirar papeles, nos acercamos a tu casa.",
+    "note": "Sin moverte"
+   },
+   {
+    "h": "Te acompañamos",
+    "p": "Durante todo el proceso, con pagos en cuotas.",
+    "note": "Hasta el final"
+   }
+  ],
+  "paper": [
+   "CONSULTANTE",
+   "HECHOS",
+   "DOCUMENTACIÓN",
+   "ALTERNATIVAS",
+   "PRESENTACIÓN"
+  ]
+ },
+ "ext": null,
+ "contact_h2": "Consultanos, te asesoramos",
+ "theme": "ciruela",
+ "lote": "2026-12-03"
+}
