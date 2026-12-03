@@ -302,5 +302,17 @@
   "nombre": "Escribanía Cirulli",
   "barrio": "Villa Urquiza",
   "web": "https://www.escribaniacirulli.com.ar/"
+ },
+ {
+  "slug": "busacca",
+  "nombre": "Escribanía Busacca",
+  "barrio": "Recoleta",
+  "web": "https://escribaniabusacca.com.ar/"
+ },
+ {
+  "slug": "zappacosta",
+  "nombre": "Escribana Zappacosta",
+  "barrio": "Villa Urquiza",
+  "web": "https://escribaniaurquiza.com.ar/"
  }
 ]
