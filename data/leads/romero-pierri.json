@@ -1,0 +1,23 @@
+{
+ "slug": "romero-pierri",
+ "nombre": "Escribanía Paurici & Romero Pierri",
+ "barrio": "Belgrano",
+ "web": "https://escribaniaromeropierri.com/",
+ "host": "escribaniaromeropierri.com",
+ "whatsapp": "5491147770089",
+ "plataforma": "",
+ "estado": "califica",
+ "motivo": "",
+ "antes": {
+  "mob": {
+   "s": 6.6,
+   "nota": 71
+  },
+  "desk": {
+   "s": 1.6,
+   "nota": 88
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": true
+}

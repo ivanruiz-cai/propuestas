@@ -1,0 +1,20 @@
+{
+ "slug": "sivilo",
+ "nombre": "Escribanía Federico Sivilo",
+ "barrio": "Belgrano",
+ "web": "https://escribania-sivilo.webflow.io/",
+ "host": "escribania-sivilo.webflow.io",
+ "whatsapp": "5491170505410",
+ "plataforma": "",
+ "estado": "califica",
+ "motivo": "",
+ "antes": {
+  "mob": {
+   "s": 6.6,
+   "nota": null
+  },
+  "desk": null,
+  "fecha": "2026-12-02"
+ },
+ "a_medida": true
+}

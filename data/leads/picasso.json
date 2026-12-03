@@ -1,0 +1,23 @@
+{
+ "slug": "picasso",
+ "nombre": "Picasso & Asociados",
+ "barrio": "Belgrano",
+ "web": "https://escpicasso.com.ar/",
+ "host": "escpicasso.com.ar",
+ "whatsapp": "5491123956811",
+ "plataforma": "?",
+ "estado": "califica",
+ "motivo": "pagina muy larga; calculadora en $0",
+ "antes": {
+  "mob": {
+   "s": 12.2,
+   "nota": 55.0
+  },
+  "desk": {
+   "s": 2.6,
+   "nota": 72.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

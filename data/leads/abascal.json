@@ -1,0 +1,23 @@
+{
+ "slug": "abascal",
+ "nombre": "Escribania Abascal",
+ "barrio": "Belgrano/Nunez",
+ "web": "https://escribaniaabascal.com.ar/",
+ "host": "escribaniaabascal.com.ar",
+ "whatsapp": "5491132993244",
+ "plataforma": "WordPress",
+ "estado": "califica",
+ "motivo": "links rotos https://https; mailto:mailto",
+ "antes": {
+  "mob": {
+   "s": 4.3,
+   "nota": 79.0
+  },
+  "desk": {
+   "s": 0.4,
+   "nota": 98.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

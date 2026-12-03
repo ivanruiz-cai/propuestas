@@ -1,0 +1,17 @@
+{
+ "slug": "hdb-escribanas",
+ "nombre": "HD.B Escribanas",
+ "barrio": "Belgrano",
+ "web": "https://escribaniahdb.com.ar/",
+ "host": "escribaniahdb.com.ar",
+ "whatsapp": "5491123991738",
+ "plataforma": "",
+ "estado": "califica",
+ "motivo": "La web no abre",
+ "antes": {
+  "mob": null,
+  "desk": null,
+  "fecha": "2026-12-02"
+ },
+ "a_medida": true
+}

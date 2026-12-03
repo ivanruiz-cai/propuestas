@@ -1,0 +1,23 @@
+{
+ "slug": "assettabouza",
+ "nombre": "Escribania Assetta Bouza",
+ "barrio": "Palermo",
+ "web": "https://assettabouza.com.ar/",
+ "host": "assettabouza.com.ar",
+ "whatsapp": "5491135018513",
+ "plataforma": "WordPress Elementor",
+ "estado": "califica",
+ "motivo": "titulo 'inicio -'",
+ "antes": {
+  "mob": {
+   "s": 3.9,
+   "nota": 85.0
+  },
+  "desk": {
+   "s": 1.1,
+   "nota": 97.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

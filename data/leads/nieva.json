@@ -1,0 +1,23 @@
+{
+ "slug": "nieva",
+ "nombre": "Escribania Nieva",
+ "barrio": "Palermo",
+ "web": "https://escribanianieva.wixsite.com/escribania",
+ "host": "escribanianieva.wixsite.com",
+ "whatsapp": "5491133120965",
+ "plataforma": "Wix",
+ "estado": "califica",
+ "motivo": "titulo 'Misitio'; banner de Wix",
+ "antes": {
+  "mob": {
+   "s": 5.2,
+   "nota": 79.0
+  },
+  "desk": {
+   "s": 0.9,
+   "nota": 99.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

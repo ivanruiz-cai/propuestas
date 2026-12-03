@@ -1,0 +1,23 @@
+{
+ "slug": "psescribanas",
+ "nombre": "PS Escribanas y Abogadas",
+ "barrio": "Belgrano",
+ "web": "https://psescribanas.ar/",
+ "host": "psescribanas.ar",
+ "whatsapp": "5491139562627",
+ "plataforma": "BootstrapMade",
+ "estado": "califica",
+ "motivo": "placeholders 'Image 01..06'; fotos de equipo repetidas",
+ "antes": {
+  "mob": {
+   "s": 9.5,
+   "nota": 53.0
+  },
+  "desk": {
+   "s": 2.6,
+   "nota": 65.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

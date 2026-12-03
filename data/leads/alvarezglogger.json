@@ -1,0 +1,23 @@
+{
+ "slug": "alvarezglogger",
+ "nombre": "Escribania Alvarez Glogger",
+ "barrio": "Palermo",
+ "web": "https://escribaniahda.com.ar/",
+ "host": "escribaniahda.com.ar",
+ "whatsapp": "5491152632005",
+ "plataforma": "WordPress Elementor",
+ "estado": "califica",
+ "motivo": "imagenes desde IP; sin direccion ni horario",
+ "antes": {
+  "mob": {
+   "s": 8.9,
+   "nota": 64.0
+  },
+  "desk": {
+   "s": 1.6,
+   "nota": 94.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

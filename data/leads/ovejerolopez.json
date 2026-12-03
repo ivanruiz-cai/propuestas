@@ -1,0 +1,23 @@
+{
+ "slug": "ovejerolopez",
+ "nombre": "Escribania Ovejero Lopez",
+ "barrio": "Palermo",
+ "web": "https://www.escribaniaovejerolopez.com.ar/",
+ "host": "escribaniaovejerolopez.com.ar",
+ "whatsapp": "5491158856031",
+ "plataforma": "?",
+ "estado": "califica",
+ "motivo": "",
+ "antes": {
+  "mob": {
+   "s": 8.9,
+   "nota": 53.0
+  },
+  "desk": {
+   "s": 2.0,
+   "nota": 86.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

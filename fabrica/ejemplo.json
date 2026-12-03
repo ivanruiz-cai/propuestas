@@ -1,0 +1,138 @@
+{
+ "slug": "ejemplo",
+ "name": "Escribanía Ejemplo",
+ "brand": "Escribanía Ejemplo",
+ "registro": "1234",
+ "barrio": "Palermo",
+ "desc": "Escrituras, poderes y certificaciones en Palermo. Te explicamos cada paso antes de firmar.",
+ "h1": [
+  "Firmá tranquilo,",
+  "con todo explicado."
+ ],
+ "lead": "Escrituras, poderes, sociedades y apostillas en Palermo. Atención personalizada y respuesta por WhatsApp en el día.",
+ "street": "Av. Santa Fe 3711, 4.º B",
+ "addr_lines": [
+  "Av. Santa Fe 3711,",
+  "4.º piso, oficina B"
+ ],
+ "email": "consultas@ejemplo.com.ar",
+ "wa": "5491100000000",
+ "phones": [
+  "4800-0000"
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "10 a 17 h"
+  ],
+  [
+   "Sábado y domingo",
+   "Cerrado"
+  ]
+ ],
+ "facts": [
+  [
+   "Registro notarial",
+   "N.º 1234"
+  ],
+  [
+   "Dirección",
+   "Av. Santa Fe 3711"
+  ],
+  [
+   "Horario",
+   "Lunes a viernes, 10 a 17"
+  ],
+  [
+   "WhatsApp",
+   "11 0000-0000"
+  ]
+ ],
+ "groups": [
+  [
+   "Inmuebles",
+   [
+    "Escrituras de compraventa",
+    "Donaciones",
+    "Hipotecas"
+   ]
+  ],
+  [
+   "Personas y familia",
+   [
+    "Poderes",
+    "Testamentos",
+    "Autorizaciones de viaje"
+   ]
+  ],
+  [
+   "Empresas",
+   [
+    "Constitución de sociedades",
+    "Actas"
+   ]
+  ],
+  [
+   "Certificaciones y exterior",
+   [
+    "Certificación de firmas",
+    "Apostillas"
+   ]
+  ]
+ ],
+ "chips": [
+  "Poder",
+  "Viaje",
+  "Sociedad",
+  "Apostilla",
+  "Compraventa"
+ ],
+ "tram_h2": "Los trámites que hacemos",
+ "tram_lead": "Buscá el tuyo y consultalo directo por WhatsApp.",
+ "process": {
+  "h2": "Así preparamos tu escritura",
+  "steps": [
+   {
+    "h": "Estudiamos el título",
+    "p": "Revisamos los antecedentes del inmueble.",
+    "note": "Título revisado"
+   },
+   {
+    "h": "Pedimos los certificados",
+    "p": "Dominio, inhibiciones y deudas.",
+    "note": "Certificados pedidos"
+   },
+   {
+    "h": "La leemos con vos",
+    "p": "Lectura completa, con tiempo para preguntar.",
+    "note": "Lectura completa"
+   },
+   {
+    "h": "Firmás e inscribimos",
+    "p": "Presentamos la escritura en el Registro.",
+    "note": "Escritura inscripta"
+   }
+  ]
+ },
+ "ext": {
+  "h2": "Tres pasos para que tu documento valga afuera",
+  "lead": "Nos ocupamos de los tres.",
+  "stops": [
+   {
+    "h": "Certificación",
+    "p": "Certificamos la firma o la copia."
+   },
+   {
+    "h": "Legalización",
+    "p": "El Colegio legaliza nuestra firma."
+   },
+   {
+    "h": "Apostilla",
+    "p": "Para que valga en el país de destino."
+   }
+  ]
+ },
+ "lote": "2026-12-03",
+ "theme": "",
+ "instagram": ""
+}

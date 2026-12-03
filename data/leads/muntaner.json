@@ -1,0 +1,23 @@
+{
+ "slug": "muntaner",
+ "nombre": "Escribania Muntaner",
+ "barrio": "Palermo",
+ "web": "https://muntaner.com.ar/",
+ "host": "muntaner.com.ar",
+ "whatsapp": "5491124649279",
+ "plataforma": "?",
+ "estado": "califica",
+ "motivo": "contacto repetido; links a #",
+ "antes": {
+  "mob": {
+   "s": 11.1,
+   "nota": 53.0
+  },
+  "desk": {
+   "s": 2.4,
+   "nota": 76.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

@@ -1,0 +1,20 @@
+{
+ "slug": "corvalan-olivera",
+ "nombre": "Escribanía Corvalán Olivera",
+ "barrio": "Belgrano",
+ "web": "https://corvalanescribania.com/",
+ "host": "corvalanescribania.com",
+ "whatsapp": "5491166932133",
+ "plataforma": "",
+ "estado": "califica",
+ "motivo": "",
+ "antes": {
+  "mob": {
+   "s": 5.4,
+   "nota": null
+  },
+  "desk": null,
+  "fecha": "2026-12-02"
+ },
+ "a_medida": true
+}

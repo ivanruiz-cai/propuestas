@@ -1,0 +1,23 @@
+{
+ "slug": "carolinafernandez",
+ "nombre": "Escribana Carolina Fernandez",
+ "barrio": "Belgrano",
+ "web": "https://escribaniacf.com.ar/",
+ "host": "escribaniacf.com.ar",
+ "whatsapp": "5491165966596",
+ "plataforma": "?",
+ "estado": "califica",
+ "motivo": "20 s en celular; errores de consola",
+ "antes": {
+  "mob": {
+   "s": 20.0,
+   "nota": 64.0
+  },
+  "desk": {
+   "s": 3.5,
+   "nota": 75.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

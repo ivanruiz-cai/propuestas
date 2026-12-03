@@ -1,0 +1,23 @@
+{
+ "slug": "marianobecerra",
+ "nombre": "Escribania Mariano Becerra",
+ "barrio": "Palermo",
+ "web": "https://escribaniamarianobecerra.com/",
+ "host": "escribaniamarianobecerra.com",
+ "whatsapp": "5491164217003",
+ "plataforma": "Wix",
+ "estado": "califica",
+ "motivo": "copyright 2035; typo en meta",
+ "antes": {
+  "mob": {
+   "s": 5.2,
+   "nota": 78.0
+  },
+  "desk": {
+   "s": 1.2,
+   "nota": 98.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

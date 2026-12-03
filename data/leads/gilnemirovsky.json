@@ -1,0 +1,23 @@
+{
+ "slug": "gilnemirovsky",
+ "nombre": "Escribania Gil-Nemirovsky",
+ "barrio": "Palermo",
+ "web": "https://escribaniagilnemirovsky.com.ar/",
+ "host": "escribaniagilnemirovsky.com.ar",
+ "whatsapp": "5491126123891",
+ "plataforma": "?",
+ "estado": "califica",
+ "motivo": "",
+ "antes": {
+  "mob": {
+   "s": 5.0,
+   "nota": 76.0
+  },
+  "desk": {
+   "s": 1.0,
+   "nota": 99.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

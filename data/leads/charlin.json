@@ -1,0 +1,20 @@
+{
+ "slug": "charlin",
+ "nombre": "Escribania Nora Charlin",
+ "barrio": "Palermo",
+ "web": "http://www.escribaniacharlin.com.ar/",
+ "host": "escribaniacharlin.com.ar",
+ "whatsapp": "5491132476013",
+ "plataforma": "?",
+ "estado": "califica",
+ "motivo": "sin https; placeholders",
+ "antes": {
+  "mob": null,
+  "desk": {
+   "s": 2.3,
+   "nota": 80.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

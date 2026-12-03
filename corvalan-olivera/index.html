@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Escribanía Corvalán Olivera · Escribanía en Belgrano</title>
+<meta name="description" content="Escribano Leandro A. Corvalán Olivera en Echeverría 2850, Belgrano. Escrituras, sucesiones, poderes, certificaciones y trámites para consorcios.">
+<meta name="theme-color" content="#2443B0">
+<meta property="og:title" content="Escribanía Corvalán Olivera · Escribanía en Belgrano">
+<meta property="og:description" content="Escribano Leandro A. Corvalán Olivera en Echeverría 2850, Belgrano. Escrituras, sucesiones, poderes, certificaciones y trámites para consorcios.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<link rel="preload" href="../assets/fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/base.css">
+<meta name="o3d-src" content="../assets/js/obj3d.js">
+<style>
+@font-face{font-family:"Literata";src:url("../assets/fonts/literata.woff2") format("woff2");font-weight:200 900;font-display:swap}
+@font-face{font-family:"Public Sans";src:url("../assets/fonts/public-sans.woff2") format("woff2");font-weight:100 900;font-display:swap}
+
+:root{--bg:#F5F6F9;--ink:#0F1B3D;--muted:#4A5677;--line:rgba(15,27,61,.12);--line-strong:rgba(15,27,61,.3);--accent:#2443B0;--accent-ink:#fff;--display:"Literata",Georgia,serif;--body:"Public Sans",system-ui,sans-serif;--r-btn:10px;--r-in:10px;--field:#fff}
+.hero{min-height:100svh;display:flex;align-items:center;padding:130px 0 80px;position:relative;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:end}
+@media (max-width:900px){.hero .grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2.8rem,5.9vw,5.4rem);letter-spacing:-.03em;line-height:1}
+.roll{display:block;height:1.12em;overflow:hidden;color:var(--accent);position:relative}
+.roll span{display:block;height:1.12em;position:absolute;left:0;right:0;top:0;white-space:nowrap}
+.hero .lead{margin:30px 0 36px}
+.open{border:1px solid var(--line-strong);border-radius:16px;padding:26px;background:#fff}
+.open .st8{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem}
+.open .st8 i{width:10px;height:10px;border-radius:50%;background:#9AA3BA}
+.open.is-open .st8 i{background:#1E9E62;box-shadow:0 0 0 0 rgba(30,158,98,.5);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(30,158,98,0)}}
+.open p{color:var(--muted);margin-top:8px}
+.open hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.open address{font-style:normal;font-family:var(--display);font-size:1.3rem;line-height:1.3}
+.grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 70% 40%,#000 0%,transparent 65%);-webkit-mask-image:radial-gradient(ellipse at 70% 40%,#000 0%,transparent 65%);pointer-events:none}
+
+/* Consorcios: edificio */
+.cons{background:var(--accent);color:#fff}
+.cons .pin{min-height:100vh;display:flex;align-items:center;padding:110px 0 60px}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.cons .kicker{color:#B9C6F5}.cons .lead{color:#D9E0FA}
+.bld{position:relative;max-width:380px;margin-inline:auto;width:100%}
+.bld svg{width:100%;height:auto}
+.bld .win{fill:rgba(255,255,255,.12);transition:fill .35s}
+.bld .win.lit{fill:#FFD166}
+.csteps{list-style:none;margin:36px 0 0;padding:0}
+.csteps .st{padding:18px 0;border-top:1px solid rgba(255,255,255,.22);opacity:.4;transition:opacity .4s}
+.csteps .st.on,.csteps .st.done{opacity:1}
+.csteps .st b{display:block;font-family:var(--display);font-size:1.5rem;font-weight:500}
+.csteps .st span{color:#D9E0FA}
+.cons.flat .pin{min-height:0;padding:100px 0}
+@media (max-width:899px){.cgrid{grid-template-columns:1fr;gap:40px}.bld{max-width:260px}}
+
+/* 3 pasos */
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:56px;counter-reset:s}
+@media (max-width:820px){.three{grid-template-columns:1fr}}
+.three article{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px}
+.three .n{width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:22px}
+.three h3{font-size:1.6rem;margin-bottom:10px}
+.three p{color:var(--muted)}
+
+
+.o3d{position:absolute;pointer-events:none;z-index:1}
+.o3d canvas{display:block;opacity:0}
+.o3d-r{right:2vw;top:50%;width:min(36vw,520px);height:min(72vh,640px);transform:translateY(-50%)}
+.o3d-hi{top:8vh;transform:none;height:min(46vh,420px);width:min(30vw,420px);right:6vw}
+.o3d-in{inset:-18%}
+.stamp .o3d-on ~ svg,.stamp .o3d-on ~ .core{opacity:0;transition:opacity .8s}
+.o3d-edge{right:-3vw;width:min(28vw,420px)}
+@media (max-width:760px){.o3d-r,.o3d-hi{top:72px;right:4px;width:132px;height:168px;transform:none}
+.o3d-mb{top:auto;bottom:70px;right:8px;width:112px;height:140px}
+.o3d-hi{top:66px;width:104px;height:128px}
+[data-o3d-host]:has(.o3d-hi){padding-top:200px}}
+@media print{.o3d{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Notary", "name": "Escribanía Corvalán Olivera", "description": "Escribano Leandro A. Corvalán Olivera en Echeverría 2850, Belgrano. Escrituras, sucesiones, poderes, certificaciones y trámites para consorcios.", "address": {"@type": "PostalAddress", "streetAddress": "Echeverría 2850, planta baja 2", "addressLocality": "Ciudad Autónoma de Buenos Aires", "addressCountry": "AR"}, "telephone": "+54 11 4784-8670", "email": "escribanocorvalan@gmail.com"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="progress" aria-hidden="true"></div>
+<nav class="nav" aria-label="Principal"><div class="wrap">
+<a class="brand" href="#top"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 23V11a10 10 0 0 1 20 0v12" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 23v-8h8v8" fill="none" stroke="currentColor" stroke-width="2"/></svg>Corvalán Olivera</a>
+<ul><li><a href="#consorcios">Consorcios</a></li><li><a href="#tramites">Trámites</a></li><li><a href="#pasos">Cómo trabajamos</a></li><li><a href="#contacto">Contacto</a></li></ul>
+<a class="btn btn-wa btn-sm" href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20en%20la%20escriban%C3%ADa."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3a8.5 8.5 0 1 1 15.5-4.6z"/><path d="M9 8.8c.2 2.3 2.2 4.6 5 5.4l1.2-1.3 1.9.9-.4 1.7c-4.4.4-9-3.9-8.9-8.4l1.6-.5.9 1.9z" fill="currentColor" stroke="none"/></svg>WhatsApp</a>
+</div></nav>
+<main id="main">
+<header class="hero" id="top" data-o3d-host><div class="o3d o3d-r o3d-hi" aria-hidden="true" data-o3d='{"kind": "building", "accent": "#F5C451", "dark": "#14205C", "faceBg": "#2443B0"}'></div><div class="grid-bg" aria-hidden="true"></div><div class="wrap grid">
+<div><h1><span>Tu escribanía para</span> <span class="roll" aria-hidden="true"><span>escrituras.</span></span><span class="sr">escrituras, sucesiones, poderes y consorcios.</span></h1>
+<p class="lead">Escribanía de barrio en Belgrano. El escribano Leandro A. Corvalán Olivera te atiende en Echeverría 2850.</p>
+<div class="row"><a class="btn btn-wa" href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20en%20la%20escriban%C3%ADa."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3a8.5 8.5 0 1 1 15.5-4.6z"/><path d="M9 8.8c.2 2.3 2.2 4.6 5 5.4l1.2-1.3 1.9.9-.4 1.7c-4.4.4-9-3.9-8.9-8.4l1.6-.5.9 1.9z" fill="currentColor" stroke="none"/></svg>Escribir por WhatsApp</a><a class="btn btn-ghost" href="#tramites">Ver los trámites</a></div></div>
+<aside class="open" aria-live="polite"><div class="st8"><i aria-hidden="true"></i><b>Horario</b></div><p class="when">Lunes a viernes, de 12:30 a 18:30.</p><hr><address>Echeverría 2850,<br>planta baja 2, Belgrano</address></aside>
+</div></header>
+<section class="facts" aria-label="Datos de la escribanía"><dl class="wrap" style="margin-block:0"><div class="fact"><dt>Escribano</dt><dd>Leandro A. Corvalán Olivera</dd></div><div class="fact"><dt>Dirección</dt><dd>Echeverría 2850, PB 2</dd></div><div class="fact"><dt>Horario</dt><dd>Lunes a viernes, 12:30 a 18:30</dd></div><div class="fact"><dt>Teléfono</dt><dd>4784-8670</dd></div></dl></section>
+
+<section class="cons flat" id="consorcios" data-steps><div class="pin"><div class="wrap cgrid">
+<div><p class="kicker">Consorcios</p><h2 class="h2" data-split>Todo lo notarial de tu edificio, sin salir del barrio</h2>
+<ol class="csteps">
+<li class="st"><b>Reglamentos de copropiedad</b><span>Redacción y protocolización del reglamento del edificio.</span></li>
+<li class="st"><b>Transcripciones</b><span>Transcribimos las actas de asamblea que necesita la administración.</span></li>
+<li class="st"><b>Rúbricas</b><span>Rúbrica de los libros del consorcio.</span></li>
+<li class="st"><b>Actas y constataciones</b><span>Actas notariales cuando hay que dejar constancia de algo.</span></li>
+</ol></div>
+<div class="bld"><svg viewBox="0 0 300 400" aria-hidden="true"><rect x="30" y="40" width="240" height="340" rx="4" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="2"/><path d="M20 40h260" stroke="#fff" stroke-width="2"/><rect x="128" y="342" width="44" height="38" fill="none" stroke="#fff" stroke-width="2"/><rect class="win" x="52" y="300" width="30" height="26" rx="2"/><rect class="win" x="104" y="300" width="30" height="26" rx="2"/><rect class="win" x="156" y="300" width="30" height="26" rx="2"/><rect class="win" x="208" y="300" width="30" height="26" rx="2"/><rect class="win" x="52" y="256" width="30" height="26" rx="2"/><rect class="win" x="104" y="256" width="30" height="26" rx="2"/><rect class="win" x="156" y="256" width="30" height="26" rx="2"/><rect class="win" x="208" y="256" width="30" height="26" rx="2"/><rect class="win" x="52" y="212" width="30" height="26" rx="2"/><rect class="win" x="104" y="212" width="30" height="26" rx="2"/><rect class="win" x="156" y="212" width="30" height="26" rx="2"/><rect class="win" x="208" y="212" width="30" height="26" rx="2"/><rect class="win" x="52" y="168" width="30" height="26" rx="2"/><rect class="win" x="104" y="168" width="30" height="26" rx="2"/><rect class="win" x="156" y="168" width="30" height="26" rx="2"/><rect class="win" x="208" y="168" width="30" height="26" rx="2"/><rect class="win" x="52" y="124" width="30" height="26" rx="2"/><rect class="win" x="104" y="124" width="30" height="26" rx="2"/><rect class="win" x="156" y="124" width="30" height="26" rx="2"/><rect class="win" x="208" y="124" width="30" height="26" rx="2"/><rect class="win" x="52" y="80" width="30" height="26" rx="2"/><rect class="win" x="104" y="80" width="30" height="26" rx="2"/><rect class="win" x="156" y="80" width="30" height="26" rx="2"/><rect class="win" x="208" y="80" width="30" height="26" rx="2"/><path d="M0 380h300" stroke="#fff" stroke-opacity=".5"/></svg></div>
+</div></div></section>
+<section class="sec" id="tramites"><div class="wrap">
+<div class="t-head"><div><p class="kicker">Trámites</p><h2 class="h2" data-split>Trámites de la escribanía</h2><p class="lead" style="margin-top:20px">Si tu trámite no está en la lista, escribinos igual: te decimos si lo hacemos y qué traer.</p></div>
+<div class="search"><label for="q">Escribí lo que necesitás</label><input id="q" type="search" placeholder="Por ejemplo: poder, viaje, sociedad" autocomplete="off"><div class="chips"><button class="chip" type="button" data-q="Sucesión" aria-pressed="false">Sucesión</button><button class="chip" type="button" data-q="Poder" aria-pressed="false">Poder</button><button class="chip" type="button" data-q="Consorcio" aria-pressed="false">Consorcio</button><button class="chip" type="button" data-q="Acta" aria-pressed="false">Acta</button><button class="chip" type="button" data-q="Viaje" aria-pressed="false">Viaje</button></div></div></div>
+<div class="tgrid"><div class="tg"><h3>Inmuebles</h3><ul><li data-t="Escrituras de compraventa Inmuebles">Escrituras de compraventa<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20escrituras%20de%20compraventa." aria-label="Consultar por escrituras de compraventa por WhatsApp">Consultar</a></li><li data-t="Boletos de compraventa Inmuebles">Boletos de compraventa<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20boletos%20de%20compraventa." aria-label="Consultar por boletos de compraventa por WhatsApp">Consultar</a></li><li data-t="Donaciones Inmuebles">Donaciones<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20donaciones." aria-label="Consultar por donaciones por WhatsApp">Consultar</a></li><li data-t="Usufructo Inmuebles">Usufructo<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20usufructo." aria-label="Consultar por usufructo por WhatsApp">Consultar</a></li><li data-t="Protección de la vivienda Inmuebles">Protección de la vivienda<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20protecci%C3%B3n%20de%20la%20vivienda." aria-label="Consultar por protección de la vivienda por WhatsApp">Consultar</a></li><li data-t="Contratos de locación Inmuebles">Contratos de locación<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20contratos%20de%20locaci%C3%B3n." aria-label="Consultar por contratos de locación por WhatsApp">Consultar</a></li></ul></div><div class="tg"><h3>Familia y herencias</h3><ul><li data-t="Sucesiones Familia y herencias">Sucesiones<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20sucesiones." aria-label="Consultar por sucesiones por WhatsApp">Consultar</a></li><li data-t="Cesión de derechos Familia y herencias">Cesión de derechos<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20cesi%C3%B3n%20de%20derechos." aria-label="Consultar por cesión de derechos por WhatsApp">Consultar</a></li><li data-t="Poderes Familia y herencias">Poderes<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20poderes." aria-label="Consultar por poderes por WhatsApp">Consultar</a></li><li data-t="Revocatorias Familia y herencias">Revocatorias<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20revocatorias." aria-label="Consultar por revocatorias por WhatsApp">Consultar</a></li><li data-t="Autorizaciones de viaje Familia y herencias">Autorizaciones de viaje<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20autorizaciones%20de%20viaje." aria-label="Consultar por autorizaciones de viaje por WhatsApp">Consultar</a></li></ul></div><div class="tg"><h3>Empresas y consorcios</h3><ul><li data-t="Constitución de sociedades Empresas y consorcios">Constitución de sociedades<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20constituci%C3%B3n%20de%20sociedades." aria-label="Consultar por constitución de sociedades por WhatsApp">Consultar</a></li><li data-t="Rúbricas Empresas y consorcios">Rúbricas<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20r%C3%BAbricas." aria-label="Consultar por rúbricas por WhatsApp">Consultar</a></li><li data-t="Reglamentos de copropiedad Empresas y consorcios">Reglamentos de copropiedad<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20reglamentos%20de%20copropiedad." aria-label="Consultar por reglamentos de copropiedad por WhatsApp">Consultar</a></li><li data-t="Transcripciones para consorcios Empresas y consorcios">Transcripciones para consorcios<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20transcripciones%20para%20consorcios." aria-label="Consultar por transcripciones para consorcios por WhatsApp">Consultar</a></li><li data-t="Protocolizaciones Empresas y consorcios">Protocolizaciones<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20protocolizaciones." aria-label="Consultar por protocolizaciones por WhatsApp">Consultar</a></li></ul></div><div class="tg"><h3>Certificaciones y actas</h3><ul><li data-t="Certificación de firmas Certificaciones y actas">Certificación de firmas<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20certificaci%C3%B3n%20de%20firmas." aria-label="Consultar por certificación de firmas por WhatsApp">Consultar</a></li><li data-t="Certificación de fotocopias Certificaciones y actas">Certificación de fotocopias<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20certificaci%C3%B3n%20de%20fotocopias." aria-label="Consultar por certificación de fotocopias por WhatsApp">Consultar</a></li><li data-t="Actas notariales Certificaciones y actas">Actas notariales<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20actas%20notariales." aria-label="Consultar por actas notariales por WhatsApp">Consultar</a></li><li data-t="Actas de domicilio Certificaciones y actas">Actas de domicilio<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20actas%20de%20domicilio." aria-label="Consultar por actas de domicilio por WhatsApp">Consultar</a></li><li data-t="Constataciones Certificaciones y actas">Constataciones<a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20consultar%20por%20constataciones." aria-label="Consultar por constataciones por WhatsApp">Consultar</a></li></ul></div></div>
+<p class="t-empty" hidden>No lo encontramos en la lista. <a data-base="https://wa.me/5491166932133?text=" href="https://wa.me/5491166932133?text=">Preguntanos por WhatsApp</a> y te decimos si lo hacemos.</p>
+</div></section>
+
+<section class="sec" id="pasos" style="padding-top:0"><div class="wrap"><p class="kicker">Cómo trabajamos</p><h2 class="h2" data-split>Tu trámite en tres pasos</h2>
+<div class="three">
+<article><div class="n">1</div><h3>Escribinos</h3><p>Por WhatsApp o al 4784-8670. Te decimos qué documentación traer.</p></article>
+<article><div class="n">2</div><h3>Preparamos el trámite</h3><p>Pedimos los certificados y redactamos lo que haga falta.</p></article>
+<article><div class="n">3</div><h3>Venís a firmar</h3><p>En Echeverría 2850, de lunes a viernes de 12:30 a 18:30.</p></article>
+</div></div></section>
+<section class="sec" id="contacto"><div class="wrap contact">
+<div><p class="kicker">Contacto</p><h2 class="h2" data-split>Vení a la escribanía</h2><p class="addr">Echeverría 2850,<br>planta baja 2</p><table class="hours"><caption class="sr">Horario de atención</caption><tbody><tr><td>Lunes a viernes</td><td>12:30 a 18:30 h</td></tr><tr><td>Sábado y domingo</td><td>Cerrado</td></tr></tbody></table></div>
+<div><ul class="clist"><li><span>WhatsApp</span><a href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20en%20la%20escriban%C3%ADa.">+54 9 11 6693-2133</a></li><li><span>Teléfono</span><a href="tel:+541147848670">4784-8670</a></li><li><span>Teléfono</span><a href="tel:+541147830251">4783-0251</a></li><li><span>Correo</span><a href="mailto:escribanocorvalan@gmail.com">escribanocorvalan@gmail.com</a></li></ul><div class="row"><a class="btn btn-wa" href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20en%20la%20escriban%C3%ADa."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3a8.5 8.5 0 1 1 15.5-4.6z"/><path d="M9 8.8c.2 2.3 2.2 4.6 5 5.4l1.2-1.3 1.9.9-.4 1.7c-4.4.4-9-3.9-8.9-8.4l1.6-.5.9 1.9z" fill="currentColor" stroke="none"/></svg>Escribir por WhatsApp</a><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Echeverr%C3%ADa%202850%2C%20Belgrano%2C%20Buenos%20Aires">Cómo llegar</a></div></div>
+</div></section>
+
+</main>
+<footer class="foot"><div class="wrap"><div>Escribanía Corvalán Olivera · Escribanía en Belgrano, CABA</div>
+<div>© 2026 Escribanía Corvalán Olivera<br><span class="preview-note">Vista previa de rediseño preparada por CAI Launch. No es el sitio oficial.</span></div></div></footer>
+<a class="fab" href="https://wa.me/5491166932133?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20en%20la%20escriban%C3%ADa." aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3a8.5 8.5 0 1 1 15.5-4.6z"/><path d="M9 8.8c.2 2.3 2.2 4.6 5 5.4l1.2-1.3 1.9.9-.4 1.7c-4.4.4-9-3.9-8.9-8.4l1.6-.5.9 1.9z" fill="currentColor" stroke="none"/></svg></a>
+<script src="../assets/js/gsap.min.js"></script>
+<script src="../assets/js/ScrollTrigger.min.js"></script>
+<script src="../assets/js/SplitText.min.js"></script>
+<script src="../assets/js/lenis.min.js"></script>
+<script src="../assets/js/engine.js"></script>
+<script>
+
+(function(){
+  var RM = window.__RM;
+  // Palabra que rota en el título
+  var words = ['escrituras.', 'sucesiones.', 'poderes.', 'consorcios.'], i = 0, box = document.querySelector('.roll');
+  if (!RM) setInterval(function(){
+    i = (i + 1) % words.length;
+    var cur = box.querySelector('span'), nx = document.createElement('span'); nx.textContent = words[i];
+    box.appendChild(nx);
+    gsap.fromTo(nx, { yPercent: 100 }, { yPercent: -100 * 0, duration: .8, ease: 'expo.out' });
+    gsap.to(cur, { yPercent: -100, duration: .8, ease: 'expo.out', onComplete: function(){ cur.remove(); } });
+  }, 2300);
+  // ¿Está abierto ahora? (hora de Buenos Aires)
+  var card = document.querySelector('.open');
+  try {
+    var parts = new Intl.DateTimeFormat('es-AR', { timeZone: 'America/Argentina/Buenos_Aires', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false }).formatToParts(new Date());
+    var g = function(t){ var p = parts.find(function(x){ return x.type === t; }); return p ? p.value : ''; };
+    var wd = g('weekday').toLowerCase(), mins = parseInt(g('hour'), 10) * 60 + parseInt(g('minute'), 10);
+    var weekday = !/^(sáb|dom)/.test(wd), on = weekday && mins >= 750 && mins < 1110;
+    card.classList.toggle('is-open', on);
+    card.querySelector('.st8 b').textContent = on ? 'Abierto ahora' : 'Cerrado ahora';
+    card.querySelector('.when').textContent = on ? 'Atendemos hasta las 18:30.' : 'Atendemos de lunes a viernes, de 12:30 a 18:30. Podés escribirnos igual.';
+  } catch (e) {}
+  if (!RM) {
+    gsap.from('.hero h1 > span:first-child, .roll, .hero .lead, .hero .row', { y: 24, opacity: 0, duration: 1.1, stagger: .1, ease: 'expo.out', delay: .15 });
+    gsap.from('.open', { x: 30, opacity: 0, duration: 1.2, ease: 'expo.out', delay: .6 });
+    gsap.from('.three article', { y: 30, opacity: 0, duration: .9, stagger: .15, ease: 'power3.out', scrollTrigger: { trigger: '.three', start: 'top 80%' } });
+  }
+  // Edificio: las ventanas se encienden piso por piso
+  var sec = document.querySelector('.cons'), wins = Array.prototype.slice.call(sec.querySelectorAll('.win'));
+  function light(p){ var n = Math.round(p * wins.length); wins.forEach(function(w, j){ w.classList.toggle('lit', j < n); }); }
+  sec.addEventListener('prog', function(e){ light(Math.min(1, e.detail / .85)); });
+  sec.addEventListener('flat', function(){ light(1); });
+})();
+
+</script>
+</body>
+</html>

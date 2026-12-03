@@ -1,0 +1,52 @@
+name: Publicar webs
+on:
+  push:
+    paths: ["content/**", "fabrica/**", "assets/**"]
+  workflow_dispatch:
+    inputs:
+      medir_todo: { description: "Volver a medir todas las webs nuevas", type: boolean, default: false }
+permissions:
+  contents: write
+  pages: read
+concurrency:
+  group: fabrica-publicar
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Armar webs y propuestas
+        run: cd fabrica && python generar.py
+      - name: Subir
+        id: subir
+        run: |
+          git config user.name "fabrica-bot"; git config user.email "fabrica-bot@users.noreply.github.com"
+          git add -A . ':!salida'
+          if git diff --cached --quiet; then echo "sha=$(git rev-parse HEAD)" >> $GITHUB_OUTPUT; exit 0; fi
+          git commit -m "Publicar webs"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
+          echo "sha=$(git rev-parse HEAD)" >> $GITHUB_OUTPUT
+      - name: Esperar a que GitHub Pages publique
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          for i in $(seq 1 60); do
+            j=$(gh api repos/${{ github.repository }}/pages/builds/latest)
+            st=$(echo "$j" | jq -r .status); c=$(echo "$j" | jq -r .commit)
+            echo "$i $st $c"
+            if [ "$st" = "built" ] && [ "$c" = "${{ steps.subir.outputs.sha }}" ]; then sleep 60; exit 0; fi
+            sleep 20
+          done
+          echo "Pages tardó demasiado; se mide igual"; sleep 30
+      - name: Medir webs nuevas
+        env: { PSI_KEY: "${{ secrets.PSI_KEY }}" }
+        run: cd fabrica && python medir.py ${{ inputs.medir_todo && '--todos' || '' }}
+      - name: Propuestas con la medición
+        run: |
+          cd fabrica && python generar.py && cd ..
+          git add -A . ':!salida'
+          git diff --cached --quiet && exit 0
+          git commit -m "Medición de webs nuevas"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

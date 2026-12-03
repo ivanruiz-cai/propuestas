@@ -1,0 +1,23 @@
+{
+ "slug": "reyes",
+ "nombre": "Escribania Marcela Reyes",
+ "barrio": "Belgrano",
+ "web": "https://escribaniareyes.com.ar/",
+ "host": "escribaniareyes.com.ar",
+ "whatsapp": "5491130632547",
+ "plataforma": "Joomla",
+ "estado": "califica",
+ "motivo": "icono roto; placeholders; lenta en compu",
+ "antes": {
+  "mob": {
+   "s": 2.2,
+   "nota": 87.0
+  },
+  "desk": {
+   "s": 4.2,
+   "nota": 72.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

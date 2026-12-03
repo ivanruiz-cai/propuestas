@@ -1,0 +1,23 @@
+{
+ "slug": "fercortez",
+ "nombre": "Escribania Fernanda Cortez",
+ "barrio": "Belgrano",
+ "web": "https://escribanafercortez.com/",
+ "host": "escribanafercortez.com",
+ "whatsapp": "5491134702905",
+ "plataforma": "Framer",
+ "estado": "califica",
+ "motivo": "contenido repetido 2-3 veces; mapa x4",
+ "antes": {
+  "mob": {
+   "s": 3.7,
+   "nota": 90.0
+  },
+  "desk": {
+   "s": 1.1,
+   "nota": 98.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

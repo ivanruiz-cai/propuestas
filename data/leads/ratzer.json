@@ -1,0 +1,23 @@
+{
+ "slug": "ratzer",
+ "nombre": "Escribania Ratzer",
+ "barrio": "Villa Crespo",
+ "web": "https://escribaniaratzer.com.ar/",
+ "host": "escribaniaratzer.com.ar",
+ "whatsapp": "5491132816971",
+ "plataforma": "WordPress",
+ "estado": "califica",
+ "motivo": "se corre mucho en compu (CLS 0.449)",
+ "antes": {
+  "mob": {
+   "s": 4.2,
+   "nota": 76.0
+  },
+  "desk": {
+   "s": 1.3,
+   "nota": 75.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

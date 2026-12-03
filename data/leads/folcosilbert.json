@@ -1,0 +1,23 @@
+{
+ "slug": "folcosilbert",
+ "nombre": "Escribania Folco & Silbert",
+ "barrio": "Belgrano",
+ "web": "https://escribaniafolcosil.wixsite.com/my-site",
+ "host": "escribaniafolcosil.wixsite.com",
+ "whatsapp": "5491138330191",
+ "plataforma": "Wix",
+ "estado": "califica",
+ "motivo": "titulo 'My Site'; subdominio de Wix",
+ "antes": {
+  "mob": {
+   "s": 8.8,
+   "nota": 75.0
+  },
+  "desk": {
+   "s": 1.1,
+   "nota": 98.0
+  },
+  "fecha": "2026-12-02"
+ },
+ "a_medida": false
+}

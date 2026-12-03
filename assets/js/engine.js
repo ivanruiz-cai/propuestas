@@ -41,8 +41,15 @@
   document.fonts.ready.then(function () {
     if (!RM) {
       document.querySelectorAll('[data-split]').forEach(function (el) {
-        var s = new SplitText(el, { type: 'words', aria: 'auto' });
-        gsap.from(s.words, {
+        // Separación propia en palabras: conserva los espacios en cualquier navegador
+        var txt = el.textContent.replace(/\s+/g, ' ').trim(), words = [];
+        el.setAttribute('aria-label', txt); el.textContent = '';
+        txt.split(' ').forEach(function (w, i) {
+          var sp = document.createElement('span'); sp.className = 'sw'; sp.setAttribute('aria-hidden', 'true');
+          sp.style.display = 'inline-block'; sp.style.marginRight = '.26em'; sp.textContent = w; el.appendChild(sp); words.push(sp);
+          el.appendChild(document.createTextNode('\u200B'));
+        });
+        gsap.from(words, {
           opacity: 0, filter: 'blur(10px)', yPercent: 35, stagger: 0.055, duration: 0.95, ease: 'power3.out',
           scrollTrigger: { trigger: el, start: 'top 86%' }
         });
@@ -159,6 +166,40 @@
     }
     ScrollTrigger.refresh();
   });
+
+
+  // 3D diferido: se carga después del contenido o con la primera interacción
+  (function () {
+    if (!document.querySelector('[data-o3d]')) return;
+    var meta = document.querySelector('meta[name="o3d-src"]');
+    var src = meta ? meta.content : '../assets/js/obj3d.js', done = false;
+    function go() {
+      if (done) return; done = true;
+      var s = document.createElement('script'); s.src = src; s.async = true; document.head.appendChild(s);
+    }
+    ['pointerdown', 'pointermove', 'keydown', 'wheel', 'touchstart', 'scroll'].forEach(function (e) { addEventListener(e, go, { once: true, passive: true }); });
+    addEventListener('load', function () { setTimeout(go, 9000); });
+  })();
+
+  // Movimientos sutiles sobre lo que ya existe
+  if (!window.__RM && window.gsap) {
+    document.querySelectorAll('[data-float]').forEach(function (el, i) {
+      gsap.to(el, { y: -6, duration: 3.2 + (i % 3) * 0.4, ease: 'sine.inOut', yoyo: true, repeat: -1, delay: i * 0.3 });
+    });
+    if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      document.querySelectorAll('.card, .pcard, .pc, .tg, .stop, .dev, .fact').forEach(function (el) {
+        el.style.transformStyle = 'preserve-3d';
+        el.addEventListener('pointermove', function (e) {
+          var r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+          gsap.to(el, { rotationY: x * 4, rotationX: -y * 4, transformPerspective: 900, duration: 0.6, ease: 'power3.out' });
+        });
+        el.addEventListener('pointerleave', function () { gsap.to(el, { rotationY: 0, rotationX: 0, duration: 0.8, ease: 'power3.out' }); });
+      });
+    }
+    document.querySelectorAll('.kicker').forEach(function (k) {
+      gsap.fromTo(k, { letterSpacing: '0.02em' }, { letterSpacing: '0.08em', ease: 'none', scrollTrigger: { trigger: k, start: 'top 90%', end: 'top 40%', scrub: true } });
+    });
+  }
 
   // Recorrido automático (para la página de propuesta): ?tour=1
   if (lenis && /[?&]tour=1/.test(location.search)) {

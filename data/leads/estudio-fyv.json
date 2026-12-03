@@ -1,0 +1,20 @@
+{
+ "slug": "estudio-fyv",
+ "nombre": "Estudio F&V",
+ "barrio": "Belgrano",
+ "web": "https://estudiofyv.com.ar/",
+ "host": "estudiofyv.com.ar",
+ "whatsapp": "5491153462954",
+ "plataforma": "",
+ "estado": "califica",
+ "motivo": "",
+ "antes": {
+  "mob": {
+   "s": 4.5,
+   "nota": null
+  },
+  "desk": null,
+  "fecha": "2026-12-02"
+ },
+ "a_medida": true
+}
