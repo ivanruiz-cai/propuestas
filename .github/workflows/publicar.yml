@@ -16,6 +16,7 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Armar webs y propuestas
@@ -32,11 +33,12 @@ jobs:
       - name: Esperar a que GitHub Pages publique
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          for i in $(seq 1 60); do
+          for i in $(seq 1 45); do
             j=$(gh api repos/${{ github.repository }}/pages/builds/latest)
             st=$(echo "$j" | jq -r .status); c=$(echo "$j" | jq -r .commit)
             echo "$i $st $c"
-            if [ "$st" = "built" ] && [ "$c" = "${{ steps.subir.outputs.sha }}" ]; then sleep 60; exit 0; fi
+            git fetch -q origin
+            if [ "$st" = "built" ] && git merge-base --is-ancestor "${{ steps.subir.outputs.sha }}" "$c" 2>/dev/null; then sleep 45; exit 0; fi
             sleep 20
           done
           echo "Pages tardó demasiado; se mide igual"; sleep 30
