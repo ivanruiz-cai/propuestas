@@ -755,5 +755,12 @@
   "barrio": "",
   "web": "https://grimaldibriganti.com/",
   "rubro": "abogados"
+ },
+ {
+  "slug": "assad",
+  "nombre": "Estudio Assad & Asociados",
+  "barrio": "",
+  "web": "https://estudioassad.com.ar/",
+  "rubro": "abogados"
  }
 ]

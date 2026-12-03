@@ -1,0 +1,141 @@
+{
+ "slug": "svyasoc",
+ "rubro": "abogados",
+ "name": "Salisky, Vaena & Asoc.",
+ "brand": "Salisky, Vaena & Asoc.",
+ "registro": "",
+ "barrio": "Belgrano",
+ "kicker_hero": "Estudio jurídico contable · Belgrano",
+ "desc": "Salisky, Vaena & Asoc., Av. Monroe 3225, Belgrano: estudio jurídico contable para sociedades, causas penales tributarias, sucesiones y mediaciones.",
+ "h1": [
+  "Prevenir antes",
+  "que litigar."
+ ],
+ "lead": "Abogados y contadores en Av. Monroe 3225, Belgrano: empresas, causas penales tributarias, familia y sucesiones. Reuniones presenciales o virtuales.",
+ "street": "Av. Monroe 3225, 1.º B",
+ "addr_lines": [
+  "Av. Monroe 3225, 1.º B,",
+  "Belgrano, CABA"
+ ],
+ "email": "info@svyasociados.com",
+ "instagram": "https://www.instagram.com/saliskyvaena",
+ "instagram_show": "@saliskyvaena",
+ "wa": "5491124538863",
+ "phones": [
+  "5032-8709"
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "9 a 18 h"
+  ]
+ ],
+ "facts": [
+  [
+   "Dirección",
+   "Av. Monroe 3225, 1.º B"
+  ],
+  [
+   "Horario",
+   "Lunes a viernes, 9 a 18"
+  ],
+  [
+   "Abogado",
+   "Dr. Lucio Salisky, CPACF T.º 140 F.º 261"
+  ],
+  [
+   "Fundado",
+   "En 2009"
+  ]
+ ],
+ "groups": [
+  [
+   "Empresas y comercio",
+   [
+    "Armar o reformar una sociedad",
+    "Contratos y temas comerciales",
+    "Concurso, quiebra o deudas de la empresa",
+    "Reclamos laborales",
+    "Negocios agropecuarios"
+   ]
+  ],
+  [
+   "Penal, fisco y aduana",
+   [
+    "Una causa penal",
+    "Delitos tributarios o económicos",
+    "Inspección o ajuste del fisco",
+    "Temas de aduana",
+    "Reclamos ante el Estado"
+   ]
+  ],
+  [
+   "Familia, bienes y conflictos",
+   [
+    "Sucesión de un familiar",
+    "Temas de familia",
+    "Compra, venta u obra de un inmueble",
+    "Reclamo como consumidor",
+    "Mediación antes del juicio",
+    "Juicios y arbitrajes"
+   ]
+  ],
+  [
+   "Lo contable, en el mismo estudio",
+   [
+    "Impuestos y planificación fiscal",
+    "Liquidación de sueldos",
+    "Auditoría y balances",
+    "Peritaje contable en un juicio"
+   ]
+  ]
+ ],
+ "chips": [
+  "Sociedad",
+  "Fisco",
+  "Aduana",
+  "Sucesión",
+  "Mediación",
+  "Sueldos"
+ ],
+ "tram_h2": "Áreas del estudio",
+ "tram_lead": "Buscá tu tema y escribinos por WhatsApp o por correo.",
+ "process": {
+  "kicker": "Primera reunión",
+  "nav": "Cómo trabajamos",
+  "h2": "Cómo sigue tu consulta",
+  "steps": [
+   {
+    "h": "Contanos tu situación",
+    "p": "Por WhatsApp, al 5032-8709 o por correo, de lunes a viernes de 9 a 18.",
+    "note": "Consulta recibida"
+   },
+   {
+    "h": "Nos reunimos",
+    "p": "En Monroe 3225 o por videollamada, con uno o más profesionales según el caso.",
+    "note": "Presencial o virtual"
+   },
+   {
+    "h": "Buscamos un acuerdo",
+    "p": "Si el conflicto ya está planteado, intentamos resolverlo con un acuerdo antes del juicio.",
+    "note": "Vía prejudicial"
+   },
+   {
+    "h": "Si hace falta, el juicio",
+    "p": "Te representamos en cada etapa del proceso y ante los distintos tribunales.",
+    "note": "Representación judicial"
+   }
+  ],
+  "paper": [
+   "CONSULTANTE",
+   "HECHOS",
+   "DOCUMENTACIÓN",
+   "ACUERDO",
+   "PRESENTACIÓN"
+  ]
+ },
+ "ext": null,
+ "contact_h2": "Vení a Av. Monroe 3225",
+ "theme": "bosque",
+ "lote": "2026-12-03"
+}

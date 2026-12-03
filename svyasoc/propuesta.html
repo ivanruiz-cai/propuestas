@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Propuesta de web nueva para Salisky, Vaena &amp; Asoc. · CAI Launch</title>
+<meta name="description" content="Así se vería la nueva web de Salisky, Vaena &amp; Asoc., en computadora y en celular.">
+<meta property="og:title" content="Tu web nueva, Salisky, Vaena &amp; Asoc."><meta property="og:description" content="Mirala en computadora y en celular. Se recorre sola.">
+<meta name="robots" content="noindex">
+<style>@font-face{font-family:"Fraunces";src:url("../assets/fonts/fraunces.woff2") format("woff2");font-weight:100 900}@font-face{font-family:"Instrument Sans";src:url("../assets/fonts/instrument-sans.woff2") format("woff2");font-weight:400 700}
+:root{--tint:#EEEFE4;--tint2:#B98F4E}
+
+:root{--bg:#0E1013;--ink:#EEF0F2;--muted:#9BA3AD;--line:rgba(238,240,242,.12)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Instrument Sans",system-ui,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}.w{width:min(1320px,100% - 32px);margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-size:.92rem;color:var(--muted)}
+.top b{white-space:nowrap;color:var(--ink);font-family:Fraunces,serif;font-weight:600;font-size:1.1rem;letter-spacing:-.01em}
+.intro{padding:28px 0 22px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px}
+h1{font-family:Fraunces,serif;font-weight:350;font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.02;letter-spacing:-.02em;margin:0;max-width:18ch}
+.intro p{margin:12px 0 0;color:var(--muted);max-width:52ch}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px}
+.ctrl button,.ctrl a{font:inherit;font-size:.92rem;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:8px}
+.ctrl [aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.stage{position:relative;display:grid;grid-template-columns:1fr auto;gap:36px;align-items:center;padding:34px;border-radius:28px;background:radial-gradient(ellipse at 30% 20%,color-mix(in srgb,var(--tint) 38%,transparent),transparent 60%),#16191D;overflow:hidden}
+.stage[data-view=desk]{grid-template-columns:1fr}.stage[data-view=desk] .phone{display:none}
+.stage[data-view=phone]{grid-template-columns:1fr;justify-items:center}.stage[data-view=phone] .laptop{display:none}
+.laptop{min-width:0}
+.bar{display:flex;align-items:center;gap:10px;background:#24282E;border-radius:12px 12px 0 0;padding:10px 14px}
+.bar i{width:11px;height:11px;border-radius:50%;background:#3B4048}.bar i:nth-child(1){background:#FF5F57}.bar i:nth-child(2){background:#FEBC2E}.bar i:nth-child(3){background:#28C840}
+.url{flex:1;margin-left:10px;background:#16191D;border-radius:8px;padding:6px 12px;font-size:.82rem;color:#C3C9D0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.screen{position:relative;overflow:hidden;background:#fff;border-radius:0 0 12px 12px;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.screen iframe{position:absolute;left:0;top:0;border:0;transform-origin:0 0;background:#fff}
+.phone{width:var(--pw,300px);padding:34px 11px 16px;border-radius:44px;background:#060708;box-shadow:0 0 0 2px #2A2E34,0 40px 80px -30px rgba(0,0,0,.8);position:relative}
+.phone .screen{border-radius:8px 8px 30px 30px}
+.phone::before{content:"";position:absolute;top:12px;left:50%;width:74px;height:12px;margin-left:-37px;border-radius:10px;background:#1C1F23}
+.hint{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);background:rgba(14,16,19,.82);backdrop-filter:blur(8px);padding:8px 14px;border-radius:999px;font-size:.85rem;color:#DDE1E5;pointer-events:none;transition:opacity .4s;white-space:nowrap}
+.hint.off{opacity:0}
+.facts{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;padding:56px 0 24px;align-items:center}
+.facts h2{font-family:Fraunces,serif;font-weight:350;font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.15;margin:0}
+.bars{display:grid;gap:14px}
+.brow{display:grid;grid-template-columns:110px 1fr auto;gap:14px;align-items:center;font-size:.95rem}
+.brow span:first-child{color:var(--muted)}
+.track{height:12px;border-radius:6px;background:#23272D;overflow:hidden}
+.track b{display:block;height:100%;border-radius:6px;background:#5C636D;width:0;transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.brow.new .track b{background:var(--tint2)}
+.brow em{font-style:normal;font-variant-numeric:tabular-nums;min-width:48px;text-align:right}
+.src{font-size:.82rem;color:var(--muted);margin-top:10px}
+.facts.two{grid-template-columns:1fr;gap:28px}.facts.two h2{max-width:30ch}
+.devs{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.dev{border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:22px 24px}
+.dev h3{font-family:Fraunces,serif;font-weight:400;font-size:1.25rem;margin:0 0 16px}
+.score{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:18px 0 0;padding-top:14px;border-top:1px solid rgba(255,255,255,.1);font-size:.95rem}
+.score span{color:var(--muted)}.score strong{font-weight:500;font-variant-numeric:tabular-nums;font-size:1.15rem}.score i{font-style:normal;color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.dnote{margin:12px 0 0;font-size:.88rem;color:var(--muted)}
+.facts.two .src{margin-top:0}
+.inc{padding:40px 0 30px;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1.4fr;gap:40px}
+.inc h2{font-family:Fraunces,serif;font-weight:350;font-size:clamp(1.6rem,3vw,2.4rem);margin:0}
+.inc ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.inc li{padding:14px 0;border-bottom:1px solid var(--line)}
+.cta{margin:30px 0 70px;padding:36px;border-radius:24px;background:var(--ink);color:var(--bg);display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px}
+.cta p{margin:0;font-family:Fraunces,serif;font-size:clamp(1.3rem,2.4vw,1.9rem);line-height:1.2;max-width:30ch}
+.cta a{background:#25D366;color:#062E15;text-decoration:none;font-weight:700;padding:16px 24px;border-radius:999px}
+.price{font-family:"Instrument Sans",sans-serif;font-size:1rem;opacity:.7;display:block;margin-top:8px}
+footer{padding:0 0 40px;color:var(--muted);font-size:.85rem}
+@media (max-width:900px){
+ .stage{padding:18px;border-radius:20px;grid-template-columns:1fr}
+ .stage[data-view=both] .laptop{display:none}.stage[data-view=both]{justify-items:center}
+ .facts,.inc,.devs{grid-template-columns:1fr;gap:24px}.inc ul{grid-template-columns:1fr}
+ .ctrl .both{display:none}.cta{padding:26px}
+}
+</style></head>
+<body>
+<div class="w">
+<div class="top"><b>CAI Launch</b><span>Propuesta para Salisky, Vaena &amp; Asoc.</span></div>
+<section class="intro"><div><h1>Así se vería tu nueva web</h1><p>Se recorre sola, en computadora y en celular. Tocala para explorarla vos.</p></div>
+<div class="ctrl" role="group" aria-label="Vista">
+<button type="button" class="both" data-v="both" aria-pressed="true">Las dos</button>
+<button type="button" data-v="desk" aria-pressed="false">Computadora</button>
+<button type="button" data-v="phone" aria-pressed="false">Celular</button>
+<button type="button" id="pp" aria-pressed="false">Pausar</button>
+<a href="index.html" target="_blank" rel="noopener">Abrir completa</a>
+</div></section>
+<section class="stage" data-view="both" aria-label="Vista previa de la web nueva">
+<div class="laptop"><div class="bar"><i></i><i></i><i></i><div class="url">svyasociados.com.ar</div></div><div class="screen" id="sd"><iframe title="Web nueva en computadora" data-src="index.html?tour=1" data-w="1440" data-h="900" loading="lazy"></iframe></div></div>
+<div class="phone"><div class="screen" id="sp"><iframe title="Web nueva en celular" data-src="index.html?tour=1" data-w="390" data-h="844" loading="lazy"></iframe></div></div>
+<div class="hint" id="hint">Se recorre sola · tocala para explorarla</div>
+</section>
+<section class="facts"><h2>En un celular, tu web tarda 15,2 segundos en mostrar su contenido.</h2><div><div class="bars"><div class="brow"><span>Tu web hoy</span><div class="track"><b data-w="217.1"></b></div><em>15,2 s</em></div><div class="brow new"><span>Esta web</span><div class="track"><b data-w="0.0"></b></div><em>midiendo</em></div></div><p class="src">Segundos hasta ver el contenido principal en un celular. Medido con PageSpeed Insights de Google el 2 de diciembre de 2026; la web nueva, con la misma simulación de celular.</p></div></section>
+<section class="inc"><h2>Qué incluye</h2><ul><li>Diseño a medida, con animaciones</li><li>Versión pensada para el celular</li><li>Buscador de temas que abre WhatsApp</li><li>Botón de WhatsApp siempre visible</li><li>Publicación en tu dominio, sin tocar tu correo</li><li>Medición de clics y mapa de calor, con informe al mes</li></ul></section>
+<section class="cta"><p>Si te gusta, respondé el WhatsApp con un sí y la dejamos publicada esta semana.</p></section>
+<footer>Vista previa preparada por CAI Launch con los datos de tu web actual. Textos, fotos y colores se ajustan con vos.</footer>
+</div>
+<script>
+(function(){
+  var stage = document.querySelector('.stage'), frames = Array.prototype.slice.call(document.querySelectorAll('.screen iframe'));
+  var small = function(){ return window.innerWidth <= 900; };
+  function fit(){
+    var sd = document.getElementById('sd'), sp = document.getElementById('sp'), phone = document.querySelector('.phone');
+    var pw = small() ? Math.min(window.innerWidth - 70, 360) : Math.min(320, Math.max(250, window.innerHeight * .42));
+    phone.style.setProperty('--pw', pw + 'px');
+    frames.forEach(function(f){
+      var box = f.parentElement, w = +f.dataset.w, h = +f.dataset.h, bw = box.clientWidth || (box === sp ? pw - 22 : 600), k = bw / w;
+      f.style.width = w + 'px'; f.style.height = h + 'px'; f.style.transform = 'scale(' + k + ')';
+      box.style.height = (h * k) + 'px';
+    });
+  }
+  function show(v){
+    stage.dataset.view = v;
+    document.querySelectorAll('[data-v]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.v === v)); });
+    frames.forEach(function(f){
+      var vis = f.offsetParent !== null;
+      if (vis && !f.src) f.src = f.dataset.src;
+      if (f.contentWindow) try { f.contentWindow.postMessage({ tour: vis && !paused ? 'play' : 'stop' }, '*'); } catch(e){}
+    });
+    fit();
+  }
+  var paused = false, pp = document.getElementById('pp');
+  pp.addEventListener('click', function(){
+    paused = !paused; pp.textContent = paused ? 'Seguir recorrido' : 'Pausar'; pp.setAttribute('aria-pressed', String(paused));
+    frames.forEach(function(f){ if (f.contentWindow) f.contentWindow.postMessage({ tour: paused ? 'stop' : 'play' }, '*'); });
+  });
+  window.addEventListener('message', function(e){ if (e.data && e.data.tour === 'stopped') document.getElementById('hint').classList.add('off'); });
+  document.querySelectorAll('[data-v]').forEach(function(b){ b.addEventListener('click', function(){ show(b.dataset.v); }); });
+  window.addEventListener('resize', fit);
+  show(small() ? 'phone' : 'both');
+  function again(){ if (frames.some(function(f){ return !f.src; })) show(stage.dataset.view === 'phone' && !small() ? 'both' : stage.dataset.view); }
+  window.addEventListener('load', again); document.addEventListener('visibilitychange', again); setTimeout(again, 1200);
+  // barras de velocidad
+  var io = new IntersectionObserver(function(es){ es.forEach(function(en){ if (en.isIntersecting) { en.target.querySelectorAll('b[data-w]').forEach(function(b, i){ setTimeout(function(){ b.style.width = b.dataset.w + '%'; }, i * 500); }); io.unobserve(en.target); } }); }, { threshold: .4 });
+  document.querySelectorAll('.bars').forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body></html>

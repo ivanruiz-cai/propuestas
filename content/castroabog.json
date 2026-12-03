@@ -1,0 +1,132 @@
+{
+ "slug": "castroabog",
+ "rubro": "abogados",
+ "name": "Castro Abogados",
+ "brand": "Castro Abogados",
+ "registro": "",
+ "barrio": "Villa Urquiza",
+ "kicker_hero": "Previsional y sucesiones · Villa Urquiza",
+ "desc": "Castro Abogados, Av. Triunvirato 3892, Villa Urquiza: trámite de jubilación o pensión, reclamos ante ANSES y sucesiones en CABA y Provincia.",
+ "h1": [
+  "Conocé tu haber",
+  "antes de jubilarte."
+ ],
+ "lead": "Jubilaciones, pensiones, reclamos ante ANSES y sucesiones en Av. Triunvirato 3892, Villa Urquiza. Te atienden las abogadas María Luján y María Anabella Castro.",
+ "street": "Av. Triunvirato 3892, piso 2, of. 1",
+ "addr_lines": [
+  "Av. Triunvirato 3892, piso 2, of. 1,",
+  "Villa Urquiza, CABA"
+ ],
+ "email": "info@castro-abogados.com.ar",
+ "instagram": "",
+ "instagram_show": "",
+ "wa": "5491169320362",
+ "phones": [
+  "4523-2051"
+ ],
+ "hours": [],
+ "facts": [
+  [
+   "Abogadas",
+   "María Luján y María Anabella Castro"
+  ],
+  [
+   "Experiencia",
+   "Más de 20 años"
+  ],
+  [
+   "Dirección",
+   "Av. Triunvirato 3892, piso 2"
+  ],
+  [
+   "Sucesiones",
+   "Presupuesto antes de iniciar"
+  ]
+ ],
+ "groups": [
+  [
+   "Jubilación y pensión",
+   [
+    "Quiero jubilarme",
+    "Trámite de pensión",
+    "Me faltan años de aportes",
+    "Faltan años en mi historia laboral",
+    "¿Cuánto voy a cobrar?"
+   ]
+  ],
+  [
+   "Reclamos ante ANSES",
+   [
+    "Liquidaron mal mi jubilación",
+    "Me deben retroactivos",
+    "Reajuste del haber"
+   ]
+  ],
+  [
+   "Sucesiones",
+   [
+    "Falleció sin testamento",
+    "Sucesión con testamento",
+    "Sucesión en CABA o Provincia",
+    "Me faltan papeles para iniciarla",
+    "Vender el inmueble heredado"
+   ]
+  ],
+  [
+   "Planificar la herencia",
+   [
+    "Hacer un testamento",
+    "Testamento de puño y letra",
+    "Testamento ante escribano"
+   ]
+  ]
+ ],
+ "chips": [
+  "Jubilación",
+  "Pensión",
+  "ANSES",
+  "Moratoria",
+  "Sucesión",
+  "Testamento"
+ ],
+ "tram_h2": "Jubilaciones y sucesiones",
+ "tram_lead": "Buscá tu caso y consultanos por WhatsApp.",
+ "process": {
+  "kicker": "Tu jubilación",
+  "nav": "Tu jubilación",
+  "h2": "Cómo sigue tu trámite jubilatorio",
+  "steps": [
+   {
+    "h": "Consultanos",
+    "p": "Por WhatsApp, por teléfono o en Av. Triunvirato 3892, piso 2.",
+    "note": "Consulta recibida"
+   },
+   {
+    "h": "Revisamos tus aportes",
+    "p": "Si en tu historia laboral de ANSES faltan años, vemos cómo reconocerlos o completarlos con las moratorias vigentes.",
+    "note": "Aportes revisados"
+   },
+   {
+    "h": "Calculamos tu haber",
+    "p": "Antes de iniciar, reunimos la información y calculamos el monto que te corresponde.",
+    "note": "Haber calculado"
+   },
+   {
+    "h": "Hacemos el trámite",
+    "p": "Presentamos tu jubilación o pensión ante ANSES y, si liquida mal, reclamamos.",
+    "note": "Sin pago adelantado"
+   }
+  ],
+  "paper": [
+   "TITULAR",
+   "HISTORIA LABORAL",
+   "APORTES",
+   "HABER",
+   "PRESENTACIÓN"
+  ]
+ },
+ "ext": null,
+ "contact_h2": "Hacenos tu consulta",
+ "theme": "tinta",
+ "lote": "2026-12-03"
+}

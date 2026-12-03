@@ -1,0 +1,138 @@
+{
+ "slug": "reinke",
+ "rubro": "abogados",
+ "name": "Reinke Abogados",
+ "brand": "Reinke Abogados",
+ "registro": "",
+ "barrio": "Villa Urquiza",
+ "kicker_hero": "Estudio jurídico · Villa Urquiza",
+ "desc": "Reinke Abogados, Av. Álvarez Thomas 2693, Villa Urquiza: divorcios, despidos, defensas penales y sucesiones, con honorarios accesibles.",
+ "h1": [
+  "Sabés en qué etapa",
+  "está tu caso."
+ ],
+ "lead": "Familia, trabajo, causas penales, daños y cobranzas en Av. Álvarez Thomas 2693, Villa Urquiza. Te atiende el Dr. Ricardo Gustavo Reinke.",
+ "street": "Av. Álvarez Thomas 2693",
+ "addr_lines": [
+  "Av. Álvarez Thomas 2693,",
+  "Villa Urquiza, CABA"
+ ],
+ "email": "info@reinkeabogados.com.ar",
+ "instagram": "",
+ "instagram_show": "",
+ "wa": "5491140452782",
+ "phones": [
+  "2112-6306"
+ ],
+ "hours": [],
+ "facts": [
+  [
+   "Dirección",
+   "Av. Álvarez Thomas 2693"
+  ],
+  [
+   "A cargo",
+   "Dr. Ricardo Gustavo Reinke"
+  ],
+  [
+   "Atención",
+   "CABA y Provincia de Buenos Aires"
+  ],
+  [
+   "Honorarios",
+   "Con facilidades de pago"
+  ]
+ ],
+ "groups": [
+  [
+   "Familia y sucesiones",
+   [
+    "Divorcio de común acuerdo",
+    "Cuota alimentaria",
+    "Régimen de visitas",
+    "Sucesión con o sin testamento",
+    "Buscar bienes o sucesiones iniciadas"
+   ]
+  ],
+  [
+   "Trabajo",
+   [
+    "Me despidieron",
+    "Trabajo en negro",
+    "Me pagan de menos",
+    "Acoso laboral",
+    "Conciliación laboral obligatoria"
+   ]
+  ],
+  [
+   "Derecho penal",
+   [
+    "Defensa en una causa penal",
+    "Detuvieron a un familiar",
+    "Quiero hacer una denuncia",
+    "Estafa, amenazas o usurpación",
+    "Recuperar un vehículo secuestrado",
+    "Juicio oral"
+   ]
+  ],
+  [
+   "Daños y cobranzas",
+   [
+    "Accidente de tránsito",
+    "Mala praxis médica",
+    "Reclamo a la aseguradora",
+    "Me deben alquileres o expensas",
+    "Cheques, pagarés o facturas impagas",
+    "Levantar un embargo o inhibición"
+   ]
+  ]
+ ],
+ "chips": [
+  "Divorcio",
+  "Despido",
+  "Alimentos",
+  "Excarcelación",
+  "Choque",
+  "Cobranza"
+ ],
+ "tram_h2": "Áreas de práctica",
+ "tram_lead": "Buscá tu caso. Si no lo encontrás, llamanos o escribinos.",
+ "process": {
+  "kicker": "Primera consulta",
+  "nav": "Cómo trabajamos",
+  "h2": "Qué pasa después de tu consulta",
+  "steps": [
+   {
+    "h": "Contanos qué pasó",
+    "p": "Por WhatsApp, por teléfono, por correo o en la oficina de Álvarez Thomas 2693.",
+    "note": "Consulta directa"
+   },
+   {
+    "h": "Vemos tu situación",
+    "p": "Te explicamos las opciones, también la mediación o un acuerdo antes del juicio.",
+    "note": "Opciones claras"
+   },
+   {
+    "h": "Acordamos los honorarios",
+    "p": "Honorarios accesibles, con facilidades de pago.",
+    "note": "Facilidades de pago"
+   },
+   {
+    "h": "Seguimos cada etapa",
+    "p": "Te mantenemos al tanto en cada fase del proceso, en CABA o en Provincia.",
+    "note": "Caso al día"
+   }
+  ],
+  "paper": [
+   "CONSULTANTE",
+   "HECHOS",
+   "DOCUMENTACIÓN",
+   "ESTRATEGIA",
+   "PRESENTACIÓN"
+  ]
+ },
+ "ext": null,
+ "contact_h2": "Vení a Álvarez Thomas",
+ "theme": "cobalto",
+ "lote": "2026-12-03"
+}

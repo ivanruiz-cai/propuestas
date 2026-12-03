@@ -1,0 +1,128 @@
+{
+ "slug": "orero",
+ "rubro": "abogados",
+ "name": "Estudio Jurídico Orero",
+ "brand": "Estudio Jurídico Orero",
+ "registro": "",
+ "barrio": "Belgrano",
+ "kicker_hero": "Abogados previsionalistas · Belgrano",
+ "desc": "Estudio Jurídico Orero, La Pampa 2219, Belgrano: jubilación docente ante ANSES e IPS, moratoria, juicios de reajuste y sucesiones.",
+ "h1": [
+  "Jubilación docente,",
+  "ANSES o IPS."
+ ],
+ "lead": "Jubilaciones docentes y ordinarias ante ANSES e IPS, reajustes y sucesiones, desde La Pampa 2219, Belgrano. Una familia de abogados previsionalistas.",
+ "street": "La Pampa 2219, 2.º D",
+ "addr_lines": [
+  "La Pampa 2219, 2.º D,",
+  "Belgrano, CABA"
+ ],
+ "email": "estudioorero@gmail.com",
+ "instagram": "",
+ "instagram_show": "",
+ "wa": "5491122543499",
+ "phones": [
+  "4782-8467"
+ ],
+ "hours": [],
+ "facts": [
+  [
+   "Dirección",
+   "La Pampa 2219, 2.º D"
+  ],
+  [
+   "Abogados",
+   "María Alejandra y Juan Pablo Orero"
+  ],
+  [
+   "Teléfono",
+   "4782-8467"
+  ],
+  [
+   "Reajustes",
+   "Hace 10 años contra ANSES"
+  ]
+ ],
+ "groups": [
+  [
+   "Jubilación docente",
+   [
+    "Docente de cualquier nivel",
+    "Docente de CABA (ANSES)",
+    "Docente de Provincia (IPS)",
+    "Aportes en otras provincias"
+   ]
+  ],
+  [
+   "Jubilación ordinaria",
+   [
+    "Quiero jubilarme",
+    "¿Puedo jubilarme sin aportes?",
+    "Jubilarme con moratoria",
+    "Trabajé en otro país"
+   ]
+  ],
+  [
+   "Reajustes",
+   [
+    "ANSES me paga de menos",
+    "Juicio de reajuste contra ANSES"
+   ]
+  ],
+  [
+   "Sucesiones",
+   [
+    "Sucesión en Capital",
+    "Sucesión en Provincia"
+   ]
+  ]
+ ],
+ "chips": [
+  "Docente",
+  "IPS",
+  "ANSES",
+  "Moratoria",
+  "Reajuste",
+  "Sucesión"
+ ],
+ "tram_h2": "Jubilaciones, reajustes y sucesiones",
+ "tram_lead": "Buscá tu caso y consultanos por WhatsApp.",
+ "process": {
+  "kicker": "Primera consulta",
+  "nav": "Tu jubilación",
+  "h2": "Cómo arranca tu jubilación",
+  "steps": [
+   {
+    "h": "Consultanos",
+    "p": "Por WhatsApp, al 4782-8467 o en La Pampa 2219. También atendemos en San Martín.",
+    "note": "Consulta directa"
+   },
+   {
+    "h": "Vemos dónde aportaste",
+    "p": "ANSES, IPS u otra provincia, y convenios internacionales si trabajaste afuera.",
+    "note": "Caja definida"
+   },
+   {
+    "h": "¿Te faltan aportes?",
+    "p": "Vemos si podés jubilarte con la moratoria vigente.",
+    "note": "Moratoria evaluada"
+   },
+   {
+    "h": "Iniciamos el trámite",
+    "p": "Presentamos tu jubilación. Si después ANSES no paga lo que corresponde por ley, está el juicio de reajuste.",
+    "note": "Seguimiento del caso"
+   }
+  ],
+  "paper": [
+   "DOCENTE",
+   "SERVICIOS",
+   "APORTES",
+   "CAJA",
+   "PRESENTACIÓN"
+  ]
+ },
+ "ext": null,
+ "contact_h2": "Vení a La Pampa 2219",
+ "theme": "tinta",
+ "lote": "2026-12-03"
+}
