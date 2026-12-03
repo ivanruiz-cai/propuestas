@@ -1,0 +1,24 @@
+{
+ "slug": "sanchezferre",
+ "nombre": "Estudio Jurídico Sánchez Ferré",
+ "barrio": "",
+ "web": "https://estudiosanchezferre.com.ar/",
+ "whatsapp": "5491133544162",
+ "rubro": "abogados",
+ "estado": "descartado",
+ "host": "estudiosanchezferre.com.ar",
+ "antes": {
+  "mob": {
+   "s": 2.9,
+   "nota": 94,
+   "cls": 0.004
+  },
+  "desk": {
+   "s": 0.5,
+   "nota": 100,
+   "cls": 0.001
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Web rápida (celular 2.9 s, nota 94)"
+}

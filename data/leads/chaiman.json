@@ -1,0 +1,24 @@
+{
+ "slug": "chaiman",
+ "nombre": "Estudio Chaiman",
+ "barrio": "",
+ "web": "https://estudiochaiman.com.ar/",
+ "whatsapp": "5491158432195",
+ "rubro": "abogados",
+ "estado": "descartado",
+ "host": "estudiochaiman.com.ar",
+ "antes": {
+  "mob": {
+   "s": 1.5,
+   "nota": 90,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.4,
+   "nota": 94,
+   "cls": 0.133
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Web rápida (celular 1.5 s, nota 90)"
+}

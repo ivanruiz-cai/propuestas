@@ -1,0 +1,24 @@
+{
+ "slug": "esparza",
+ "nombre": "Dra. Andrea Esparza",
+ "barrio": "",
+ "web": "https://draandreaesparza.com/",
+ "whatsapp": "5491155617919",
+ "rubro": "abogados",
+ "estado": "descartado",
+ "host": "draandreaesparza.com",
+ "antes": {
+  "mob": {
+   "s": 1.0,
+   "nota": 100,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.4,
+   "nota": 100,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Web rápida (celular 1.0 s, nota 100)"
+}

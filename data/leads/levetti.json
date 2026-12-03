@@ -1,0 +1,24 @@
+{
+ "slug": "levetti",
+ "nombre": "Estudio Jurídico Norberto Levetti",
+ "barrio": "",
+ "web": "https://estudiojuridiconorbertolevetti.com.ar/",
+ "whatsapp": "5492215680310",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "estudiojuridiconorbertolevetti.com.ar",
+ "antes": {
+  "mob": {
+   "s": 7.2,
+   "nota": 72,
+   "cls": 0.0
+  },
+  "desk": {
+   "s": 2.0,
+   "nota": 90,
+   "cls": 0.0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 7.2 s, nota 72"
+}

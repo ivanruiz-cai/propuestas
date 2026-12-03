@@ -1,0 +1,24 @@
+{
+ "slug": "gdt",
+ "nombre": "GDT Abogados",
+ "barrio": "",
+ "web": "https://gdtabogados.com/",
+ "whatsapp": "5491133166267",
+ "rubro": "abogados",
+ "estado": "descartado",
+ "host": "gdtabogados.com",
+ "antes": {
+  "mob": {
+   "s": 2.9,
+   "nota": 92,
+   "cls": 0
+  },
+  "desk": {
+   "s": 1.1,
+   "nota": 94,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Web rápida (celular 2.9 s, nota 92)"
+}

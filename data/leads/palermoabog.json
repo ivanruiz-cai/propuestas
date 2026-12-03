@@ -1,0 +1,24 @@
+{
+ "slug": "palermoabog",
+ "nombre": "Palermo Abogados",
+ "barrio": "",
+ "web": "https://palermoabogados.ar/",
+ "whatsapp": "",
+ "rubro": "abogados",
+ "estado": "descartado",
+ "host": "palermoabogados.ar",
+ "antes": {
+  "mob": {
+   "s": 4.8,
+   "nota": 46,
+   "cls": 0.592
+  },
+  "desk": {
+   "s": 2.0,
+   "nota": 62,
+   "cls": 0.662
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

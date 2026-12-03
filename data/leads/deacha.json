@@ -1,0 +1,24 @@
+{
+ "slug": "deacha",
+ "nombre": "Estudio de Acha",
+ "barrio": "",
+ "web": "https://abogados.estudiodeacha.com.ar/",
+ "whatsapp": "5491176120908",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "abogados.estudiodeacha.com.ar",
+ "antes": {
+  "mob": {
+   "s": 8.5,
+   "nota": 58,
+   "cls": 0.0
+  },
+  "desk": {
+   "s": 1.2,
+   "nota": 63,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 8.5 s, nota 58"
+}

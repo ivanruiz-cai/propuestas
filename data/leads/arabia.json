@@ -1,0 +1,24 @@
+{
+ "slug": "arabia",
+ "nombre": "Arabia y Asociados",
+ "barrio": "",
+ "web": "https://www.arabiayasociados.com.ar/",
+ "whatsapp": "5491123626037",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "arabiayasociados.com.ar",
+ "antes": {
+  "mob": {
+   "s": 6.3,
+   "nota": 60,
+   "cls": 0.026
+  },
+  "desk": {
+   "s": 1.2,
+   "nota": 94,
+   "cls": 0.0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 6.3 s, nota 60"
+}

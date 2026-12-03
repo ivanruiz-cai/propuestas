@@ -1,0 +1,10 @@
+{
+ "slug": "saavedraabog",
+ "nombre": "Estudio Saavedra Abogados",
+ "barrio": "",
+ "web": "https://www.estudio-saavedra.com/",
+ "whatsapp": "",
+ "rubro": "abogados",
+ "estado": "sin_web",
+ "motivo": "La web no abre: HTTPError"
+}

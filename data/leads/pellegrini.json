@@ -1,0 +1,24 @@
+{
+ "slug": "pellegrini",
+ "nombre": "Estudio Pellegrini",
+ "barrio": "",
+ "web": "https://estudiopellegrini.net/",
+ "whatsapp": "",
+ "rubro": "abogados",
+ "estado": "descartado",
+ "host": "estudiopellegrini.net",
+ "antes": {
+  "mob": {
+   "s": 8.2,
+   "nota": 56,
+   "cls": 0.003
+  },
+  "desk": {
+   "s": 2.0,
+   "nota": 72,
+   "cls": 0.002
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

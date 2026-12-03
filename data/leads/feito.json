@@ -1,0 +1,24 @@
+{
+ "slug": "feito",
+ "nombre": "Feito Abogados",
+ "barrio": "",
+ "web": "https://feitoabogados.com.ar/",
+ "whatsapp": "5491130899563",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "feitoabogados.com.ar",
+ "antes": {
+  "mob": {
+   "s": 11.8,
+   "nota": 58,
+   "cls": 0.009
+  },
+  "desk": {
+   "s": 2.1,
+   "nota": 86,
+   "cls": 0.003
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 11.8 s, nota 58"
+}

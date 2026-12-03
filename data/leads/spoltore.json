@@ -1,0 +1,24 @@
+{
+ "slug": "spoltore",
+ "nombre": "Spoltore Maurin Abogados",
+ "barrio": "",
+ "web": "https://spoltoremaurin.com.ar/",
+ "whatsapp": "5491166170708",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "spoltoremaurin.com.ar",
+ "antes": {
+  "mob": {
+   "s": 7.7,
+   "nota": 72,
+   "cls": 0
+  },
+  "desk": {
+   "s": 1.8,
+   "nota": 72,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 7.7 s, nota 72"
+}

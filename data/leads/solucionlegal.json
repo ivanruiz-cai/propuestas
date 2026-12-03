@@ -1,0 +1,24 @@
+{
+ "slug": "solucionlegal",
+ "nombre": "Solución Legal Abogados",
+ "barrio": "",
+ "web": "https://solucionlegal.com.ar/",
+ "whatsapp": "5491138928664",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "solucionlegal.com.ar",
+ "antes": {
+  "mob": {
+   "s": 13.7,
+   "nota": 65,
+   "cls": 0.013
+  },
+  "desk": {
+   "s": 1.0,
+   "nota": 71,
+   "cls": 0.006
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 13.7 s, nota 65"
+}

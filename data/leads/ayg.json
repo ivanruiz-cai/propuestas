@@ -1,0 +1,24 @@
+{
+ "slug": "ayg",
+ "nombre": "AyG Abogados",
+ "barrio": "",
+ "web": "https://www.abogadosayg.com/",
+ "whatsapp": "5491159360995",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "abogadosayg.com",
+ "antes": {
+  "mob": {
+   "s": 5.3,
+   "nota": 70,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.9,
+   "nota": 99,
+   "cls": 0.034
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 5.3 s, nota 70"
+}
