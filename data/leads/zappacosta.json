@@ -1,0 +1,23 @@
+{
+ "slug": "zappacosta",
+ "nombre": "Escribana Zappacosta",
+ "barrio": "Villa Urquiza",
+ "web": "https://escribaniaurquiza.com.ar/",
+ "whatsapp": "",
+ "estado": "descartado",
+ "host": "escribaniaurquiza.com.ar",
+ "antes": {
+  "mob": {
+   "s": 12.7,
+   "nota": 74,
+   "cls": 0
+  },
+  "desk": {
+   "s": 2.5,
+   "nota": 86,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

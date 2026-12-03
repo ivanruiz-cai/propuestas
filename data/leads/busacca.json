@@ -1,0 +1,23 @@
+{
+ "slug": "busacca",
+ "nombre": "Escribanía Busacca",
+ "barrio": "Recoleta",
+ "web": "https://escribaniabusacca.com.ar/",
+ "whatsapp": "",
+ "estado": "descartado",
+ "host": "escribaniabusacca.com.ar",
+ "antes": {
+  "mob": {
+   "s": 8.5,
+   "nota": 60,
+   "cls": 0.044
+  },
+  "desk": {
+   "s": 1.9,
+   "nota": 79,
+   "cls": 0.014
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}
