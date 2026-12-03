@@ -152,5 +152,155 @@
   "barrio": "Palermo",
   "web": "http://www.escribaniacharlin.com.ar/",
   "whatsapp": "5491132476013"
+ },
+ {
+  "slug": "fg",
+  "nombre": "Escribanía FG",
+  "barrio": "Belgrano",
+  "web": "https://escribaniafg.com/"
+ },
+ {
+  "slug": "serebrisky",
+  "nombre": "Escribanía Serebrisky",
+  "barrio": "Belgrano",
+  "web": "https://www.escribaniaserebrisky.com/"
+ },
+ {
+  "slug": "bubisfirpo",
+  "nombre": "Escribanía Bubis-Firpo",
+  "barrio": "Belgrano",
+  "web": "https://www.estudio-firpo.com.ar/"
+ },
+ {
+  "slug": "cerianileyria",
+  "nombre": "Escribanía Ceriani, Leyria & Novaro",
+  "barrio": "Belgrano",
+  "web": "https://cerianicernadasleyrianovaro.com/"
+ },
+ {
+  "slug": "putignano",
+  "nombre": "Escribanía Virginia Putignano",
+  "barrio": "Palermo",
+  "web": "https://escribaniavp.com/"
+ },
+ {
+  "slug": "crespo",
+  "nombre": "Escribanía Crespo",
+  "barrio": "Palermo",
+  "web": "https://escribaniacrespo.com.ar/"
+ },
+ {
+  "slug": "cabuli",
+  "nombre": "Escribanía Cabuli Vecslir",
+  "barrio": "Palermo",
+  "web": "https://ecabuli.com.ar/"
+ },
+ {
+  "slug": "vg",
+  "nombre": "VG Escribanía",
+  "barrio": "Palermo",
+  "web": "https://vgescribania.com.ar/"
+ },
+ {
+  "slug": "copesscarano",
+  "nombre": "Escribanía Victoria Copes Scarano",
+  "barrio": "Palermo",
+  "web": "https://www.escribaniavictoriacopesscarano.com/"
+ },
+ {
+  "slug": "ruedayrueda",
+  "nombre": "Escribanía Rueda & Rueda",
+  "barrio": "Palermo",
+  "web": "https://ruedayrueda.com.ar/"
+ },
+ {
+  "slug": "dagostino",
+  "nombre": "Escribanía D'Agostino",
+  "barrio": "Núñez",
+  "web": "https://estudiokrell.blogspot.com/"
+ },
+ {
+  "slug": "caballero",
+  "nombre": "Caballero Escribanos",
+  "barrio": "Núñez",
+  "web": "https://www.caballeroescribanos.com/"
+ },
+ {
+  "slug": "amaral",
+  "nombre": "Escribanía Amaral",
+  "barrio": "Núñez",
+  "web": "https://www.amaral.com.ar/"
+ },
+ {
+  "slug": "canzani",
+  "nombre": "Escribanía C.C.",
+  "barrio": "Núñez",
+  "web": "https://escribaniacanzani.com/"
+ },
+ {
+  "slug": "salierno",
+  "nombre": "Escribanía Salierno",
+  "barrio": "Núñez",
+  "web": "https://escribaniasalierno.com.ar/"
+ },
+ {
+  "slug": "galdismith",
+  "nombre": "Escribanía Galdi & Smith",
+  "barrio": "Núñez",
+  "web": "https://www.escribaniasmith.com.ar/"
+ },
+ {
+  "slug": "solaribarrios",
+  "nombre": "Escribanía Solari Barrios",
+  "barrio": "Belgrano",
+  "web": "https://www.escribaniasolaribarrios.com.ar/"
+ },
+ {
+  "slug": "rodriguezpareja",
+  "nombre": "Escribanía Rodríguez Pareja",
+  "barrio": "Núñez",
+  "web": "https://escribaniarodriguez.com.ar/"
+ },
+ {
+  "slug": "vildosola",
+  "nombre": "Escribanía Vildósola",
+  "barrio": "Palermo",
+  "web": "https://www.escribaniavildosola.com.ar/"
+ },
+ {
+  "slug": "manganaro",
+  "nombre": "Escribanía Manganaro",
+  "barrio": "Palermo",
+  "web": "https://escribania.ar/"
+ },
+ {
+  "slug": "martinmata",
+  "nombre": "Escribanía Verónica Martín y Mata",
+  "barrio": "Belgrano",
+  "web": "https://www.escribaniavmartinmata.com.ar/"
+ },
+ {
+  "slug": "bruh",
+  "nombre": "Escribanía Bruh",
+  "barrio": "Belgrano",
+  "web": "https://www.escribaniaramosmejia.com.ar/"
+ },
+ {
+  "slug": "bmg",
+  "nombre": "Escribanía Berro Madero & Guerrero",
+  "barrio": "Belgrano",
+  "web": "https://www.escribaniabmg.com.ar/"
+ },
+ {
+  "slug": "grillo",
+  "nombre": "Escribanía Grillo",
+  "barrio": "Villa Urquiza",
+  "web": "https://escribaniagrillo.com/"
+ },
+ {
+  "slug": "cirulli",
+  "nombre": "Escribanía Cirulli",
+  "barrio": "Villa Urquiza",
+  "web": "https://www.escribaniacirulli.com.ar/"
  }
 ]
