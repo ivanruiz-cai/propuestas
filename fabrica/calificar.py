@@ -72,7 +72,7 @@ def leer(web):
         txt = re.sub(r"[ \t\r\f\v]+", " ", H.unescape("".join(t.out)))
         txt = re.sub(r"\n\s*\n+", "\n", txt).strip()
         alltext.append(f"=== {u} ({t.title.strip()}) ===\n{txt}")
-    emails = sorted(set(re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", raw_all)) - {"example@example.com"})
+    emails = sorted(e for e in set(re.findall(r"[\w.+-]+@[\w-]+\.[\w.]+", raw_all)) if not re.search(r"sentry|wixpress|example\.|\.(png|jpe?g|webp|svg)$", e))
     ig = sorted(set(re.findall(r"https?://(?:www\.)?instagram\.com/[A-Za-z0-9_.]+", raw_all)))
     tels = sorted(set(re.findall(r"tel:([+\d\s()-]{8,})", raw_all)))
     head = f"WEB: {final}\nWHATSAPP: {', '.join(wa_nums(raw_all))}\nCORREOS: {', '.join(emails[:5])}\nINSTAGRAM: {', '.join(ig[:3])}\nTELÉFONOS: {', '.join(t.strip() for t in tels[:5])}\n\n"

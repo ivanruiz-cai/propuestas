@@ -204,10 +204,10 @@ def normalize(c):
     wa = c["wa"]
     c.setdefault("wa_show", "+54 9 11 " + wa[-8:-4] + "-" + wa[-4:] if wa.startswith("54911") else "+" + wa)
     c.setdefault("brand_html", f'<span style="font-family:var(--display)">{E(c["brand"])}</span>')
-    c.setdefault("foot_line", ((("Registro Notarial " + c["registro"] + " · ") if c.get("registro") else "") + c.get("barrio", "") + ", CABA"))
+    c.setdefault("foot_line", ((("Registro Notarial " + c["registro"] + " · ") if c.get("registro") else "") + (c.get("barrio") + ", " if c.get("barrio") else "") + "CABA"))
     c.setdefault("title", f'{c["name"]} · {c.get("barrio", "")}')
-    c.setdefault("maps_q", c.get("street", "") + ", Buenos Aires")
-    c.setdefault("addr_html", "<br>".join(E(x) for x in c.get("addr_lines", [c.get("street", "")])))
+    c.setdefault("maps_q", (c.get("street") or c["name"]) + ", Buenos Aires")
+    c.setdefault("addr_html", "<br>".join(E(x) for x in (c.get("addr_lines") or [c.get("street") or "Ciudad de Buenos Aires"])))
     c.setdefault("email", "")
     c.setdefault("phones", [])
     c.setdefault("hours", [])

@@ -1,0 +1,27 @@
+{
+ "slug": "picasso", "name": "Picasso & Asociados", "brand": "Picasso & Asociados", "registro": "", "barrio": "Belgrano",
+ "desc": "Escribanía en CABA desde 1935, especializada en fideicomisos inmobiliarios, preventas, hipotecas, donaciones y poderes. Consultas por WhatsApp.",
+ "kicker_hero": "Escribanía en CABA · Desde 1935",
+ "h1": ["Del fideicomiso", "a la última unidad."],
+ "lead": "Tres generaciones de escribanos. Acompañamos a desarrolladoras desde la estructura jurídica del proyecto hasta la escritura de cada unidad.",
+ "street": "", "addr_lines": ["Ciudad de Buenos Aires", "Consultas y turnos por WhatsApp"], "email": "picassoyasociados@gmail.com",
+ "instagram": "https://www.instagram.com/picassoasociados", "instagram_show": "@picassoasociados",
+ "wa": "5491123956811", "phones": [], "hours": [],
+ "facts": [["Desde", "1935, tres generaciones"], ["Escribano titular", "Sergio Raúl Picasso"], ["Especialidad", "Fideicomisos inmobiliarios"], ["WhatsApp", "11 2395-6811"]],
+ "groups": [
+  ["Desarrollos inmobiliarios", ["Fideicomisos al costo", "Fideicomisos a la orden", "Preventa y unidades en pozo", "Aporte de inmuebles a sociedades"]],
+  ["Compraventa y garantías", ["Boletos de compraventa", "Hipotecas", "Permutas", "Daciones en pago"]],
+  ["Familia y vivienda", ["Afectación a vivienda", "Desafectación de vivienda", "Donaciones"]],
+  ["Otros trámites", ["Poderes", "Certificaciones"]]],
+ "chips": ["Fideicomiso", "Pozo", "Hipoteca", "Donación", "Poder"],
+ "tram_h2": "Cada etapa del negocio, escriturada", "tram_lead": "Buscá tu trámite y consultalo directo por WhatsApp.",
+ "process": {"kicker": "Para desarrolladoras", "nav": "Desarrollos", "h2": "Así acompañamos un proyecto, de punta a punta", "steps": [
+   {"h": "Estructuramos el proyecto", "p": "Armamos el fideicomiso o el aporte a la sociedad, con todos los socios e inversores.", "note": "Fideicomiso constituido"},
+   {"h": "Acompañamos la preventa", "p": "Boletos y cesiones de las unidades en pozo, en orden y a tiempo.", "note": "Boletos firmados"},
+   {"h": "Coordinamos los cierres", "p": "Transferencias ágiles, pensadas para decenas de cierres en simultáneo.", "note": "Cierres coordinados"},
+   {"h": "Escrituramos cada unidad", "p": "Hasta la última unidad, con la misma dedicación desde 1998.", "note": "Última unidad escriturada"}],
+   "paper": ["FIDUCIANTES", "FIDUCIARIO", "INMUEBLE", "UNIDADES", "FIRMA E INSCRIPCIÓN"]},
+ "ext": null,
+ "contact_h2": "Hablemos de tu proyecto",
+ "theme": "", "lote": "2026-12-03"
+}

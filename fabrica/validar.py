@@ -19,7 +19,7 @@ def check(f):
     rawf = ROOT / "data/raw" / f"{s}.txt"
     raw = rawf.read_text(encoding="utf-8") if rawf.exists() else ""
     rp, rd = plain(raw), re.sub(r"\D", "", raw)
-    for k in ("name", "brand", "desc", "h1", "lead", "street", "wa", "facts", "groups", "chips", "tram_h2", "tram_lead", "process"):
+    for k in ("name", "brand", "desc", "h1", "lead", "wa", "facts", "groups", "chips", "tram_h2", "tram_lead", "process"):
         if not c.get(k): err.append(f"falta {k}")
     if err: return err
     if L and c["wa"] != L.get("whatsapp"): err.append("wa no coincide con data/leads")
@@ -33,7 +33,7 @@ def check(f):
     if raw:
         if c.get("registro") and c["registro"] not in rd: err.append(f"registro {c['registro']} no figura en su web")
         if c.get("email") and c["email"].lower() not in raw.lower(): err.append(f"correo {c['email']} no figura en su web")
-        num = re.findall(r"\d{2,5}", c["street"])
+        num = re.findall(r"\d{2,5}", c.get("street", ""))
         if num and num[0] not in raw: err.append(f"altura de la calle {num[0]} no figura en su web")
         for p in c.get("phones", []):
             if re.sub(r"\D", "", p)[-8:] not in rd: err.append(f"teléfono {p} no figura en su web")
