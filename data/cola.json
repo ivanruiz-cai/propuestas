@@ -573,5 +573,103 @@
   "barrio": "",
   "web": "https://estudiovilaplana.com.ar/",
   "rubro": "escribania"
+ },
+ {
+  "slug": "esparza",
+  "nombre": "Dra. Andrea Esparza",
+  "barrio": "",
+  "web": "https://draandreaesparza.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "levetti",
+  "nombre": "Estudio Jurídico Norberto Levetti",
+  "barrio": "",
+  "web": "https://estudiojuridiconorbertolevetti.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "ayg",
+  "nombre": "AyG Abogados",
+  "barrio": "",
+  "web": "https://www.abogadosayg.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "gdt",
+  "nombre": "GDT Abogados",
+  "barrio": "",
+  "web": "https://gdtabogados.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "cardenas",
+  "nombre": "Cárdenas y Asociados",
+  "barrio": "",
+  "web": "https://www.cardenasyasociados.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "deacha",
+  "nombre": "Estudio de Acha",
+  "barrio": "",
+  "web": "https://abogados.estudiodeacha.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "feito",
+  "nombre": "Feito Abogados",
+  "barrio": "",
+  "web": "https://feitoabogados.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "villaasoc",
+  "nombre": "Villa & Asociados",
+  "barrio": "",
+  "web": "https://www.estudio-villa.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "arabia",
+  "nombre": "Arabia y Asociados",
+  "barrio": "",
+  "web": "https://www.arabiayasociados.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "pasquinelli",
+  "nombre": "Estudio Pasquinelli",
+  "barrio": "",
+  "web": "https://pasquinelli.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "spoltore",
+  "nombre": "Spoltore Maurin Abogados",
+  "barrio": "",
+  "web": "https://spoltoremaurin.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "solucionlegal",
+  "nombre": "Solución Legal Abogados",
+  "barrio": "",
+  "web": "https://solucionlegal.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "duben",
+  "nombre": "Estudio Duben y Asociados",
+  "barrio": "",
+  "web": "https://estudioduben.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "palermoabog",
+  "nombre": "Palermo Abogados",
+  "barrio": "",
+  "web": "https://palermoabogados.ar/",
+  "rubro": "abogados"
  }
 ]
