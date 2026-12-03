@@ -1,0 +1,24 @@
+{
+ "slug": "vieitez",
+ "nombre": "Gabriela Vieitez",
+ "barrio": "",
+ "web": "https://gabrielavieitez.com/",
+ "whatsapp": "5491136700000",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "gabrielavieitez.com",
+ "antes": {
+  "mob": {
+   "s": 39.8,
+   "nota": 44,
+   "cls": 0
+  },
+  "desk": {
+   "s": 1.5,
+   "nota": 82,
+   "cls": 0.046
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 39.8 s, nota 44"
+}

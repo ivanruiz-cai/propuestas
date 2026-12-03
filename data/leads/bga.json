@@ -1,0 +1,16 @@
+{
+ "slug": "bga",
+ "nombre": "BGA Odontología",
+ "barrio": "Palermo",
+ "web": "https://www.bgaodontologia.com.ar/",
+ "whatsapp": "5491166176001",
+ "rubro": "odontologia",
+ "estado": "pendiente",
+ "host": "bgaodontologia.com.ar",
+ "antes": {
+  "mob": null,
+  "desk": null,
+  "fecha": "2026-12-03"
+ },
+ "motivo": "No se pudo medir; se reintenta"
+}

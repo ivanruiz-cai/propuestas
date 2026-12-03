@@ -1,0 +1,24 @@
+{
+ "slug": "btodontologia",
+ "nombre": "BT Odontología",
+ "barrio": "",
+ "web": "https://www.btodontologia.com/",
+ "whatsapp": "",
+ "rubro": "odontologia",
+ "estado": "descartado",
+ "host": "btodontologia.com",
+ "antes": {
+  "mob": {
+   "s": 22.6,
+   "nota": 52,
+   "cls": 0
+  },
+  "desk": {
+   "s": 3.2,
+   "nota": 60,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

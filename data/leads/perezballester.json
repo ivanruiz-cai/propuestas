@@ -1,0 +1,24 @@
+{
+ "slug": "perezballester",
+ "nombre": "Pérez Ballester",
+ "barrio": "",
+ "web": "https://perezballester.com.ar/",
+ "whatsapp": "",
+ "rubro": "abogados",
+ "estado": "descartado",
+ "host": "perezballester.com.ar",
+ "antes": {
+  "mob": {
+   "s": 9.3,
+   "nota": 48,
+   "cls": 0
+  },
+  "desk": {
+   "s": 2.2,
+   "nota": 79,
+   "cls": 0.015
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

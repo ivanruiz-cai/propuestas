@@ -1,0 +1,24 @@
+{
+ "slug": "palermoyasoc",
+ "nombre": "Palermo y Asociados",
+ "barrio": "",
+ "web": "https://www.palermoyasociados.com/",
+ "whatsapp": "",
+ "rubro": "abogados",
+ "estado": "descartado",
+ "host": "palermoyasociados.com",
+ "antes": {
+  "mob": {
+   "s": 5.5,
+   "nota": 76,
+   "cls": 0.007
+  },
+  "desk": {
+   "s": 1.2,
+   "nota": 96,
+   "cls": 0.011
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

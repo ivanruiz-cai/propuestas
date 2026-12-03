@@ -1,0 +1,24 @@
+{
+ "slug": "barneda",
+ "nombre": "Dra. Viviana Barneda",
+ "barrio": "Belgrano",
+ "web": "https://www.vivianabarneda.com/",
+ "whatsapp": "5491137749470",
+ "rubro": "odontologia",
+ "estado": "califica",
+ "host": "vivianabarneda.com",
+ "antes": {
+  "mob": {
+   "s": 7.6,
+   "nota": 63,
+   "cls": 0
+  },
+  "desk": {
+   "s": 2.2,
+   "nota": 88,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 7.6 s, nota 63"
+}

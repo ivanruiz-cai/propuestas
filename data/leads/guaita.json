@@ -1,0 +1,24 @@
+{
+ "slug": "guaita",
+ "nombre": "Estudio Jurídico Guaita & Asoc.",
+ "barrio": "Núñez",
+ "web": "https://aieservicios.wixsite.com/estjuridicoguaita",
+ "whatsapp": "",
+ "rubro": "abogados",
+ "estado": "descartado",
+ "host": "aieservicios.wixsite.com",
+ "antes": {
+  "mob": {
+   "s": 7.0,
+   "nota": 74,
+   "cls": 0.008
+  },
+  "desk": {
+   "s": 1.3,
+   "nota": 97,
+   "cls": 0.0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Sin WhatsApp"
+}

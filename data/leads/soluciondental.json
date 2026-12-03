@@ -1,0 +1,24 @@
+{
+ "slug": "soluciondental",
+ "nombre": "Solución Dental",
+ "barrio": "",
+ "web": "https://soluciondental.com.ar/",
+ "whatsapp": "5491126048688",
+ "rubro": "odontologia",
+ "estado": "califica",
+ "host": "soluciondental.com.ar",
+ "antes": {
+  "mob": {
+   "s": 20.8,
+   "nota": 35,
+   "cls": 0.001
+  },
+  "desk": {
+   "s": 2.7,
+   "nota": 46,
+   "cls": 0.013
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 20.8 s, nota 35"
+}

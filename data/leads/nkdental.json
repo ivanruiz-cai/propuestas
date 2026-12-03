@@ -1,0 +1,24 @@
+{
+ "slug": "nkdental",
+ "nombre": "NK Estudio Dental",
+ "barrio": "",
+ "web": "https://nkestudiodental.com/",
+ "whatsapp": "5491139484607",
+ "rubro": "odontologia",
+ "estado": "califica",
+ "host": "nkestudiodental.com",
+ "antes": {
+  "mob": {
+   "s": 11.1,
+   "nota": 61,
+   "cls": 0
+  },
+  "desk": {
+   "s": 1.2,
+   "nota": 82,
+   "cls": 0.151
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 11.1 s, nota 61"
+}

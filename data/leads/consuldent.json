@@ -1,0 +1,10 @@
+{
+ "slug": "consuldent",
+ "nombre": "Consuldent",
+ "barrio": "",
+ "web": "http://www.consuldent.com.ar/",
+ "whatsapp": "",
+ "rubro": "odontologia",
+ "estado": "sin_web",
+ "motivo": "La web no abre: URLError"
+}

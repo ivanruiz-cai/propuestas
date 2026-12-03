@@ -1,0 +1,24 @@
+{
+ "slug": "rdm",
+ "nombre": "Estudio Jurídico RDM",
+ "barrio": "",
+ "web": "https://www.estudiordm.com/",
+ "whatsapp": "5491135988384",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "estudiordm.com",
+ "antes": {
+  "mob": {
+   "s": 9.4,
+   "nota": 74,
+   "cls": 0.046
+  },
+  "desk": {
+   "s": 1.8,
+   "nota": 93,
+   "cls": 0.003
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 9.4 s, nota 74"
+}

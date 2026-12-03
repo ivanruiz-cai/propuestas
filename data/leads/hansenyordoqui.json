@@ -1,0 +1,24 @@
+{
+ "slug": "hansenyordoqui",
+ "nombre": "Hansen Yordoqui Odontología",
+ "barrio": "",
+ "web": "http://www.hansenyordoqui.com/",
+ "whatsapp": "5491125245932",
+ "rubro": "odontologia",
+ "estado": "califica",
+ "host": "hansenyordoqui.com",
+ "antes": {
+  "mob": {
+   "s": 17.3,
+   "nota": 65,
+   "cls": 0
+  },
+  "desk": {
+   "s": 3.1,
+   "nota": 78,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 17.3 s, nota 65"
+}

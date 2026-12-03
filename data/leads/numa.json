@@ -1,0 +1,10 @@
+{
+ "slug": "numa",
+ "nombre": "Núñez Martínez Abogados",
+ "barrio": "",
+ "web": "https://abogadosnuma.com/",
+ "whatsapp": "",
+ "rubro": "abogados",
+ "estado": "sin_web",
+ "motivo": "La web no abre: URLError"
+}

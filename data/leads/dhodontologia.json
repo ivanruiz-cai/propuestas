@@ -1,0 +1,24 @@
+{
+ "slug": "dhodontologia",
+ "nombre": "DH Odontología",
+ "barrio": "Palermo",
+ "web": "https://www.dhodontologia.com/",
+ "whatsapp": "5491159114015",
+ "rubro": "odontologia",
+ "estado": "califica",
+ "host": "dhodontologia.com",
+ "antes": {
+  "mob": {
+   "s": 5.2,
+   "nota": 79,
+   "cls": 0.001
+  },
+  "desk": {
+   "s": 1.4,
+   "nota": 96,
+   "cls": 0.001
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 5.2 s, nota 79"
+}

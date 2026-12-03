@@ -1,0 +1,24 @@
+{
+ "slug": "chudnovsky",
+ "nombre": "Centro Odontológico Dr. Alexis Chudnovsky",
+ "barrio": "",
+ "web": "https://www.centroach.com/",
+ "whatsapp": "5491122805555",
+ "rubro": "odontologia",
+ "estado": "califica",
+ "host": "centroach.com",
+ "antes": {
+  "mob": {
+   "s": 24.1,
+   "nota": 39,
+   "cls": 0
+  },
+  "desk": {
+   "s": 3.0,
+   "nota": 52,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 24.1 s, nota 39"
+}

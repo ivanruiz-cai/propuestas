@@ -1,0 +1,24 @@
+{
+ "slug": "cerof",
+ "nombre": "CEROF Odontología Especializada",
+ "barrio": "Belgrano",
+ "web": "https://clinicacerof.com/",
+ "whatsapp": "5491130852779",
+ "rubro": "odontologia",
+ "estado": "descartado",
+ "host": "clinicacerof.com",
+ "antes": {
+  "mob": {
+   "s": 2.7,
+   "nota": 94,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.7,
+   "nota": 99,
+   "cls": 0.058
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Web rápida (celular 2.7 s, nota 94)"
+}

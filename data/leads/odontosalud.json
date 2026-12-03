@@ -1,0 +1,24 @@
+{
+ "slug": "odontosalud",
+ "nombre": "Odonto Salud",
+ "barrio": "",
+ "web": "https://odonto-salud.com/",
+ "whatsapp": "5491162898595",
+ "rubro": "odontologia",
+ "estado": "califica",
+ "host": "odonto-salud.com",
+ "antes": {
+  "mob": {
+   "s": 33.5,
+   "nota": 63,
+   "cls": 0.184
+  },
+  "desk": {
+   "s": 4.4,
+   "nota": 78,
+   "cls": 0.005
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 33.5 s, nota 63"
+}

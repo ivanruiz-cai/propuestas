@@ -1,0 +1,24 @@
+{
+ "slug": "odontocentro",
+ "nombre": "Odontocentro",
+ "barrio": "Belgrano",
+ "web": "https://www.odontocentro.com/",
+ "whatsapp": "5491130814928",
+ "rubro": "odontologia",
+ "estado": "califica",
+ "host": "odontocentro.com",
+ "antes": {
+  "mob": {
+   "s": 7.3,
+   "nota": 67,
+   "cls": 0.09
+  },
+  "desk": {
+   "s": 1.3,
+   "nota": 80,
+   "cls": 0.307
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 7.3 s, nota 67"
+}

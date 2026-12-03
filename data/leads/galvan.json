@@ -1,0 +1,24 @@
+{
+ "slug": "galvan",
+ "nombre": "Galván Abogados",
+ "barrio": "",
+ "web": "https://galvanabogados.com.ar/",
+ "whatsapp": "5493874819166",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "galvanabogados.com.ar",
+ "antes": {
+  "mob": {
+   "s": 7.4,
+   "nota": 68,
+   "cls": 0
+  },
+  "desk": {
+   "s": 1.2,
+   "nota": 92,
+   "cls": 0.002
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 7.4 s, nota 68"
+}

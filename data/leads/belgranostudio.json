@@ -1,0 +1,24 @@
+{
+ "slug": "belgranostudio",
+ "nombre": "Belgrano Studio Dental",
+ "barrio": "Belgrano",
+ "web": "https://belgranostudiodental.com/",
+ "whatsapp": "5491125783078",
+ "rubro": "odontologia",
+ "estado": "califica",
+ "host": "belgranostudiodental.com",
+ "antes": {
+  "mob": {
+   "s": 8.7,
+   "nota": 49,
+   "cls": 0.008
+  },
+  "desk": {
+   "s": 1.9,
+   "nota": 68,
+   "cls": 0.108
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 8.7 s, nota 49"
+}

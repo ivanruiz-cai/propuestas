@@ -1,0 +1,24 @@
+{
+ "slug": "sisodental",
+ "nombre": "SISO Dental",
+ "barrio": "",
+ "web": "https://sisodental.com.ar/",
+ "whatsapp": "5491122651912",
+ "rubro": "odontologia",
+ "estado": "descartado",
+ "host": "sisodental.com.ar",
+ "antes": {
+  "mob": {
+   "s": 1.1,
+   "nota": 97,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.3,
+   "nota": 78,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Web rápida (celular 1.1 s, nota 97)"
+}

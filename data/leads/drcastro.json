@@ -1,0 +1,24 @@
+{
+ "slug": "drcastro",
+ "nombre": "Estudio Jurídico Dr. Castro & Asociados",
+ "barrio": "",
+ "web": "https://www.estudiodrcastro.com/",
+ "whatsapp": "5491125288831",
+ "rubro": "abogados",
+ "estado": "califica",
+ "host": "estudiodrcastro.com",
+ "antes": {
+  "mob": {
+   "s": 5.2,
+   "nota": 70,
+   "cls": 0.164
+  },
+  "desk": {
+   "s": 1.2,
+   "nota": 77,
+   "cls": 0.248
+  },
+  "fecha": "2026-12-03"
+ },
+ "motivo": "Celular: 5.2 s, nota 70"
+}
