@@ -671,5 +671,89 @@
   "barrio": "",
   "web": "https://palermoabogados.ar/",
   "rubro": "abogados"
+ },
+ {
+  "slug": "svyasoc",
+  "nombre": "Salisky, Vaena & Asoc.",
+  "barrio": "Belgrano",
+  "web": "https://svyasociados.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "reinke",
+  "nombre": "Reinke Abogados",
+  "barrio": "",
+  "web": "https://www.reinkeabogados.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "castroabog",
+  "nombre": "Castro Abogados",
+  "barrio": "",
+  "web": "https://www.castro-abogados.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "sanchezorlando",
+  "nombre": "Estudio Sánchez Orlando",
+  "barrio": "",
+  "web": "https://estudiosanchezorlando.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "crg",
+  "nombre": "CRG Abogados",
+  "barrio": "",
+  "web": "https://www.crgabogados.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "allegrone",
+  "nombre": "Estudio Allegrone & Asociados",
+  "barrio": "",
+  "web": "https://www.estudioallegrone.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "previsional",
+  "nombre": "Estudio Previsional Jurídico",
+  "barrio": "",
+  "web": "https://estudioprevisionaljuridico.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "orero",
+  "nombre": "Estudio Jurídico Orero",
+  "barrio": "",
+  "web": "http://estudioorero.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "bfg",
+  "nombre": "Estudio BFG",
+  "barrio": "",
+  "web": "https://estudiobfg.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "egimenez",
+  "nombre": "Estudio Jurídico Giménez",
+  "barrio": "",
+  "web": "https://www.e-gimenez.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "aliciagonzalez",
+  "nombre": "Dra. Alicia González",
+  "barrio": "",
+  "web": "https://aliciagonzalez.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "grimaldi",
+  "nombre": "Grimaldi Briganti",
+  "barrio": "",
+  "web": "https://grimaldibriganti.com/",
+  "rubro": "abogados"
  }
 ]
