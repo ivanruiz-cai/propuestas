@@ -1,0 +1,121 @@
+{
+ "slug": "levy",
+ "name": "Escribanía Levy",
+ "brand": "Escribanía Levy",
+ "registro": "",
+ "barrio": "Belgrano",
+ "desc": "Escribanía Levy en Av. Juramento 2089, Belgrano, CABA: compraventas, poderes, autorizaciones de viaje y certificación de firmas. Consultas por WhatsApp.",
+ "kicker_hero": "Escribanía · Belgrano",
+ "h1": [
+  "Sobre Juramento,",
+  "a un mensaje."
+ ],
+ "lead": "La Escribanía Levy atiende en Av. Juramento 2089. Escribinos por WhatsApp, contanos tu trámite y te decimos qué traer.",
+ "street": "Av. Juramento 2089",
+ "addr_lines": [
+  "Av. Juramento 2089,",
+  "Belgrano, CABA · C1428"
+ ],
+ "email": "",
+ "wa": "5491124967787",
+ "wa_show": "11 2496-7787",
+ "phones": [],
+ "hours": [],
+ "facts": [
+  [
+   "Dirección",
+   "Av. Juramento 2089"
+  ],
+  [
+   "Barrio",
+   "Belgrano"
+  ],
+  [
+   "En Google",
+   "5,0 sobre 5, 10 reseñas"
+  ],
+  [
+   "WhatsApp",
+   "11 2496-7787"
+  ]
+ ],
+ "groups": [
+  [
+   "Inmuebles",
+   [
+    "Compraventas",
+    "Donaciones",
+    "Hipotecas"
+   ]
+  ],
+  [
+   "Personas y familia",
+   [
+    "Poderes",
+    "Testamentos",
+    "Autorizaciones de viaje para menores"
+   ]
+  ],
+  [
+   "Empresas",
+   [
+    "Constitución de sociedades",
+    "Actas"
+   ]
+  ],
+  [
+   "Certificaciones",
+   [
+    "Certificación de firmas",
+    "Certificación de copias"
+   ]
+  ]
+ ],
+ "chips": [
+  "Compraventa",
+  "Poder",
+  "Viaje",
+  "Firma",
+  "Donación"
+ ],
+ "tram_h2": "Los trámites de todos los días",
+ "tram_lead": "Buscá el tuyo y consultalo directo por WhatsApp.",
+ "process": {
+  "kicker": "Viajes",
+  "nav": "Viajes",
+  "h2": "Si tus hijos viajan, te lo dejamos resuelto",
+  "steps": [
+   {
+    "h": "Nos escribís",
+    "p": "Contanos quién viaja, con quién y a dónde.",
+    "note": "Datos del viaje"
+   },
+   {
+    "h": "Te decimos qué traer",
+    "p": "DNI de los padres y partida de nacimiento, según el caso.",
+    "note": "Papeles claros"
+   },
+   {
+    "h": "Preparamos la autorización",
+    "p": "Con los datos del viaje y de los acompañantes.",
+    "note": "Autorización lista"
+   },
+   {
+    "h": "Firmás y viajan",
+    "p": "La autorización queda lista para presentar.",
+    "note": "Listo para viajar"
+   }
+  ],
+  "paper": [
+   "PADRES",
+   "MENOR",
+   "ACOMPAÑANTE",
+   "DESTINO",
+   "FIRMA"
+  ]
+ },
+ "ext": null,
+ "theme": "ciruela",
+ "lote": "2026-12-03",
+ "sin_web": true
+}

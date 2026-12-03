@@ -1,0 +1,121 @@
+{
+ "slug": "garciaduscio",
+ "name": "Escribanía Karina García Duscio",
+ "brand": "Escribanía García Duscio",
+ "registro": "",
+ "barrio": "Palermo",
+ "desc": "Escribanía Karina García Duscio en Av. Santa Fe 3353, Palermo, CABA: compraventas, poderes, autorizaciones de viaje y certificación de firmas. Consultas por WhatsApp.",
+ "kicker_hero": "Escribanía · Palermo",
+ "h1": [
+  "Poderes, firmas",
+  "y escrituras."
+ ],
+ "lead": "La Escribana Karina García Duscio atiende en Av. Santa Fe 3353. Escribinos por WhatsApp, contanos tu trámite y te decimos qué traer.",
+ "street": "Av. Santa Fe 3353",
+ "addr_lines": [
+  "Av. Santa Fe 3353,",
+  "Palermo, CABA · C1425"
+ ],
+ "email": "",
+ "wa": "5491155964011",
+ "wa_show": "11 5596-4011",
+ "phones": [],
+ "hours": [],
+ "facts": [
+  [
+   "Dirección",
+   "Av. Santa Fe 3353"
+  ],
+  [
+   "Barrio",
+   "Palermo"
+  ],
+  [
+   "En Google",
+   "4,8 sobre 5, 4 reseñas"
+  ],
+  [
+   "WhatsApp",
+   "11 5596-4011"
+  ]
+ ],
+ "groups": [
+  [
+   "Inmuebles",
+   [
+    "Compraventas",
+    "Donaciones",
+    "Hipotecas"
+   ]
+  ],
+  [
+   "Personas y familia",
+   [
+    "Poderes",
+    "Testamentos",
+    "Autorizaciones de viaje para menores"
+   ]
+  ],
+  [
+   "Empresas",
+   [
+    "Constitución de sociedades",
+    "Actas"
+   ]
+  ],
+  [
+   "Certificaciones",
+   [
+    "Certificación de firmas",
+    "Certificación de copias"
+   ]
+  ]
+ ],
+ "chips": [
+  "Compraventa",
+  "Poder",
+  "Viaje",
+  "Firma",
+  "Donación"
+ ],
+ "tram_h2": "Los trámites de todos los días",
+ "tram_lead": "Buscá el tuyo y consultalo directo por WhatsApp.",
+ "process": {
+  "kicker": "Poderes",
+  "nav": "Poderes",
+  "h2": "Un poder, listo y bien redactado",
+  "steps": [
+   {
+    "h": "Nos contás para qué",
+    "p": "Vender, administrar, tramitar o representarte en el banco.",
+    "note": "Objetivo claro"
+   },
+   {
+    "h": "Elegimos el tipo",
+    "p": "General, especial o para un acto puntual.",
+    "note": "Tipo elegido"
+   },
+   {
+    "h": "Lo redactamos",
+    "p": "Con las facultades justas, ni más ni menos.",
+    "note": "Poder redactado"
+   },
+   {
+    "h": "Firmás",
+    "p": "Y te llevás la copia lista para usar.",
+    "note": "Poder otorgado"
+   }
+  ],
+  "paper": [
+   "PODERDANTE",
+   "APODERADO",
+   "FACULTADES",
+   "VIGENCIA",
+   "FIRMA"
+  ]
+ },
+ "ext": null,
+ "theme": "lacre",
+ "lote": "2026-12-03",
+ "sin_web": true
+}

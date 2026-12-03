@@ -1,0 +1,17 @@
+{
+ "slug": "garciaduscio",
+ "nombre": "Escribanía Karina García Duscio",
+ "barrio": "Palermo",
+ "web": "",
+ "host": "",
+ "whatsapp": "5491155964011",
+ "plataforma": "Sin web",
+ "estado": "califica",
+ "sin_web": true,
+ "motivo": "Sin web propia: solo ficha de Maps. WhatsApp sin confirmar (celular de la ficha)",
+ "antes": null,
+ "google": {
+  "nota": "4,8",
+  "resenas": 4
+ }
+}

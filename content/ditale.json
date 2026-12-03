@@ -1,0 +1,114 @@
+{
+ "slug": "ditale",
+ "name": "Escribanía Ditale",
+ "brand": "Escribanía Ditale",
+ "registro": "",
+ "barrio": "Belgrano",
+ "desc": "Escribanía Ditale en Arcos 2215, 1.er piso, Belgrano, CABA: compraventas, poderes, autorizaciones de viaje y certificación de firmas. Consultas por WhatsApp.",
+ "kicker_hero": "Escribanía · Belgrano",
+ "h1": [
+  "Trámites notariales",
+  "en Belgrano."
+ ],
+ "lead": "La Escribanía Ditale atiende en Arcos 2215, 1.er piso. Escribinos por WhatsApp, contanos tu trámite y te decimos qué traer.",
+ "street": "Arcos 2215, 1.er piso",
+ "addr_lines": [
+  "Arcos 2215, 1.er piso,",
+  "Belgrano, CABA · C1428"
+ ],
+ "email": "",
+ "wa": "5491124633648",
+ "wa_show": "11 2463-3648",
+ "phones": [],
+ "hours": [],
+ "facts": [
+  [
+   "Dirección",
+   "Arcos 2215, 1.er piso"
+  ],
+  [
+   "Barrio",
+   "Belgrano"
+  ],
+  [
+   "En Google",
+   "4,8 sobre 5, 16 reseñas"
+  ],
+  [
+   "WhatsApp",
+   "11 2463-3648"
+  ]
+ ],
+ "groups": [
+  [
+   "Inmuebles",
+   [
+    "Compraventas",
+    "Donaciones",
+    "Hipotecas"
+   ]
+  ],
+  [
+   "Personas y familia",
+   [
+    "Poderes",
+    "Testamentos",
+    "Autorizaciones de viaje para menores"
+   ]
+  ],
+  [
+   "Empresas",
+   [
+    "Constitución de sociedades",
+    "Actas"
+   ]
+  ],
+  [
+   "Certificaciones",
+   [
+    "Certificación de firmas",
+    "Certificación de copias"
+   ]
+  ]
+ ],
+ "chips": [
+  "Compraventa",
+  "Poder",
+  "Viaje",
+  "Firma",
+  "Donación"
+ ],
+ "tram_h2": "Los trámites de todos los días",
+ "tram_lead": "Buscá el tuyo y consultalo directo por WhatsApp.",
+ "process": {
+  "kicker": "Antes de firmar",
+  "nav": "Compraventas",
+  "h2": "Así preparamos tu compraventa",
+  "steps": [
+   {
+    "h": "Estudiamos el título",
+    "p": "Revisamos los antecedentes del inmueble.",
+    "note": "Título revisado"
+   },
+   {
+    "h": "Pedimos los certificados",
+    "p": "Dominio, inhibiciones y deudas, antes de la firma.",
+    "note": "Certificados pedidos"
+   },
+   {
+    "h": "Leemos juntos",
+    "p": "Te explicamos cada cláusula antes de firmar.",
+    "note": "Lectura completa"
+   },
+   {
+    "h": "Firmás e inscribimos",
+    "p": "Presentamos la escritura en el Registro.",
+    "note": "Escritura inscripta"
+   }
+  ]
+ },
+ "ext": null,
+ "theme": "tinta",
+ "lote": "2026-12-03",
+ "sin_web": true
+}

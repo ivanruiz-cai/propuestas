@@ -1,0 +1,17 @@
+{
+ "slug": "levy",
+ "nombre": "Escribanía Levy",
+ "barrio": "Belgrano",
+ "web": "",
+ "host": "",
+ "whatsapp": "5491124967787",
+ "plataforma": "Sin web",
+ "estado": "califica",
+ "sin_web": true,
+ "motivo": "Sin web propia: solo ficha de Maps. WhatsApp sin confirmar (celular de la ficha)",
+ "antes": null,
+ "google": {
+  "nota": "5,0",
+  "resenas": 10
+ }
+}

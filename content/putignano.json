@@ -1,22 +1,112 @@
-{"slug":"putignano","name":"Escribanía VP","brand":"Escribanía VP","registro":"29","barrio":"Palermo",
-"desc":"Escribanía VP en Palermo, Registro 29: escrituras de compraventa, poderes, sociedades y actas notariales. Consultas y turnos por WhatsApp.",
-"h1":["Decisiones grandes,","bien escrituradas."],
-"lead":"Escrituras, sociedades, poderes y actas en el Palacio Alcorta, con dos escribanas y un equipo de abogadas que te acompañan hasta la firma.",
-"street":"Av. Figueroa Alcorta 3351, PB, Loft 001","addr_lines":["Av. Figueroa Alcorta 3351,","PB, Loft 001 · Palacio Alcorta"],"email":"escribanavp@escribaniavp.com",
-"instagram":"https://www.instagram.com/vp.escribania","instagram_show":"@vp.escribania",
-"wa":"5491135676597","phones":["4707-2475"],"hours":[],
-"facts":[["Registro notarial","N.º 29"],["Escribana titular","Virginia Putignano"],["Dirección","Av. Figueroa Alcorta 3351"],["WhatsApp","11 3567-6597"]],
-"groups":[
- ["Inmuebles",["Compraventas","Hipotecas","Donaciones","Permutas y daciones en pago","Afectación a vivienda","Fideicomisos inmobiliarios"]],
- ["Poderes y familia",["Poder general amplio","Poder para vender un inmueble","Poder para cobrar jubilaciones","Testamentos","Revocación de poder"]],
- ["Empresas",["Constitución de sociedades","Aumentos de capital","Designación de autoridades","Transferencia de acciones y cuotas","Inscripción en IGJ","Fundaciones y asociaciones"]],
- ["Certificaciones y actas",["Certificación de firmas","Certificación de copias","Formularios del automotor","Actas de constatación","Actas de notificación","Constatación de sitios web"]]],
-"chips":["Compraventa","Poder","Sociedad","Testamento","Acta","Firma"],
-"tram_h2":"Escrituras, sociedades y actas","tram_lead":"Buscá tu trámite y consultalo directo por WhatsApp.",
-"process":{"kicker":"Escrituras","nav":"Escrituras","h2":"Así llegamos a la firma de tu escritura","steps":[
- {"h":"Te escuchamos","p":"En la primera consulta: qué querés hacer y con qué inmueble.","note":"Primera consulta"},
- {"h":"Redactamos la escritura","p":"Con claridad jurídica y la documentación en orden.","note":"Escritura redactada"},
- {"h":"La leemos con vos","p":"Antes de firmar, con tiempo para preguntar lo que haga falta.","note":"Lectura completa"},
- {"h":"Firmás con respaldo","p":"Autorizamos la escritura y te acompañamos hasta cerrar el trámite.","note":"Escritura firmada"}],
- "paper":["VENDEDOR","COMPRADOR","INMUEBLE","PRECIO","FIRMA"]},
-"ext":null,"contact_h2":"Te esperamos en el Palacio Alcorta","theme":"","lote":"2026-12-03"}
+{
+ "slug": "putignano",
+ "name": "Escribanía VP · Virginia Putignano",
+ "brand": "Escribanía VP",
+ "registro": "29",
+ "barrio": "Palermo",
+ "desc": "Escribanía VP, Registro Notarial 29, Av. Figueroa Alcorta 3351, Palacio Alcorta: escrituras, sociedades, poderes, certificaciones y testamentos.",
+ "h1": [
+  "Cada documento,",
+  "una historia."
+ ],
+ "lead": "Más de 20 años de escrituras, sociedades y poderes, con Virginia Putignano al frente, en el Palacio Alcorta.",
+ "street": "Av. Figueroa Alcorta 3351, PB, Loft 001",
+ "addr_lines": [
+  "Av. Figueroa Alcorta 3351, PB, Loft 001,",
+  "Palacio Alcorta, CABA"
+ ],
+ "email": "escribanavp@escribaniavp.com",
+ "instagram": "https://www.instagram.com/vp.escribania",
+ "instagram_show": "@vp.escribania",
+ "wa": "5491135676597",
+ "phones": [
+  "4707-2475"
+ ],
+ "hours": [],
+ "facts": [
+  [
+   "Registro notarial",
+   "N.º 29"
+  ],
+  [
+   "Escribana titular",
+   "Virginia Putignano"
+  ],
+  [
+   "Trayectoria",
+   "Más de 20 años"
+  ],
+  [
+   "Dirección",
+   "Palacio Alcorta, Figueroa Alcorta 3351"
+  ]
+ ],
+ "groups": [
+  [
+   "Escrituras",
+   [
+    "Escrituras",
+    "Asesoramiento notarial integral"
+   ]
+  ],
+  [
+   "Empresas",
+   [
+    "Actos societarios"
+   ]
+  ],
+  [
+   "Personas",
+   [
+    "Poderes",
+    "Actos de última voluntad"
+   ]
+  ],
+  [
+   "Fe notarial",
+   [
+    "Certificaciones",
+    "Actas"
+   ]
+  ]
+ ],
+ "chips": [
+  "Escritura",
+  "Sociedad",
+  "Poder",
+  "Testamento",
+  "Firma"
+ ],
+ "tram_h2": "Servicios",
+ "tram_lead": "Buscá tu trámite y escribinos por WhatsApp.",
+ "process": {
+  "kicker": "Antes de firmar",
+  "nav": "Cómo trabajamos",
+  "h2": "De la primera consulta a la firma",
+  "steps": [
+   {
+    "h": "Primera consulta",
+    "p": "Escuchamos tu caso con transparencia y cercanía.",
+    "note": "Consulta"
+   },
+   {
+    "h": "Te asesoramos",
+    "p": "Conocimiento técnico y sensibilidad para cada gestión.",
+    "note": "Asesoramiento"
+   },
+   {
+    "h": "Preparamos todo",
+    "p": "Un equipo de escribanas y abogadas detrás de cada documento.",
+    "note": "Documento listo"
+   },
+   {
+    "h": "Firmás",
+    "p": "En el Palacio Alcorta.",
+    "note": "Firmado"
+   }
+  ]
+ },
+ "ext": null,
+ "theme": "cobalto",
+ "lote": "2026-12-03"
+}

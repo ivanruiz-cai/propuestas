@@ -884,7 +884,7 @@ def proposal(s, d=None):
     if d["before"] is not None:
         bars += f'<div class="brow"><span>Tu web hoy</span><div class="track"><b data-w="{d["before"]/mx*100:.1f}"></b></div><em>{str(d["before"]).replace(".", ",")} s</em></div>'
     else:
-        bars += '<div class="brow"><span>Tu web hoy</span><div class="track"></div><em>no abre</em></div>'
+        bars += f'<div class="brow"><span>Tu web hoy</span><div class="track"></div><em>{E(d.get("sin_label", "no abre"))}</em></div>'
     bars += f'<div class="brow new"><span>Esta web</span><div class="track"><b data-w="{d["after"]/mx*100:.1f}"></b></div><em>{str(d["after"]).replace(".", ",")} s</em></div>'
     cta_btn = f'<a href="{wa(IVAN_WA, "Hola, vi la propuesta para " + s["name"] + " y me interesa.")}" target="_blank" rel="noopener">Quiero esta web</a>' if IVAN_WA else ""
     price = f'<span class="price">{E(PRICE)}, publicada en tu dominio.</span>' if PRICE else ""

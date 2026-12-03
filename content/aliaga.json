@@ -1,0 +1,114 @@
+{
+ "slug": "aliaga",
+ "name": "Escribanía María Florencia Aliaga",
+ "brand": "Escribanía Aliaga",
+ "registro": "",
+ "barrio": "Belgrano",
+ "desc": "Escribanía María Florencia Aliaga en Manuel Ugarte 2079, Belgrano, CABA: compraventas, poderes, autorizaciones de viaje y certificación de firmas. Consultas por WhatsApp.",
+ "kicker_hero": "Escribanía · Belgrano",
+ "h1": [
+  "Escrituras claras,",
+  "trato cercano."
+ ],
+ "lead": "La escribana María Florencia Aliaga atiende en Manuel Ugarte 2079. Escribinos por WhatsApp, contanos tu trámite y te decimos qué traer.",
+ "street": "Manuel Ugarte 2079",
+ "addr_lines": [
+  "Manuel Ugarte 2079,",
+  "Belgrano, CABA · C1428"
+ ],
+ "email": "",
+ "wa": "541150285190",
+ "wa_show": "11 5028-5190",
+ "phones": [],
+ "hours": [],
+ "facts": [
+  [
+   "Dirección",
+   "Manuel Ugarte 2079"
+  ],
+  [
+   "Barrio",
+   "Belgrano"
+  ],
+  [
+   "En Google",
+   "5,0 sobre 5, 178 reseñas"
+  ],
+  [
+   "WhatsApp",
+   "11 5028-5190"
+  ]
+ ],
+ "groups": [
+  [
+   "Inmuebles",
+   [
+    "Compraventas",
+    "Donaciones",
+    "Hipotecas"
+   ]
+  ],
+  [
+   "Personas y familia",
+   [
+    "Poderes",
+    "Testamentos",
+    "Autorizaciones de viaje para menores"
+   ]
+  ],
+  [
+   "Empresas",
+   [
+    "Constitución de sociedades",
+    "Actas"
+   ]
+  ],
+  [
+   "Certificaciones",
+   [
+    "Certificación de firmas",
+    "Certificación de copias"
+   ]
+  ]
+ ],
+ "chips": [
+  "Compraventa",
+  "Poder",
+  "Viaje",
+  "Firma",
+  "Donación"
+ ],
+ "tram_h2": "Los trámites de todos los días",
+ "tram_lead": "Buscá el tuyo y consultalo directo por WhatsApp.",
+ "process": {
+  "kicker": "Antes de firmar",
+  "nav": "Compraventas",
+  "h2": "Así preparamos tu compraventa",
+  "steps": [
+   {
+    "h": "Estudiamos el título",
+    "p": "Revisamos los antecedentes del inmueble.",
+    "note": "Título revisado"
+   },
+   {
+    "h": "Pedimos los certificados",
+    "p": "Dominio, inhibiciones y deudas, antes de la firma.",
+    "note": "Certificados pedidos"
+   },
+   {
+    "h": "Leemos juntos",
+    "p": "Te explicamos cada cláusula antes de firmar.",
+    "note": "Lectura completa"
+   },
+   {
+    "h": "Firmás e inscribimos",
+    "p": "Presentamos la escritura en el Registro.",
+    "note": "Escritura inscripta"
+   }
+  ]
+ },
+ "ext": null,
+ "theme": "bosque",
+ "lote": "2026-12-03",
+ "sin_web": true
+}

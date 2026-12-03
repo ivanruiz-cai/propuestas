@@ -1,17 +1,111 @@
-{"slug":"fercortez","name":"Escribanía Fernanda Cortez","brand":"Escribana Fer Cortez","registro":"","barrio":"Belgrano",
-"desc":"Escribana Fernanda Cortez en Belgrano: poderes, escrituras, compraventas, sociedades comerciales y certificaciones de firmas. Más de 17 años.",
-"h1":["Tu proyecto,","seguro y legal."],
-"lead":"Abogada y escribana con más de 17 años, especializada en sociedades comerciales y compraventas. Estudio en Mcal. Sucre 2437, Belgrano.",
-"street":"Mcal. Antonio José de Sucre 2437","addr_lines":["Mcal. Antonio José de Sucre 2437,","Belgrano · CP 1428"],"email":"Infoescribaniafc@gmail.com",
-"instagram":"https://www.instagram.com/escribana.fercortez","instagram_show":"@escribana.fercortez",
-"wa":"5491134702905","phones":[],"hours":[],
-"facts":[["Experiencia","Más de 17 años"],["Especialidad","Sociedades y compraventas"],["Dirección","Mcal. Sucre 2437"],["WhatsApp","11 3470-2905"]],
-"groups":[["Empresas",["Sociedades comerciales","Documentos privados"]],["Inmuebles",["Escrituras públicas","Compraventas"]],["Familia",["Planificación sucesoria"]],["Poderes y certificaciones",["Poderes notariales","Certificaciones de firmas","Certificaciones digitales"]]],
-"chips":["Sociedad","Compraventa","Poder","Firma","Digital"],
-"tram_h2":"Cómo te podemos ayudar","tram_lead":"Buscá tu trámite y consultalo directo por WhatsApp.",
-"process":{"kicker":"Antes de firmar","nav":"Cómo trabajamos","h2":"Todo empieza con una buena entrevista","steps":[
- {"h":"Te escuchamos","p":"La primera entrevista define qué querés lograr y cómo hacerlo.","note":"Objetivo claro"},
- {"h":"Armamos la estructura","p":"Para tu emprendimiento familiar o comercial, o tu compraventa.","note":"Estructura armada"},
- {"h":"Redactamos","p":"Documentos claros, con transparencia en cada paso.","note":"Documento listo"},
- {"h":"Firmás seguro","p":"Tu proyecto, en regla y con respaldo legal.","note":"Firmado"}]},
-"ext":null,"theme":"","lote":"2026-12-03"}
+{
+ "slug": "fercortez",
+ "name": "Escribanía Fernanda Cortez",
+ "brand": "Escribana Fer Cortez",
+ "registro": "",
+ "barrio": "Belgrano",
+ "desc": "Escribana Fernanda Cortez en Belgrano: poderes, escrituras, compraventas, sociedades comerciales y certificaciones de firmas. Más de 17 años.",
+ "h1": [
+  "Tu proyecto,",
+  "seguro y legal."
+ ],
+ "lead": "Abogada y escribana con más de 17 años, especializada en sociedades comerciales y compraventas. Estudio en Mcal. Sucre 2437, Belgrano.",
+ "street": "Mcal. Antonio José de Sucre 2437",
+ "addr_lines": [
+  "Mcal. Antonio José de Sucre 2437,",
+  "Belgrano · CP 1428"
+ ],
+ "email": "Infoescribaniafc@gmail.com",
+ "instagram": "https://www.instagram.com/escribana.fercortez",
+ "instagram_show": "@escribana.fercortez",
+ "wa": "5491134702905",
+ "phones": [],
+ "hours": [],
+ "facts": [
+  [
+   "Experiencia",
+   "Más de 17 años"
+  ],
+  [
+   "Especialidad",
+   "Sociedades y compraventas"
+  ],
+  [
+   "Dirección",
+   "Mcal. Sucre 2437"
+  ],
+  [
+   "WhatsApp",
+   "11 3470-2905"
+  ]
+ ],
+ "groups": [
+  [
+   "Empresas",
+   [
+    "Sociedades comerciales",
+    "Documentos privados"
+   ]
+  ],
+  [
+   "Inmuebles",
+   [
+    "Escrituras públicas",
+    "Compraventas"
+   ]
+  ],
+  [
+   "Familia",
+   [
+    "Planificación sucesoria"
+   ]
+  ],
+  [
+   "Poderes y certificaciones",
+   [
+    "Poderes notariales",
+    "Certificaciones de firmas",
+    "Certificaciones digitales"
+   ]
+  ]
+ ],
+ "chips": [
+  "Sociedad",
+  "Compraventa",
+  "Poder",
+  "Firma",
+  "Digital"
+ ],
+ "tram_h2": "Cómo te podemos ayudar",
+ "tram_lead": "Buscá tu trámite y consultalo directo por WhatsApp.",
+ "process": {
+  "kicker": "Antes de firmar",
+  "nav": "Cómo trabajamos",
+  "h2": "Todo empieza con una buena entrevista",
+  "steps": [
+   {
+    "h": "Te escuchamos",
+    "p": "La primera entrevista define qué querés lograr y cómo hacerlo.",
+    "note": "Objetivo claro"
+   },
+   {
+    "h": "Armamos la estructura",
+    "p": "Para tu emprendimiento familiar o comercial, o tu compraventa.",
+    "note": "Estructura armada"
+   },
+   {
+    "h": "Redactamos",
+    "p": "Documentos claros, con transparencia en cada paso.",
+    "note": "Documento listo"
+   },
+   {
+    "h": "Firmás seguro",
+    "p": "Tu proyecto, en regla y con respaldo legal.",
+    "note": "Firmado"
+   }
+  ]
+ },
+ "ext": null,
+ "theme": "bosque",
+ "lote": "2026-12-03"
+}

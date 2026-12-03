@@ -27,7 +27,7 @@ La fuente es **solo** `data/raw/<slug>.txt` (el texto de su web actual) y `data/
 | `process` | `kicker`, `h2`, `nav` (texto del menú, máx. 18 caracteres) y 4 `steps` `{h, p, note}` que cuentan su trámite principal antes de firmar. `note`: máx. 4 palabras. Opcional `paper`: 5 rótulos en mayúsculas de las partes del documento de ese trámite. |
 | `ext` | Solo si su web menciona apostillas, exterior o legalizaciones: `{kicker, h2, lead, stops:[3 × {h,p}]}`. Si no, `null`. |
 | `contact_h2` | Opcional. Por defecto "Vení a la escribanía". |
-| `theme` | Vacío: se reparte solo entre `tinta`, `bosque`, `lacre`, `cobalto`, `ciruela`. Elegí uno solo si encaja claramente con su marca. |
+| `theme` | Vacío: se reparte solo entre `tinta`, `bosque`, `lacre`, `cobalto`, `ciruela` y queda fijado al armar la web. Elegí uno solo si encaja claramente con su marca. |
 | `lote` | Fecha de hoy, `AAAA-MM-DD`. |
 
 Antes de subir: `cd fabrica && python validar.py` tiene que terminar sin errores.

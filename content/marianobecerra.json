@@ -1,16 +1,113 @@
-{"slug":"marianobecerra","name":"Escribanía Mariano Becerra Vázquez","brand":"Mariano Becerra Vázquez","registro":"","barrio":"Palermo",
-"desc":"Escribanía Mariano Becerra Vázquez en Av. del Libertador 4602, CABA: escrituras, compraventas, donaciones, poderes, testamentos y certificaciones.",
-"h1":["Escrituras y poderes","sobre Libertador."],
-"lead":"Un equipo con más de 10 años de experiencia en escrituras, compraventas, poderes y sucesiones, en Av. del Libertador 4602, esquina Matienzo.",
-"street":"Av. del Libertador 4602, PB A","addr_lines":["Av. del Libertador 4602, PB A","(esquina Matienzo), CABA"],"email":"escribanombv@gmail.com",
-"wa":"5491164217003","phones":["4503-7003","4503-4848"],"hours":[],
-"facts":[["Experiencia","Más de 10 años"],["Dirección","Av. del Libertador 4602"],["Teléfono","4503-7003"],["WhatsApp","11 6421-7003"]],
-"groups":[["Inmuebles",["Escrituras públicas","Compraventas","Donaciones"]],["Familia",["Testamentos","Sucesiones"]],["Poderes",["Otorgamiento de poderes"]],["Certificaciones",["Certificación de firmas","Certificación de copias","Certificación de documentos"]]],
-"chips":["Escritura","Poder","Donación","Testamento","Firma"],
-"tram_h2":"Nuestros servicios","tram_lead":"Buscá tu trámite y escribinos por WhatsApp.",
-"process":{"kicker":"Antes de firmar","nav":"Cómo trabajamos","h2":"Así preparamos tu escritura","steps":[
- {"h":"Nos contás tu caso","p":"Por WhatsApp o en la escribanía, sobre Libertador.","note":"Consulta recibida"},
- {"h":"Revisamos la documentación","p":"Títulos y datos de las partes, antes de la firma.","note":"Papeles revisados"},
- {"h":"Te explicamos todo","p":"Qué vas a firmar y qué pasa después.","note":"Todo explicado"},
- {"h":"Firmás","p":"Con un equipo de más de 10 años de experiencia.","note":"Escritura firmada"}]},
-"ext":null,"theme":"","lote":"2026-12-03"}
+{
+ "slug": "marianobecerra",
+ "name": "Escribanía Mariano Becerra Vázquez",
+ "brand": "Mariano Becerra Vázquez",
+ "registro": "",
+ "barrio": "Palermo",
+ "desc": "Escribanía Mariano Becerra Vázquez en Av. del Libertador 4602, CABA: escrituras, compraventas, donaciones, poderes, testamentos y certificaciones.",
+ "h1": [
+  "Escrituras y poderes",
+  "sobre Libertador."
+ ],
+ "lead": "Un equipo con más de 10 años de experiencia en escrituras, compraventas, poderes y sucesiones, en Av. del Libertador 4602, esquina Matienzo.",
+ "street": "Av. del Libertador 4602, PB A",
+ "addr_lines": [
+  "Av. del Libertador 4602, PB A",
+  "(esquina Matienzo), CABA"
+ ],
+ "email": "escribanombv@gmail.com",
+ "wa": "5491164217003",
+ "phones": [
+  "4503-7003",
+  "4503-4848"
+ ],
+ "hours": [],
+ "facts": [
+  [
+   "Experiencia",
+   "Más de 10 años"
+  ],
+  [
+   "Dirección",
+   "Av. del Libertador 4602"
+  ],
+  [
+   "Teléfono",
+   "4503-7003"
+  ],
+  [
+   "WhatsApp",
+   "11 6421-7003"
+  ]
+ ],
+ "groups": [
+  [
+   "Inmuebles",
+   [
+    "Escrituras públicas",
+    "Compraventas",
+    "Donaciones"
+   ]
+  ],
+  [
+   "Familia",
+   [
+    "Testamentos",
+    "Sucesiones"
+   ]
+  ],
+  [
+   "Poderes",
+   [
+    "Otorgamiento de poderes"
+   ]
+  ],
+  [
+   "Certificaciones",
+   [
+    "Certificación de firmas",
+    "Certificación de copias",
+    "Certificación de documentos"
+   ]
+  ]
+ ],
+ "chips": [
+  "Escritura",
+  "Poder",
+  "Donación",
+  "Testamento",
+  "Firma"
+ ],
+ "tram_h2": "Nuestros servicios",
+ "tram_lead": "Buscá tu trámite y escribinos por WhatsApp.",
+ "process": {
+  "kicker": "Antes de firmar",
+  "nav": "Cómo trabajamos",
+  "h2": "Así preparamos tu escritura",
+  "steps": [
+   {
+    "h": "Nos contás tu caso",
+    "p": "Por WhatsApp o en la escribanía, sobre Libertador.",
+    "note": "Consulta recibida"
+   },
+   {
+    "h": "Revisamos la documentación",
+    "p": "Títulos y datos de las partes, antes de la firma.",
+    "note": "Papeles revisados"
+   },
+   {
+    "h": "Te explicamos todo",
+    "p": "Qué vas a firmar y qué pasa después.",
+    "note": "Todo explicado"
+   },
+   {
+    "h": "Firmás",
+    "p": "Con un equipo de más de 10 años de experiencia.",
+    "note": "Escritura firmada"
+   }
+  ]
+ },
+ "ext": null,
+ "theme": "tinta",
+ "lote": "2026-12-03"
+}

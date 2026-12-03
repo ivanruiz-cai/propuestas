@@ -1,0 +1,114 @@
+{
+ "slug": "peters",
+ "name": "Escribanía Peters",
+ "brand": "Escribanía Peters",
+ "registro": "",
+ "barrio": "Palermo",
+ "desc": "Escribanía Peters en Nicaragua 5513, 3.er piso, Palermo, CABA: compraventas, poderes, autorizaciones de viaje y certificación de firmas. Consultas por WhatsApp.",
+ "kicker_hero": "Escribanía · Palermo",
+ "h1": [
+  "Firmá en Palermo,",
+  "con todo claro."
+ ],
+ "lead": "La Escribanía Peters atiende en Nicaragua 5513, 3.er piso. Escribinos por WhatsApp, contanos tu trámite y te decimos qué traer.",
+ "street": "Nicaragua 5513, 3.er piso",
+ "addr_lines": [
+  "Nicaragua 5513, 3.er piso,",
+  "Palermo, CABA · C1414"
+ ],
+ "email": "",
+ "wa": "5491120865704",
+ "wa_show": "11 2086-5704",
+ "phones": [],
+ "hours": [],
+ "facts": [
+  [
+   "Dirección",
+   "Nicaragua 5513, 3.er piso"
+  ],
+  [
+   "Barrio",
+   "Palermo"
+  ],
+  [
+   "En Google",
+   "4,6 sobre 5, 74 reseñas"
+  ],
+  [
+   "WhatsApp",
+   "11 2086-5704"
+  ]
+ ],
+ "groups": [
+  [
+   "Inmuebles",
+   [
+    "Compraventas",
+    "Donaciones",
+    "Hipotecas"
+   ]
+  ],
+  [
+   "Personas y familia",
+   [
+    "Poderes",
+    "Testamentos",
+    "Autorizaciones de viaje para menores"
+   ]
+  ],
+  [
+   "Empresas",
+   [
+    "Constitución de sociedades",
+    "Actas"
+   ]
+  ],
+  [
+   "Certificaciones",
+   [
+    "Certificación de firmas",
+    "Certificación de copias"
+   ]
+  ]
+ ],
+ "chips": [
+  "Compraventa",
+  "Poder",
+  "Viaje",
+  "Firma",
+  "Donación"
+ ],
+ "tram_h2": "Los trámites de todos los días",
+ "tram_lead": "Buscá el tuyo y consultalo directo por WhatsApp.",
+ "process": {
+  "kicker": "Donaciones",
+  "nav": "Donaciones",
+  "h2": "Así preparamos una donación",
+  "steps": [
+   {
+    "h": "Nos contás qué querés hacer",
+    "p": "Quién dona, a quién y qué bien.",
+    "note": "Objetivo claro"
+   },
+   {
+    "h": "Revisamos el título",
+    "p": "Y pedimos los certificados del inmueble.",
+    "note": "Título revisado"
+   },
+   {
+    "h": "Te explicamos las opciones",
+    "p": "Por ejemplo, si conviene reservar el usufructo.",
+    "note": "Opciones claras"
+   },
+   {
+    "h": "Firman e inscribimos",
+    "p": "La escritura queda inscripta en el Registro.",
+    "note": "Escritura inscripta"
+   }
+  ]
+ },
+ "ext": null,
+ "theme": "tinta",
+ "lote": "2026-12-03",
+ "sin_web": true
+}

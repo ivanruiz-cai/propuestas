@@ -6,6 +6,7 @@ import json, pathlib, urllib.parse
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = "https://ivanruiz-cai.github.io/propuestas/"
 TPL = (ROOT / "fabrica/mensaje.txt").read_text(encoding="utf-8").strip()
+TPL_SINWEB = (ROOT / "fabrica/mensaje_sin_web.txt").read_text(encoding="utf-8").strip()
 TPL_CAIDA = (ROOT / "fabrica/mensaje_web_caida.txt").read_text(encoding="utf-8").strip()
 
 
@@ -30,6 +31,8 @@ def main():
         msg = link = ""
         if hecha and nm and am.get("s") and L.get("whatsapp"):
             msg = TPL.format(nombre=L["nombre"], segundos=n(round(am["s"], 1)), propuesta=prop)
+        elif hecha and nm and L.get("sin_web") and L.get("whatsapp"):
+            msg = TPL_SINWEB.format(nombre=L["nombre"], propuesta=prop)
         elif hecha and nm and not am and L.get("whatsapp"):
             msg = TPL_CAIDA.format(nombre=L["nombre"], propuesta=prop)
         if msg:

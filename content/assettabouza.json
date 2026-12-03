@@ -1,16 +1,132 @@
-{"slug":"assettabouza","name":"Escribanía Assetta Proietto - Bouza","brand":"Assetta Proietto · Bouza","registro":"838","barrio":"Palermo",
-"desc":"Escribanía en Billinghurst 1711, Palermo. Registro 838: compraventas, actas, poderes, sociedades, consorcios y asesoramiento impositivo.",
-"h1":["Simplificamos","lo complejo."],
-"lead":"Compraventas, sociedades, poderes y trámites de consorcios desde Billinghurst 1711. Lunes a viernes de 11 a 17.",
-"street":"Billinghurst 1711, 1.º B","addr_lines":["Billinghurst 1711, 1.º B,","CABA · CP 1425"],"email":"escribania@assettabouza.com.ar",
-"wa":"5491135018513","phones":["4832-1223","4831-8094"],"hours":[["Lunes a viernes","11 a 17 h"],["Sábado y domingo","Cerrado"]],
-"facts":[["Registro notarial","N.º 838"],["Dirección","Billinghurst 1711, 1.º B"],["Horario","Lunes a viernes, 11 a 17"],["WhatsApp","11 3501-8513"]],
-"groups":[["Inmuebles",["Escrituras de compraventa","Boletos de compraventa","Reglamentos de propiedad horizontal","Estudios de títulos"]],["Empresas y consorcios",["Constitución de sociedades","Asociaciones civiles y fundaciones","Reformas de estatutos","Rúbrica de libros","Actas de asambleas de consorcio"]],["Familia y patrimonio",["Testamentos","Actos de autoprotección","Donaciones","Autorizaciones de viaje para menores"]],["Certificaciones y actas",["Certificación de firmas","Certificación de domicilio para AFIP","Actas de constatación","Poderes","Informes registrales"]]],
-"chips":["Compraventa","Sociedad","Consorcio","Poder","Viaje","ITI"],
-"tram_h2":"Lo que resolvemos","tram_lead":"También te asesoramos en Sellos, ITI y Ganancias. Buscá tu trámite y consultalo.",
-"process":{"kicker":"Antes de firmar","nav":"Compraventas","h2":"Así preparamos tu compraventa","steps":[
- {"h":"Estudiamos el título","p":"Revisamos los antecedentes del inmueble antes del boleto.","note":"Título estudiado"},
- {"h":"Pedimos los informes","p":"Dominio, inhibiciones y frecuencia, en cualquier jurisdicción.","note":"Informes pedidos"},
- {"h":"Calculamos los impuestos","p":"Te asesoramos sobre Sellos, ITI y Ganancias antes de firmar.","note":"Impuestos claros"},
- {"h":"Firmás la escritura","p":"Con todo revisado, firmás tranquilo.","note":"Escritura firmada"}]},
-"ext":null,"theme":"","lote":"2026-12-03"}
+{
+ "slug": "assettabouza",
+ "name": "Escribanía Assetta Proietto - Bouza",
+ "brand": "Assetta Proietto · Bouza",
+ "registro": "838",
+ "barrio": "Palermo",
+ "desc": "Escribanía en Billinghurst 1711, Palermo. Registro 838: compraventas, actas, poderes, sociedades, consorcios y asesoramiento impositivo.",
+ "h1": [
+  "Simplificamos",
+  "lo complejo."
+ ],
+ "lead": "Compraventas, sociedades, poderes y trámites de consorcios desde Billinghurst 1711. Lunes a viernes de 11 a 17.",
+ "street": "Billinghurst 1711, 1.º B",
+ "addr_lines": [
+  "Billinghurst 1711, 1.º B,",
+  "CABA · CP 1425"
+ ],
+ "email": "escribania@assettabouza.com.ar",
+ "wa": "5491135018513",
+ "phones": [
+  "4832-1223",
+  "4831-8094"
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "11 a 17 h"
+  ],
+  [
+   "Sábado y domingo",
+   "Cerrado"
+  ]
+ ],
+ "facts": [
+  [
+   "Registro notarial",
+   "N.º 838"
+  ],
+  [
+   "Dirección",
+   "Billinghurst 1711, 1.º B"
+  ],
+  [
+   "Horario",
+   "Lunes a viernes, 11 a 17"
+  ],
+  [
+   "WhatsApp",
+   "11 3501-8513"
+  ]
+ ],
+ "groups": [
+  [
+   "Inmuebles",
+   [
+    "Escrituras de compraventa",
+    "Boletos de compraventa",
+    "Reglamentos de propiedad horizontal",
+    "Estudios de títulos"
+   ]
+  ],
+  [
+   "Empresas y consorcios",
+   [
+    "Constitución de sociedades",
+    "Asociaciones civiles y fundaciones",
+    "Reformas de estatutos",
+    "Rúbrica de libros",
+    "Actas de asambleas de consorcio"
+   ]
+  ],
+  [
+   "Familia y patrimonio",
+   [
+    "Testamentos",
+    "Actos de autoprotección",
+    "Donaciones",
+    "Autorizaciones de viaje para menores"
+   ]
+  ],
+  [
+   "Certificaciones y actas",
+   [
+    "Certificación de firmas",
+    "Certificación de domicilio para AFIP",
+    "Actas de constatación",
+    "Poderes",
+    "Informes registrales"
+   ]
+  ]
+ ],
+ "chips": [
+  "Compraventa",
+  "Sociedad",
+  "Consorcio",
+  "Poder",
+  "Viaje",
+  "ITI"
+ ],
+ "tram_h2": "Lo que resolvemos",
+ "tram_lead": "También te asesoramos en Sellos, ITI y Ganancias. Buscá tu trámite y consultalo.",
+ "process": {
+  "kicker": "Antes de firmar",
+  "nav": "Compraventas",
+  "h2": "Así preparamos tu compraventa",
+  "steps": [
+   {
+    "h": "Estudiamos el título",
+    "p": "Revisamos los antecedentes del inmueble antes del boleto.",
+    "note": "Título estudiado"
+   },
+   {
+    "h": "Pedimos los informes",
+    "p": "Dominio, inhibiciones y frecuencia, en cualquier jurisdicción.",
+    "note": "Informes pedidos"
+   },
+   {
+    "h": "Calculamos los impuestos",
+    "p": "Te asesoramos sobre Sellos, ITI y Ganancias antes de firmar.",
+    "note": "Impuestos claros"
+   },
+   {
+    "h": "Firmás la escritura",
+    "p": "Con todo revisado, firmás tranquilo.",
+    "note": "Escritura firmada"
+   }
+  ]
+ },
+ "ext": null,
+ "theme": "cobalto",
+ "lote": "2026-12-03"
+}

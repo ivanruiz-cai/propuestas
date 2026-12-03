@@ -1,0 +1,121 @@
+{
+ "slug": "boccadoro",
+ "name": "Escribanía Boccadoro",
+ "brand": "Escribanía Boccadoro",
+ "registro": "",
+ "barrio": "Belgrano",
+ "desc": "Escribanía Boccadoro en Moldes 2700, Belgrano, CABA: compraventas, poderes, autorizaciones de viaje y certificación de firmas. Consultas por WhatsApp.",
+ "kicker_hero": "Escribanía · Belgrano",
+ "h1": [
+  "Tu escribanía",
+  "sobre Moldes."
+ ],
+ "lead": "La Escribanía Boccadoro atiende en Moldes 2700. Escribinos por WhatsApp, contanos tu trámite y te decimos qué traer.",
+ "street": "Moldes 2700",
+ "addr_lines": [
+  "Moldes 2700,",
+  "Belgrano, CABA · C1428"
+ ],
+ "email": "",
+ "wa": "5491132154817",
+ "wa_show": "11 3215-4817",
+ "phones": [],
+ "hours": [],
+ "facts": [
+  [
+   "Dirección",
+   "Moldes 2700"
+  ],
+  [
+   "Barrio",
+   "Belgrano"
+  ],
+  [
+   "En Google",
+   "5,0 sobre 5, 43 reseñas"
+  ],
+  [
+   "WhatsApp",
+   "11 3215-4817"
+  ]
+ ],
+ "groups": [
+  [
+   "Inmuebles",
+   [
+    "Compraventas",
+    "Donaciones",
+    "Hipotecas"
+   ]
+  ],
+  [
+   "Personas y familia",
+   [
+    "Poderes",
+    "Testamentos",
+    "Autorizaciones de viaje para menores"
+   ]
+  ],
+  [
+   "Empresas",
+   [
+    "Constitución de sociedades",
+    "Actas"
+   ]
+  ],
+  [
+   "Certificaciones",
+   [
+    "Certificación de firmas",
+    "Certificación de copias"
+   ]
+  ]
+ ],
+ "chips": [
+  "Compraventa",
+  "Poder",
+  "Viaje",
+  "Firma",
+  "Donación"
+ ],
+ "tram_h2": "Los trámites de todos los días",
+ "tram_lead": "Buscá el tuyo y consultalo directo por WhatsApp.",
+ "process": {
+  "kicker": "Poderes",
+  "nav": "Poderes",
+  "h2": "Un poder, listo y bien redactado",
+  "steps": [
+   {
+    "h": "Nos contás para qué",
+    "p": "Vender, administrar, tramitar o representarte en el banco.",
+    "note": "Objetivo claro"
+   },
+   {
+    "h": "Elegimos el tipo",
+    "p": "General, especial o para un acto puntual.",
+    "note": "Tipo elegido"
+   },
+   {
+    "h": "Lo redactamos",
+    "p": "Con las facultades justas, ni más ni menos.",
+    "note": "Poder redactado"
+   },
+   {
+    "h": "Firmás",
+    "p": "Y te llevás la copia lista para usar.",
+    "note": "Poder otorgado"
+   }
+  ],
+  "paper": [
+   "PODERDANTE",
+   "APODERADO",
+   "FACULTADES",
+   "VIGENCIA",
+   "FIRMA"
+  ]
+ },
+ "ext": null,
+ "theme": "ciruela",
+ "lote": "2026-12-03",
+ "sin_web": true
+}

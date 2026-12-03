@@ -1,0 +1,17 @@
+{
+ "slug": "boccadoro",
+ "nombre": "Escribanía Boccadoro",
+ "barrio": "Belgrano",
+ "web": "",
+ "host": "",
+ "whatsapp": "5491132154817",
+ "plataforma": "Sin web",
+ "estado": "califica",
+ "sin_web": true,
+ "motivo": "Sin web propia: solo ficha de Maps con WhatsApp",
+ "antes": null,
+ "google": {
+  "nota": "5,0",
+  "resenas": 43
+ }
+}

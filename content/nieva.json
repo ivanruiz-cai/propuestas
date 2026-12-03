@@ -1,16 +1,119 @@
-{"slug":"nieva","name":"Escribanía Nieva","brand":"Escribanía Nieva","registro":"496","barrio":"Palermo",
-"desc":"Escribanía Nieva, Registro Notarial 496: compraventas, poderes, donaciones, testamentos, sociedades, fideicomisos y traslado a domicilio en CABA.",
-"h1":["Te atendemos acá","o vamos a tu casa."],
-"lead":"La Escribana Lucila N. Nieva hace compraventas, poderes, sociedades y autorizaciones, con traslado a domicilio cuando lo necesitás.",
-"street":"","addr_lines":["Ciudad de Buenos Aires","Traslado a domicilio"],"email":"escribania_nieva@hotmail.com",
-"wa":"5491133120965","phones":[],"hours":[],
-"facts":[["Registro notarial","N.º 496"],["Escribana titular","Lucila Natalia Nieva"],["Atención","También a domicilio"],["WhatsApp","11 3312-0965"]],
-"groups":[["Inmuebles",["Compraventas","Boletos de compraventa","Donaciones","Usufructo","Fideicomiso","Informes de dominio e inhibición"]],["Familia",["Testamentos","Protección de vivienda","Autorizaciones de viaje","Autorizaciones para conducir"]],["Sociedades",["Sociedades, asociaciones y fundaciones","Designación de autoridades","Rúbrica de libros"]],["Certificaciones",["Certificación de firmas","Certificación de fotocopias","Certificado de domicilio","Poderes","Actas"]]],
-"chips":["Poder","Viaje","Domicilio","Compraventa","Sociedad"],
-"tram_h2":"Los trámites que hacemos","tram_lead":"Buscá el tuyo y escribinos por WhatsApp.",
-"process":{"kicker":"A domicilio","nav":"A domicilio","h2":"Si no podés venir, vamos nosotros","steps":[
- {"h":"Nos escribís","p":"Contanos qué trámite necesitás y dónde estás.","note":"Pedido recibido"},
- {"h":"Preparamos el documento","p":"Lo dejamos listo antes de la visita.","note":"Documento listo"},
- {"h":"Vamos a tu domicilio","p":"La escribana se traslada con todo para la firma.","note":"En camino"},
- {"h":"Firmás en tu casa","p":"Con la misma validez que en la escribanía.","note":"Firmado"}]},
-"ext":null,"theme":"","lote":"2026-12-03"}
+{
+ "slug": "nieva",
+ "name": "Escribanía Nieva",
+ "brand": "Escribanía Nieva",
+ "registro": "496",
+ "barrio": "Palermo",
+ "desc": "Escribanía Nieva, Registro Notarial 496: compraventas, poderes, donaciones, testamentos, sociedades, fideicomisos y traslado a domicilio en CABA.",
+ "h1": [
+  "Te atendemos acá",
+  "o vamos a tu casa."
+ ],
+ "lead": "La Escribana Lucila N. Nieva hace compraventas, poderes, sociedades y autorizaciones, con traslado a domicilio cuando lo necesitás.",
+ "street": "",
+ "addr_lines": [
+  "Ciudad de Buenos Aires",
+  "Traslado a domicilio"
+ ],
+ "email": "escribania_nieva@hotmail.com",
+ "wa": "5491133120965",
+ "phones": [],
+ "hours": [],
+ "facts": [
+  [
+   "Registro notarial",
+   "N.º 496"
+  ],
+  [
+   "Escribana titular",
+   "Lucila Natalia Nieva"
+  ],
+  [
+   "Atención",
+   "También a domicilio"
+  ],
+  [
+   "WhatsApp",
+   "11 3312-0965"
+  ]
+ ],
+ "groups": [
+  [
+   "Inmuebles",
+   [
+    "Compraventas",
+    "Boletos de compraventa",
+    "Donaciones",
+    "Usufructo",
+    "Fideicomiso",
+    "Informes de dominio e inhibición"
+   ]
+  ],
+  [
+   "Familia",
+   [
+    "Testamentos",
+    "Protección de vivienda",
+    "Autorizaciones de viaje",
+    "Autorizaciones para conducir"
+   ]
+  ],
+  [
+   "Sociedades",
+   [
+    "Sociedades, asociaciones y fundaciones",
+    "Designación de autoridades",
+    "Rúbrica de libros"
+   ]
+  ],
+  [
+   "Certificaciones",
+   [
+    "Certificación de firmas",
+    "Certificación de fotocopias",
+    "Certificado de domicilio",
+    "Poderes",
+    "Actas"
+   ]
+  ]
+ ],
+ "chips": [
+  "Poder",
+  "Viaje",
+  "Domicilio",
+  "Compraventa",
+  "Sociedad"
+ ],
+ "tram_h2": "Los trámites que hacemos",
+ "tram_lead": "Buscá el tuyo y escribinos por WhatsApp.",
+ "process": {
+  "kicker": "A domicilio",
+  "nav": "A domicilio",
+  "h2": "Si no podés venir, vamos nosotros",
+  "steps": [
+   {
+    "h": "Nos escribís",
+    "p": "Contanos qué trámite necesitás y dónde estás.",
+    "note": "Pedido recibido"
+   },
+   {
+    "h": "Preparamos el documento",
+    "p": "Lo dejamos listo antes de la visita.",
+    "note": "Documento listo"
+   },
+   {
+    "h": "Vamos a tu domicilio",
+    "p": "La escribana se traslada con todo para la firma.",
+    "note": "En camino"
+   },
+   {
+    "h": "Firmás en tu casa",
+    "p": "Con la misma validez que en la escribanía.",
+    "note": "Firmado"
+   }
+  ]
+ },
+ "ext": null,
+ "theme": "lacre",
+ "lote": "2026-12-03"
+}

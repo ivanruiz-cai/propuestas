@@ -1,0 +1,115 @@
+{
+ "slug": "dagostino",
+ "name": "Estudio Jurídico Notarial Krell & D'Agostino",
+ "brand": "Krell & D'Agostino",
+ "registro": "",
+ "barrio": "Núñez",
+ "desc": "Estudio Jurídico Notarial Krell & D'Agostino en Av. del Libertador 8460, Núñez: escrituras, poderes, certificaciones y consultas jurídicas.",
+ "kicker_hero": "Estudio jurídico notarial · Núñez",
+ "h1": [
+  "Lo jurídico y",
+  "lo notarial, juntos."
+ ],
+ "lead": "Un estudio jurídico notarial sobre Av. del Libertador 8460, en Núñez. Escribinos por WhatsApp y te orientamos con tu trámite.",
+ "street": "Av. del Libertador 8460",
+ "addr_lines": [
+  "Av. del Libertador 8460,",
+  "Núñez, CABA · 1429"
+ ],
+ "email": "escribania@dagostino.com.ar",
+ "wa": "541147016098",
+ "wa_show": "011 4701-6098",
+ "phones": [
+  "4701-6098"
+ ],
+ "hours": [],
+ "facts": [
+  [
+   "Estudio",
+   "Jurídico notarial"
+  ],
+  [
+   "Dirección",
+   "Av. del Libertador 8460"
+  ],
+  [
+   "Teléfono",
+   "011 4701-6098"
+  ],
+  [
+   "Correo",
+   "escribania@dagostino.com.ar"
+  ]
+ ],
+ "groups": [
+  [
+   "Inmuebles",
+   [
+    "Escrituras de compraventa",
+    "Donaciones",
+    "Hipotecas"
+   ]
+  ],
+  [
+   "Personas y familia",
+   [
+    "Poderes",
+    "Testamentos",
+    "Autorizaciones de viaje"
+   ]
+  ],
+  [
+   "Empresas",
+   [
+    "Sociedades",
+    "Actas"
+   ]
+  ],
+  [
+   "Certificaciones",
+   [
+    "Certificación de firmas",
+    "Certificación de copias"
+   ]
+  ]
+ ],
+ "chips": [
+  "Escritura",
+  "Poder",
+  "Firma",
+  "Sociedad",
+  "Viaje"
+ ],
+ "tram_h2": "Cómo te podemos ayudar",
+ "tram_lead": "Buscá tu trámite y escribinos por WhatsApp.",
+ "process": {
+  "kicker": "Antes de firmar",
+  "nav": "Cómo trabajamos",
+  "h2": "Abogados y escribanos en el mismo estudio",
+  "steps": [
+   {
+    "h": "Nos consultás",
+    "p": "Por WhatsApp, teléfono o correo.",
+    "note": "Consulta"
+   },
+   {
+    "h": "Lo miramos desde lo jurídico",
+    "p": "Antes de escriturar, revisamos el caso completo.",
+    "note": "Caso revisado"
+   },
+   {
+    "h": "Preparamos la escritura",
+    "p": "Con la documentación en orden.",
+    "note": "Escritura lista"
+   },
+   {
+    "h": "Firmás en Núñez",
+    "p": "Sobre Av. del Libertador.",
+    "note": "Firmado"
+   }
+  ]
+ },
+ "ext": null,
+ "theme": "ciruela",
+ "lote": "2026-12-03"
+}

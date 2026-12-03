@@ -1,0 +1,121 @@
+{
+ "slug": "canocodeca",
+ "name": "Escribana Cano Codeca",
+ "brand": "Escribana Cano Codeca",
+ "registro": "",
+ "barrio": "Palermo",
+ "desc": "Escribana Cano Codeca en José A. Cabrera 3558, Palermo, CABA: compraventas, poderes, autorizaciones de viaje y certificación de firmas. Consultas por WhatsApp.",
+ "kicker_hero": "Escribanía · Palermo",
+ "h1": [
+  "Tu escribana",
+  "en Palermo."
+ ],
+ "lead": "La Escribana Cano Codeca atiende en José A. Cabrera 3558. Escribinos por WhatsApp, contanos tu trámite y te decimos qué traer.",
+ "street": "José A. Cabrera 3558",
+ "addr_lines": [
+  "José A. Cabrera 3558,",
+  "Palermo, CABA"
+ ],
+ "email": "",
+ "wa": "5491126505916",
+ "wa_show": "11 2650-5916",
+ "phones": [],
+ "hours": [],
+ "facts": [
+  [
+   "Dirección",
+   "José A. Cabrera 3558"
+  ],
+  [
+   "Barrio",
+   "Palermo"
+  ],
+  [
+   "En Google",
+   "4,9 sobre 5, 144 reseñas"
+  ],
+  [
+   "WhatsApp",
+   "11 2650-5916"
+  ]
+ ],
+ "groups": [
+  [
+   "Inmuebles",
+   [
+    "Compraventas",
+    "Donaciones",
+    "Hipotecas"
+   ]
+  ],
+  [
+   "Personas y familia",
+   [
+    "Poderes",
+    "Testamentos",
+    "Autorizaciones de viaje para menores"
+   ]
+  ],
+  [
+   "Empresas",
+   [
+    "Constitución de sociedades",
+    "Actas"
+   ]
+  ],
+  [
+   "Certificaciones",
+   [
+    "Certificación de firmas",
+    "Certificación de copias"
+   ]
+  ]
+ ],
+ "chips": [
+  "Compraventa",
+  "Poder",
+  "Viaje",
+  "Firma",
+  "Donación"
+ ],
+ "tram_h2": "Los trámites de todos los días",
+ "tram_lead": "Buscá el tuyo y consultalo directo por WhatsApp.",
+ "process": {
+  "kicker": "Certificaciones",
+  "nav": "Certificaciones",
+  "h2": "Certificar una firma, sin vueltas",
+  "steps": [
+   {
+    "h": "Nos escribís",
+    "p": "Contanos qué documento tenés que firmar.",
+    "note": "Consulta"
+   },
+   {
+    "h": "Coordinamos el turno",
+    "p": "Por WhatsApp, en el horario que te quede bien.",
+    "note": "Turno coordinado"
+   },
+   {
+    "h": "Venís con tu DNI",
+    "p": "Firmás delante de la escribana.",
+    "note": "Firma ante escribana"
+   },
+   {
+    "h": "Te lo llevás certificado",
+    "p": "Listo para presentar donde lo necesites.",
+    "note": "Firma certificada"
+   }
+  ],
+  "paper": [
+   "REQUIRENTE",
+   "DOCUMENTO",
+   "IDENTIDAD",
+   "FECHA",
+   "FIRMA"
+  ]
+ },
+ "ext": null,
+ "theme": "tinta",
+ "lote": "2026-12-03",
+ "sin_web": true
+}

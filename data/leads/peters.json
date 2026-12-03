@@ -1,0 +1,17 @@
+{
+ "slug": "peters",
+ "nombre": "Escribanía Peters",
+ "barrio": "Palermo",
+ "web": "",
+ "host": "",
+ "whatsapp": "5491120865704",
+ "plataforma": "Sin web",
+ "estado": "califica",
+ "sin_web": true,
+ "motivo": "Sin web propia: solo ficha de Maps. WhatsApp sin confirmar (celular de la ficha)",
+ "antes": null,
+ "google": {
+  "nota": "4,6",
+  "resenas": 74
+ }
+}

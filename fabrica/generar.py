@@ -37,6 +37,11 @@ def prop_data(slug, host, base=None):
     d = dict(base or {})
     d.setdefault("host", host)
     am, ad = a.get("mob"), a.get("desk")
+    if lead.get("sin_web"):
+        if not (met and met.get("mob")):
+            return None
+        return dict(host="tu-dominio.com.ar", before=None, after=met["mob"]["s"], sin_label="no existe",
+                    line=f"Hoy {lead['nombre']} no tiene web: quien la busca en Google solo encuentra la ficha de Maps. Esta carga en {seg(met['mob']['s'])} segundos.")
     if not am:
         if base and met and met.get("mob"):
             d["after"] = met["mob"]["s"]
@@ -79,6 +84,9 @@ def main():
     for i, f in enumerate(files):
         c = json.loads(f.read_text(encoding="utf-8"))
         theme, cc, html = F.page(c, i)
+        if not c.get("theme"):  # fija la familia para que no cambie cuando entren leads nuevos
+            c["theme"] = theme
+            f.write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding="utf-8")
         d = ROOT / c["slug"]; d.mkdir(exist_ok=True)
         (d / "index.html").write_text(html, encoding="utf-8")
         lead = load(ROOT / "data/leads" / f"{c['slug']}.json", {})

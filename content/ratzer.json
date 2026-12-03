@@ -1,17 +1,135 @@
-{"slug":"ratzer","name":"Escribanía Ratzer","brand":"Escribanía Ratzer","registro":"1001","barrio":"Villa Crespo",
-"desc":"Escribanía Ratzer, Registro Notarial 1001, en Villa Crespo: poderes, compraventas, sociedades, testamentos, certificaciones digitales y en papel.",
-"h1":["Sociedades, poderes","y escrituras."],
-"lead":"El escribano Andrés G. Ratzer, titular del Registro 1001 desde 2009, resuelve lo notarial, lo inmobiliario y lo societario desde Villa Crespo.",
-"street":"","addr_lines":["Villa Crespo, CABA","Consultas previas por teléfono o WhatsApp"],"email":"",
-"wa":"5491132816971","phones":["4858-3111"],"hours":[["Lunes a viernes","Horario comercial"]],
-"facts":[["Registro notarial","N.º 1001, desde 2009"],["Escribano titular","Andrés Gabriel Ratzer"],["Teléfono","4858-3111"],["WhatsApp","11 3281-6971"]],
-"groups":[["Notarial",["Certificación de firmas digital y en papel","Certificación de fotocopias","Certificados de domicilio","Autorizaciones de viaje y de manejo","Acuerdos prematrimoniales y de convivencia","Protección de la vivienda"]],["Civil e inmobiliaria",["Compraventas","Donaciones con y sin usufructo","Hipotecas","Fideicomisos","Testamentos y autoprotección","Cesiones de derechos hereditarios"]],["Societaria",["Constitución de SRL y SA","Reformas societarias","Cesión de cuotas y venta de acciones","Cambios de sede","Rúbrica de libros"]],["Poderes y actas",["Poderes especiales, generales y bancarios","Actas de constatación y notificación","Protocolizaciones"]]],
-"chips":["Poder","SRL","Compraventa","Convivencia","Viaje"],
-"tram_h2":"Áreas de trabajo","tram_lead":"Buscá tu trámite y consultalo antes por WhatsApp.",
-"process":{"kicker":"Sociedades","nav":"Sociedades","h2":"Así constituimos tu SRL o SA","steps":[
- {"h":"Nos consultás","p":"Por teléfono o WhatsApp, en horario comercial.","note":"Consulta"},
- {"h":"Redactamos el estatuto","p":"Socios, capital, objeto y administración.","note":"Estatuto listo"},
- {"h":"Firman los socios","p":"Con certificación digital o en papel.","note":"Firmas certificadas"},
- {"h":"Inscribimos","p":"Directorio o gerencia y rúbrica de libros.","note":"Sociedad inscripta"}],
- "paper":["SOCIOS","DENOMINACIÓN","OBJETO","CAPITAL","FIRMA DE LOS SOCIOS"]},
-"ext":null,"theme":"","lote":"2026-12-03"}
+{
+ "slug": "ratzer",
+ "name": "Escribanía Ratzer",
+ "brand": "Escribanía Ratzer",
+ "registro": "1001",
+ "barrio": "Villa Crespo",
+ "desc": "Escribanía Ratzer, Registro Notarial 1001, en Villa Crespo: poderes, compraventas, sociedades, testamentos, certificaciones digitales y en papel.",
+ "h1": [
+  "Sociedades, poderes",
+  "y escrituras."
+ ],
+ "lead": "El escribano Andrés G. Ratzer, titular del Registro 1001 desde 2009, resuelve lo notarial, lo inmobiliario y lo societario desde Villa Crespo.",
+ "street": "",
+ "addr_lines": [
+  "Villa Crespo, CABA",
+  "Consultas previas por teléfono o WhatsApp"
+ ],
+ "email": "",
+ "wa": "5491132816971",
+ "phones": [
+  "4858-3111"
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "Horario comercial"
+  ]
+ ],
+ "facts": [
+  [
+   "Registro notarial",
+   "N.º 1001, desde 2009"
+  ],
+  [
+   "Escribano titular",
+   "Andrés Gabriel Ratzer"
+  ],
+  [
+   "Teléfono",
+   "4858-3111"
+  ],
+  [
+   "WhatsApp",
+   "11 3281-6971"
+  ]
+ ],
+ "groups": [
+  [
+   "Notarial",
+   [
+    "Certificación de firmas digital y en papel",
+    "Certificación de fotocopias",
+    "Certificados de domicilio",
+    "Autorizaciones de viaje y de manejo",
+    "Acuerdos prematrimoniales y de convivencia",
+    "Protección de la vivienda"
+   ]
+  ],
+  [
+   "Civil e inmobiliaria",
+   [
+    "Compraventas",
+    "Donaciones con y sin usufructo",
+    "Hipotecas",
+    "Fideicomisos",
+    "Testamentos y autoprotección",
+    "Cesiones de derechos hereditarios"
+   ]
+  ],
+  [
+   "Societaria",
+   [
+    "Constitución de SRL y SA",
+    "Reformas societarias",
+    "Cesión de cuotas y venta de acciones",
+    "Cambios de sede",
+    "Rúbrica de libros"
+   ]
+  ],
+  [
+   "Poderes y actas",
+   [
+    "Poderes especiales, generales y bancarios",
+    "Actas de constatación y notificación",
+    "Protocolizaciones"
+   ]
+  ]
+ ],
+ "chips": [
+  "Poder",
+  "SRL",
+  "Compraventa",
+  "Convivencia",
+  "Viaje"
+ ],
+ "tram_h2": "Áreas de trabajo",
+ "tram_lead": "Buscá tu trámite y consultalo antes por WhatsApp.",
+ "process": {
+  "kicker": "Sociedades",
+  "nav": "Sociedades",
+  "h2": "Así constituimos tu SRL o SA",
+  "steps": [
+   {
+    "h": "Nos consultás",
+    "p": "Por teléfono o WhatsApp, en horario comercial.",
+    "note": "Consulta"
+   },
+   {
+    "h": "Redactamos el estatuto",
+    "p": "Socios, capital, objeto y administración.",
+    "note": "Estatuto listo"
+   },
+   {
+    "h": "Firman los socios",
+    "p": "Con certificación digital o en papel.",
+    "note": "Firmas certificadas"
+   },
+   {
+    "h": "Inscribimos",
+    "p": "Directorio o gerencia y rúbrica de libros.",
+    "note": "Sociedad inscripta"
+   }
+  ],
+  "paper": [
+   "SOCIOS",
+   "DENOMINACIÓN",
+   "OBJETO",
+   "CAPITAL",
+   "FIRMA DE LOS SOCIOS"
+  ]
+ },
+ "ext": null,
+ "theme": "ciruela",
+ "lote": "2026-12-03"
+}
