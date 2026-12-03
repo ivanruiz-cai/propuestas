@@ -559,5 +559,19 @@
   "barrio": "",
   "web": "https://www.estudio-saavedra.com/",
   "rubro": "abogados"
+ },
+ {
+  "slug": "caputo",
+  "nombre": "Escribanía Caputo",
+  "barrio": "",
+  "web": "https://escribaniacaputo.net.ar/",
+  "rubro": "escribania"
+ },
+ {
+  "slug": "vilaplana",
+  "nombre": "Estudio Vilaplana",
+  "barrio": "",
+  "web": "https://estudiovilaplana.com.ar/",
+  "rubro": "escribania"
  }
 ]
