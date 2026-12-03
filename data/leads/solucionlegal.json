@@ -5,7 +5,7 @@
  "web": "https://solucionlegal.com.ar/",
  "whatsapp": "5491138928664",
  "rubro": "abogados",
- "estado": "califica",
+ "estado": "descartado",
  "host": "solucionlegal.com.ar",
  "antes": {
   "mob": {
@@ -20,5 +20,5 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 13.7 s, nota 65"
+ "motivo": "Fuera de zona: Av. de Mayo 1370 (centro)"
 }

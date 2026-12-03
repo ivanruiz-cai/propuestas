@@ -5,7 +5,7 @@
  "web": "https://www.estudiodrcastro.com/",
  "whatsapp": "5491125288831",
  "rubro": "abogados",
- "estado": "califica",
+ "estado": "descartado",
  "host": "estudiodrcastro.com",
  "antes": {
   "mob": {
@@ -20,5 +20,5 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 5.2 s, nota 70"
+ "motivo": "Sin dirección en su web: no se puede ubicar el barrio"
 }

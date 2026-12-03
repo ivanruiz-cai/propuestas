@@ -5,7 +5,7 @@
  "web": "https://abogados.estudiodeacha.com.ar/",
  "whatsapp": "5491176120908",
  "rubro": "abogados",
- "estado": "califica",
+ "estado": "descartado",
  "host": "abogados.estudiodeacha.com.ar",
  "antes": {
   "mob": {
@@ -20,5 +20,5 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 8.5 s, nota 58"
+ "motivo": "Fuera de zona: Florida, Vicente López"
 }

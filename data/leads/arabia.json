@@ -5,7 +5,7 @@
  "web": "https://www.arabiayasociados.com.ar/",
  "whatsapp": "5491123626037",
  "rubro": "abogados",
- "estado": "califica",
+ "estado": "descartado",
  "host": "arabiayasociados.com.ar",
  "antes": {
   "mob": {
@@ -20,5 +20,5 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 6.3 s, nota 60"
+ "motivo": "Fuera de zona: Perón 1561 (centro)"
 }

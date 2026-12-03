@@ -5,7 +5,7 @@
  "web": "https://www.cardenasyasociados.com.ar/",
  "whatsapp": "5491131166233",
  "rubro": "abogados",
- "estado": "califica",
+ "estado": "descartado",
  "host": "cardenasyasociados.com.ar",
  "antes": {
   "mob": {
@@ -20,5 +20,5 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 7.0 s, nota 72"
+ "motivo": "Sin dirección en su web: no se puede ubicar el barrio"
 }

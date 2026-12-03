@@ -5,7 +5,7 @@
  "web": "https://www.abogadosayg.com/",
  "whatsapp": "5491159360995",
  "rubro": "abogados",
- "estado": "califica",
+ "estado": "descartado",
  "host": "abogadosayg.com",
  "antes": {
   "mob": {
@@ -20,5 +20,5 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 5.3 s, nota 70"
+ "motivo": "Fuera de zona: Viamonte 1479 (Tribunales)"
 }

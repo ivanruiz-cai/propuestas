@@ -5,7 +5,7 @@
  "web": "https://pasquinelli.com.ar/",
  "whatsapp": "5491173691670",
  "rubro": "abogados",
- "estado": "califica",
+ "estado": "descartado",
  "host": "pasquinelli.com.ar",
  "antes": {
   "mob": {
@@ -20,5 +20,5 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 5.8 s, nota 60"
+ "motivo": "Fuera de zona: zona sur del GBA"
 }

@@ -5,7 +5,7 @@
  "web": "https://feitoabogados.com.ar/",
  "whatsapp": "5491130899563",
  "rubro": "abogados",
- "estado": "califica",
+ "estado": "descartado",
  "host": "feitoabogados.com.ar",
  "antes": {
   "mob": {
@@ -20,5 +20,5 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 11.8 s, nota 58"
+ "motivo": "Fuera de zona: Paraná 785 (centro)"
 }
