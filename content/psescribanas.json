@@ -1,0 +1,123 @@
+{
+ "slug": "psescribanas",
+ "name": "PS Escribanas y Abogadas",
+ "brand": "PS Escribanas y Abogadas",
+ "registro": "127",
+ "barrio": "Belgrano",
+ "desc": "PS Escribanas y Abogadas, Registros Notariales 127 y 41, Av. del Libertador 5936: escrituras, emprendimientos inmobiliarios, sucesiones y divorcios.",
+ "kicker_hero": "Registros Notariales 127 y 41 · Av. del Libertador 5936",
+ "seal_ring": "PS Escribanas y Abogadas · Registros 127 y 41 ·",
+ "h1": [
+  "Escribanas",
+  "y abogadas."
+ ],
+ "lead": "Escrituras, emprendimientos inmobiliarios, sucesiones y divorcios, con salas de firma seguras sobre Av. del Libertador. Lunes a viernes de 11 a 18.",
+ "street": "Av. del Libertador 5936, 4.º A",
+ "addr_lines": [
+  "Av. del Libertador 5936, 4.º A,",
+  "CABA"
+ ],
+ "email": "info@psescribanas.ar",
+ "wa": "5491139562627",
+ "phones": [
+  "4780-5936"
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "11 a 18 h"
+  ],
+  [
+   "Sábado y domingo",
+   "Cerrado"
+  ]
+ ],
+ "facts": [
+  [
+   "Registros notariales",
+   "N.º 127 y N.º 41"
+  ],
+  [
+   "Escribanas",
+   "Josefina Palenzona y Gisela Sosa"
+  ],
+  [
+   "Dirección",
+   "Av. del Libertador 5936, 4.º A"
+  ],
+  [
+   "Horario",
+   "Lunes a viernes, 11 a 18"
+  ]
+ ],
+ "groups": [
+  [
+   "Servicios notariales",
+   [
+    "Escrituras",
+    "Poderes",
+    "Certificaciones"
+   ]
+  ],
+  [
+   "Emprendimientos inmobiliarios",
+   [
+    "Asesoramiento a emprendimientos",
+    "Escrituración de unidades"
+   ]
+  ],
+  [
+   "Familia",
+   [
+    "Sucesiones",
+    "Divorcios"
+   ]
+  ],
+  [
+   "Salas de firma",
+   [
+    "Salas de firma con seguridad",
+    "Estacionamiento cercano"
+   ]
+  ]
+ ],
+ "chips": [
+  "Escritura",
+  "Sucesión",
+  "Divorcio",
+  "Emprendimiento",
+  "Sala de firma"
+ ],
+ "tram_h2": "Lo notarial y lo legal, juntos",
+ "tram_lead": "Buscá tu trámite y consultalo por WhatsApp.",
+ "process": {
+  "kicker": "Antes de firmar",
+  "nav": "Cómo trabajamos",
+  "h2": "Así llegamos al día de la firma",
+  "steps": [
+   {
+    "h": "Consulta inicial",
+    "p": "Escribanas y abogadas analizan tu caso juntas.",
+    "note": "Caso analizado"
+   },
+   {
+    "h": "Preparamos la documentación",
+    "p": "Estudio de títulos y certificados, con un equipo de seis profesionales.",
+    "note": "Papeles listos"
+   },
+   {
+    "h": "Te esperamos en la sala",
+    "p": "Salas de firma con seguridad y estacionamiento cerca.",
+    "note": "Sala reservada"
+   },
+   {
+    "h": "Firmás",
+    "p": "Con dos registros notariales detrás de cada escritura.",
+    "note": "Escritura firmada"
+   }
+  ]
+ },
+ "ext": null,
+ "theme": "",
+ "lote": "2026-12-03"
+}

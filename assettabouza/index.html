@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Escribanía Assetta Proietto - Bouza · Palermo</title>
+<meta name="description" content="Escribanía en Billinghurst 1711, Palermo. Registro 838: compraventas, actas, poderes, sociedades, consorcios y asesoramiento impositivo.">
+<meta name="theme-color" content="#24292E">
+<meta property="og:title" content="Escribanía Assetta Proietto - Bouza · Palermo">
+<meta property="og:description" content="Escribanía en Billinghurst 1711, Palermo. Registro 838: compraventas, actas, poderes, sociedades, consorcios y asesoramiento impositivo.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<link rel="preload" href="../assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/base.css">
+<meta name="o3d-src" content="../assets/js/obj3d.js">
+<style>
+@font-face{font-family:"Newsreader";src:url("../assets/fonts/newsreader.woff2") format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Hanken Grotesk";src:url("../assets/fonts/hanken-grotesk.woff2") format("woff2");font-weight:100 900;font-display:swap}
+
+:root{--bg:#F6F5F2;--ink:#181B1F;--muted:#5A5F66;--line:color-mix(in srgb,#181B1F 13%,transparent);--line-strong:color-mix(in srgb,#181B1F 30%,transparent);--accent:#7A2E3A;--accent-ink:#181B1F;--dark:#24292E;--soft:#EAE8E3;--display:"Newsreader",Georgia,serif;--body:"Hanken Grotesk",system-ui,sans-serif;--nav-ink:#F3EEE4;--field:#fff}
+.btn-wa{background:var(--accent);color:#fff}.btn-wa svg{color:#fff}
+.hero{position:relative;min-height:100svh;background:#24292E;color:#F3EEE4;overflow:hidden;display:flex;align-items:center}
+.hero canvas.fx{position:absolute;inset:0;width:100%;height:100%}
+.hero-in{position:relative;z-index:2;padding:140px 0 120px;max-width:min(760px,62vw)}
+.reg{font-size:.95rem;letter-spacing:.02em;color:color-mix(in srgb,#7A2E3A 55%,#fff);margin:0 0 28px}
+.h1{font-size:clamp(2.8rem,6.6vw,6.2rem);font-weight:400;line-height:1;letter-spacing:-.02em}
+.h1 .l{display:block;overflow:hidden;padding-bottom:.06em}.h1 .l span{display:inline-block}
+.hero .lead{color:rgba(243,238,228,.78);margin:32px 0 40px;max-width:46ch}
+.hero .btn-ghost{color:#F3EEE4;border-color:color-mix(in srgb,#F3EEE4 35%,transparent)}
+.cue{position:absolute;left:50%;bottom:28px;z-index:2;transform:translateX(-50%);font-size:.85rem;color:rgba(243,238,228,.78);display:flex;flex-direction:column;align-items:center;gap:8px}
+.cue i{width:1px;height:42px;background:linear-gradient(#7A2E3A,transparent);animation:drip 2.2s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.facts dd{font-family:var(--display);font-size:1.25rem}
+.sig{background:#EAE8E3}
+.pin{min-height:100vh;display:flex;align-items:center;padding:110px 0 60px}
+.sig-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.sts{list-style:none;margin:40px 0 0;padding:0}
+.st{display:flex;gap:20px;padding:20px 0;border-top:1px solid var(--line);opacity:.38;transition:opacity .45s}
+.st.on,.st.done{opacity:1}
+.st .n{font-family:var(--display);font-size:1.6rem;color:#7A2E3A;width:28px;flex:none;line-height:1.1}
+.st h3{font-family:var(--body);font-weight:700;font-size:1.12rem;letter-spacing:0;line-height:1.3}
+.st p{color:var(--muted);margin-top:4px;font-size:1rem}
+.sig-r{position:relative}
+.paper{background:#fff;border-radius:6px;padding:40px 44px 36px;box-shadow:0 1px 0 rgba(0,0,0,.05),0 30px 60px -30px color-mix(in srgb,#24292E 45%,transparent);font-size:.82rem;color:var(--muted);transform:rotate(-1.2deg)}
+.paper .ph{display:flex;justify-content:space-between;gap:12px;font-family:var(--display);color:var(--ink);font-size:1rem;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.blk{padding:10px 12px;margin:0 -12px 8px;border-radius:4px;transition:background .5s,box-shadow .5s}
+.blk b{display:block;color:var(--ink);font-size:.72rem;letter-spacing:.04em;margin-bottom:6px}
+.ln{height:6px;border-radius:3px;background:#E3E6EA;margin:7px 0}.ln.s{width:62%}.ln.m{width:84%}
+.sig[data-k="0"] .b0,.sig[data-k="1"] .b1,.sig[data-k="2"] .b2,.sig[data-k="3"] .b3{background:color-mix(in srgb,#7A2E3A 16%,transparent);box-shadow:inset 3px 0 0 #7A2E3A}
+.sign{display:flex;justify-content:space-between;align-items:flex-end;margin-top:14px}
+.sign svg{width:190px;height:60px}
+.sign path{stroke:#24292E;stroke-width:2;fill:none;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 1.4s ease}
+.sig[data-k="3"] .sign path{stroke-dashoffset:0}
+.seal{width:62px;height:62px;border-radius:50%;border:1.5px solid #7A2E3A;display:grid;place-items:center;font-family:var(--display);color:#7A2E3A;font-size:.7rem;text-align:center;line-height:1.1;opacity:0;transform:scale(1.5) rotate(-12deg);transition:all .5s cubic-bezier(.3,1.6,.5,1)}
+.sig[data-k="3"] .seal{opacity:1;transform:rotate(-8deg)}
+.note{position:absolute;right:-18px;background:#24292E;color:#F3EEE4;font-size:.92rem;padding:12px 16px;border-radius:8px;max-width:250px;box-shadow:0 18px 40px -16px color-mix(in srgb,#24292E 60%,transparent);opacity:0;transform:translateY(10px);transition:all .45s}
+.note.x0{top:24%}.note.x1{top:44%}.note.x2{top:63%}.note.x3{top:80%}
+.sig[data-k="0"] .x0,.sig[data-k="1"] .x1,.sig[data-k="2"] .x2,.sig[data-k="3"] .x3{opacity:1;transform:none}
+.sig.flat .pin{min-height:0;padding:100px 0}.sig.flat .sig-grid{grid-template-columns:1fr}.sig.flat .note{display:none}
+.sig.flat .blk{background:color-mix(in srgb,#7A2E3A 10%,transparent)}.sig.flat .sign path{stroke-dashoffset:0}.sig.flat .seal{opacity:1;transform:rotate(-8deg)}
+@media (max-width:899px){.sig-grid{grid-template-columns:1fr;gap:48px}.paper{padding:28px 24px}.hero-in{max-width:none}}
+.ext{background:#24292E;color:#F3EEE4}.ext .lead{color:rgba(243,238,228,.75)}.ext .kicker{color:#7A2E3A}
+.track{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:72px}
+.track::before{content:"";position:absolute;left:0;right:0;top:27px;height:1px;background:rgba(243,238,228,.18)}
+.track .fill{position:absolute;left:0;right:0;top:27px;height:1px;background:#7A2E3A;transform:scaleX(0);transform-origin:0}
+.stop .dot{width:55px;height:55px;border-radius:50%;border:1px solid #7A2E3A;background:#24292E;display:grid;place-items:center;font-family:var(--display);font-size:1.4rem;color:#7A2E3A;position:relative}
+.stop h3{font-family:var(--display);font-size:2rem;margin:26px 0 10px}
+.stop p{color:rgba(243,238,228,.75);max-width:30ch}
+@media (max-width:760px){.track{grid-template-columns:1fr}.track::before,.track .fill{display:none}}
+.foot{background:#24292E;color:rgba(243,238,228,.72);border:0}
+
+
+.o3d{position:absolute;pointer-events:none;z-index:1}
+.o3d canvas{display:block;opacity:0}
+.o3d-r{right:2vw;top:50%;width:min(36vw,520px);height:min(72vh,640px);transform:translateY(-50%)}
+.o3d-hi{top:8vh;transform:none;height:min(46vh,420px);width:min(30vw,420px);right:6vw}
+.o3d-in{inset:-18%}
+.stamp .o3d-on ~ svg,.stamp .o3d-on ~ .core{opacity:0;transition:opacity .8s}
+.o3d-edge{right:-3vw;width:min(28vw,420px)}
+@media (max-width:760px){.o3d-r,.o3d-hi{top:72px;right:4px;width:132px;height:168px;transform:none}
+.o3d-mb{top:auto;bottom:70px;right:8px;width:112px;height:140px}
+.o3d-hi{top:66px;width:104px;height:128px}
+[data-o3d-host]:has(.o3d-hi){padding-top:200px}}
+@media print{.o3d{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Notary", "name": "Escribanía Assetta Proietto - Bouza", "description": "Escribanía en Billinghurst 1711, Palermo. Registro 838: compraventas, actas, poderes, sociedades, consorcios y asesoramiento impositivo.", "address": {"@type": "PostalAddress", "streetAddress": "Billinghurst 1711, 1.º B", "addressLocality": "Ciudad Autónoma de Buenos Aires", "addressCountry": "AR"}, "telephone": "", "email": "escribania@assettabouza.com.ar"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="progress" aria-hidden="true"></div>
+<nav class="nav" aria-label="Principal"><div class="wrap">
+<a class="brand" href="#top"><span style="font-family:var(--display)">Assetta Proietto · Bouza</span></a>
+<ul><li><a href="#proceso">Compraventas</a></li><li><a href="#tramites">Trámites</a></li><li><a href="#contacto">Contacto</a></li></ul>
+<a class="btn btn-wa btn-sm" href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20en%20la%20escriban%C3%ADa."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3a8.5 8.5 0 1 1 15.5-4.6z"/><path d="M9 8.8c.2 2.3 2.2 4.6 5 5.4l1.2-1.3 1.9.9-.4 1.7c-4.4.4-9-3.9-8.9-8.4l1.6-.5.9 1.9z" fill="currentColor" stroke="none"/></svg>WhatsApp</a>
+</div></nav>
+<main id="main">
+<header class="hero" id="top" data-o3d-host><canvas class="fx" aria-hidden="true"></canvas><div class="o3d o3d-r o3d-mb" aria-hidden="true" data-o3d='{&quot;kind&quot;: &quot;wax&quot;, &quot;accent&quot;: &quot;#7A2E3A&quot;, &quot;dark&quot;: &quot;#24292E&quot;, &quot;handle&quot;: &quot;#6B4A2E&quot;, &quot;faceBg&quot;: &quot;#e6d6b5&quot;, &quot;faceFg&quot;: &quot;#4a3a1c&quot;, &quot;ring&quot;: &quot;Assetta Proietto · Bouza · Palermo ·&quot;, &quot;center&quot;: &quot;838&quot;, &quot;sub&quot;: &quot;Registro&quot;}'></div>
+<div class="wrap"><div class="hero-in">
+<p class="reg">Registro Notarial 838 · Palermo</p>
+<h1 class="h1"><span class="l"><span>Simplificamos</span></span><span class="l"><span>lo complejo.</span></span></h1>
+<p class="lead">Compraventas, sociedades, poderes y trámites de consorcios desde Billinghurst 1711. Lunes a viernes de 11 a 17.</p>
+<div class="row"><a class="btn btn-wa" href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20en%20la%20escriban%C3%ADa."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3a8.5 8.5 0 1 1 15.5-4.6z"/><path d="M9 8.8c.2 2.3 2.2 4.6 5 5.4l1.2-1.3 1.9.9-.4 1.7c-4.4.4-9-3.9-8.9-8.4l1.6-.5.9 1.9z" fill="currentColor" stroke="none"/></svg>Escribir por WhatsApp</a><a class="btn btn-ghost" href="#tramites">Buscar mi trámite</a></div>
+</div></div>
+<div class="cue" aria-hidden="true">Bajá<i></i></div>
+</header>
+<section class="facts" aria-label="Datos de la escribanía"><dl class="wrap" style="margin-block:0"><div class="fact"><dt>Registro notarial</dt><dd>N.º 838</dd></div><div class="fact"><dt>Dirección</dt><dd>Billinghurst 1711, 1.º B</dd></div><div class="fact"><dt>Horario</dt><dd>Lunes a viernes, 11 a 17</dd></div><div class="fact"><dt>WhatsApp</dt><dd>11 3501-8513</dd></div></dl></section>
+
+<section class="sig flat" id="proceso" data-steps><div class="pin"><div class="wrap sig-grid">
+<div><p class="kicker">Antes de firmar</p><h2 class="h2" data-split>Así preparamos tu compraventa</h2><ol class="sts"><li class="st"><span class="n">1</span><div><h3>Estudiamos el título</h3><p>Revisamos los antecedentes del inmueble antes del boleto.</p></div></li><li class="st"><span class="n">2</span><div><h3>Pedimos los informes</h3><p>Dominio, inhibiciones y frecuencia, en cualquier jurisdicción.</p></div></li><li class="st"><span class="n">3</span><div><h3>Calculamos los impuestos</h3><p>Te asesoramos sobre Sellos, ITI y Ganancias antes de firmar.</p></div></li><li class="st"><span class="n">4</span><div><h3>Firmás la escritura</h3><p>Con todo revisado, firmás tranquilo.</p></div></li></ol></div>
+<div class="sig-r" aria-hidden="true"><div class="paper"><div class="ph"><span>Escritura número ___</span><span>Registro 838</span></div><div class="blk"><b>COMPARECEN</b><div class="ln"></div><div class="ln m"></div></div><div class="blk b0"><b>TÍTULO ANTECEDENTE</b><div class="ln"></div><div class="ln m"></div><div class="ln s"></div></div><div class="blk b1"><b>CERTIFICADOS</b><div class="ln m"></div><div class="ln"></div></div><div class="blk b2"><b>LECTURA</b><div class="ln"></div><div class="ln s"></div></div><div class="blk b3"><b>FIRMA E INSCRIPCIÓN</b><div class="sign"><svg viewBox="0 0 190 60"><path d="M6 44c18-30 30-34 34-24s-8 24 4 18 20-34 30-30-6 32 6 30 14-20 22-18 2 14 12 12 20-14 30-16 12 4 20 2"/></svg><div class="seal">Reg.<br>838</div></div></div></div><div class="note x0">Título estudiado</div><div class="note x1">Informes pedidos</div><div class="note x2">Impuestos claros</div><div class="note x3">Escritura firmada</div></div>
+</div></div></section>
+<section class="sec" id="tramites"><div class="wrap">
+<div class="t-head"><div><p class="kicker">Trámites</p><h2 class="h2" data-split>Lo que resolvemos</h2><p class="lead" style="margin-top:20px">También te asesoramos en Sellos, ITI y Ganancias. Buscá tu trámite y consultalo.</p></div>
+<div class="search"><label for="q">Escribí lo que necesitás</label><input id="q" type="search" placeholder="Por ejemplo: poder, viaje, sociedad" autocomplete="off"><div class="chips"><button class="chip" type="button" data-q="Compraventa" aria-pressed="false">Compraventa</button><button class="chip" type="button" data-q="Sociedad" aria-pressed="false">Sociedad</button><button class="chip" type="button" data-q="Consorcio" aria-pressed="false">Consorcio</button><button class="chip" type="button" data-q="Poder" aria-pressed="false">Poder</button><button class="chip" type="button" data-q="Viaje" aria-pressed="false">Viaje</button><button class="chip" type="button" data-q="ITI" aria-pressed="false">ITI</button></div></div></div>
+<div class="tgrid"><div class="tg"><h3>Inmuebles</h3><ul><li data-t="Escrituras de compraventa Inmuebles">Escrituras de compraventa<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20escrituras%20de%20compraventa." aria-label="Consultar por escrituras de compraventa por WhatsApp">Consultar</a></li><li data-t="Boletos de compraventa Inmuebles">Boletos de compraventa<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20boletos%20de%20compraventa." aria-label="Consultar por boletos de compraventa por WhatsApp">Consultar</a></li><li data-t="Reglamentos de propiedad horizontal Inmuebles">Reglamentos de propiedad horizontal<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20reglamentos%20de%20propiedad%20horizontal." aria-label="Consultar por reglamentos de propiedad horizontal por WhatsApp">Consultar</a></li><li data-t="Estudios de títulos Inmuebles">Estudios de títulos<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20estudios%20de%20t%C3%ADtulos." aria-label="Consultar por estudios de títulos por WhatsApp">Consultar</a></li></ul></div><div class="tg"><h3>Empresas y consorcios</h3><ul><li data-t="Constitución de sociedades Empresas y consorcios">Constitución de sociedades<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20constituci%C3%B3n%20de%20sociedades." aria-label="Consultar por constitución de sociedades por WhatsApp">Consultar</a></li><li data-t="Asociaciones civiles y fundaciones Empresas y consorcios">Asociaciones civiles y fundaciones<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20asociaciones%20civiles%20y%20fundaciones." aria-label="Consultar por asociaciones civiles y fundaciones por WhatsApp">Consultar</a></li><li data-t="Reformas de estatutos Empresas y consorcios">Reformas de estatutos<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20reformas%20de%20estatutos." aria-label="Consultar por reformas de estatutos por WhatsApp">Consultar</a></li><li data-t="Rúbrica de libros Empresas y consorcios">Rúbrica de libros<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20r%C3%BAbrica%20de%20libros." aria-label="Consultar por rúbrica de libros por WhatsApp">Consultar</a></li><li data-t="Actas de asambleas de consorcio Empresas y consorcios">Actas de asambleas de consorcio<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20actas%20de%20asambleas%20de%20consorcio." aria-label="Consultar por actas de asambleas de consorcio por WhatsApp">Consultar</a></li></ul></div><div class="tg"><h3>Familia y patrimonio</h3><ul><li data-t="Testamentos Familia y patrimonio">Testamentos<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20testamentos." aria-label="Consultar por testamentos por WhatsApp">Consultar</a></li><li data-t="Actos de autoprotección Familia y patrimonio">Actos de autoprotección<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20actos%20de%20autoprotecci%C3%B3n." aria-label="Consultar por actos de autoprotección por WhatsApp">Consultar</a></li><li data-t="Donaciones Familia y patrimonio">Donaciones<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20donaciones." aria-label="Consultar por donaciones por WhatsApp">Consultar</a></li><li data-t="Autorizaciones de viaje para menores Familia y patrimonio">Autorizaciones de viaje para menores<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20autorizaciones%20de%20viaje%20para%20menores." aria-label="Consultar por autorizaciones de viaje para menores por WhatsApp">Consultar</a></li></ul></div><div class="tg"><h3>Certificaciones y actas</h3><ul><li data-t="Certificación de firmas Certificaciones y actas">Certificación de firmas<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20certificaci%C3%B3n%20de%20firmas." aria-label="Consultar por certificación de firmas por WhatsApp">Consultar</a></li><li data-t="Certificación de domicilio para AFIP Certificaciones y actas">Certificación de domicilio para AFIP<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20certificaci%C3%B3n%20de%20domicilio%20para%20afip." aria-label="Consultar por certificación de domicilio para afip por WhatsApp">Consultar</a></li><li data-t="Actas de constatación Certificaciones y actas">Actas de constatación<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20actas%20de%20constataci%C3%B3n." aria-label="Consultar por actas de constatación por WhatsApp">Consultar</a></li><li data-t="Poderes Certificaciones y actas">Poderes<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20poderes." aria-label="Consultar por poderes por WhatsApp">Consultar</a></li><li data-t="Informes registrales Certificaciones y actas">Informes registrales<a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20consultar%20por%20informes%20registrales." aria-label="Consultar por informes registrales por WhatsApp">Consultar</a></li></ul></div></div>
+<p class="t-empty" hidden>No lo encontramos en la lista. <a data-base="https://wa.me/5491135018513?text=" href="https://wa.me/5491135018513?text=">Preguntanos por WhatsApp</a> y te decimos si lo hacemos.</p>
+</div></section>
+
+
+<section class="sec" id="contacto"><div class="wrap contact">
+<div><p class="kicker">Contacto</p><h2 class="h2" data-split>Vení a la escribanía</h2><p class="addr">Billinghurst 1711, 1.º B,<br>CABA · CP 1425</p><table class="hours"><caption class="sr">Horario de atención</caption><tbody><tr><td>Lunes a viernes</td><td>11 a 17 h</td></tr><tr><td>Sábado y domingo</td><td>Cerrado</td></tr></tbody></table></div>
+<div><ul class="clist"><li><span>WhatsApp</span><a href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20en%20la%20escriban%C3%ADa.">+54 9 11 3501-8513</a></li><li><span>Teléfono</span><a href="tel:+541148321223">4832-1223</a></li><li><span>Teléfono</span><a href="tel:+541148318094">4831-8094</a></li><li><span>Correo</span><a href="mailto:escribania@assettabouza.com.ar">escribania@assettabouza.com.ar</a></li></ul><div class="row"><a class="btn btn-wa" href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20en%20la%20escriban%C3%ADa."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3a8.5 8.5 0 1 1 15.5-4.6z"/><path d="M9 8.8c.2 2.3 2.2 4.6 5 5.4l1.2-1.3 1.9.9-.4 1.7c-4.4.4-9-3.9-8.9-8.4l1.6-.5.9 1.9z" fill="currentColor" stroke="none"/></svg>Escribir por WhatsApp</a><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Billinghurst%201711%2C%201.%C2%BA%20B%2C%20Buenos%20Aires">Cómo llegar</a></div></div>
+</div></section>
+
+</main>
+<footer class="foot"><div class="wrap"><div>Escribanía Assetta Proietto - Bouza · Registro Notarial 838 · Palermo, CABA</div>
+<div>© 2026 Escribanía Assetta Proietto - Bouza<br><span class="preview-note">Vista previa de rediseño preparada por CAI Launch. No es el sitio oficial.</span></div></div></footer>
+<a class="fab" href="https://wa.me/5491135018513?text=Hola%2C%20quisiera%20hacer%20una%20consulta%20en%20la%20escriban%C3%ADa." aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3a8.5 8.5 0 1 1 15.5-4.6z"/><path d="M9 8.8c.2 2.3 2.2 4.6 5 5.4l1.2-1.3 1.9.9-.4 1.7c-4.4.4-9-3.9-8.9-8.4l1.6-.5.9 1.9z" fill="currentColor" stroke="none"/></svg></a>
+<script src="../assets/js/gsap.min.js"></script>
+<script src="../assets/js/ScrollTrigger.min.js"></script>
+<script src="../assets/js/SplitText.min.js"></script>
+<script src="../assets/js/lenis.min.js"></script>
+<script src="../assets/js/engine.js"></script>
+<script>
+
+(function(){
+  var RM = window.__RM;
+  var c = document.querySelector('.hero canvas.fx');
+  if (c) { var x = c.getContext('2d'), w, h, t = 0, run = true, intro = 0;
+    function rs(){ var d = Math.min(window.devicePixelRatio || 1, 2); w = c.clientWidth; h = c.clientHeight; c.width = w * d; c.height = h * d; x.setTransform(d, 0, 0, d, 0, 0); }
+    rs(); addEventListener('resize', rs);
+    function frame(){ x.clearRect(0, 0, w, h); var reach = Math.min(1, intro) * w;
+      for (var i = 0; i < 30; i++) { x.beginPath(); var yb = h * (0.1 + i * 0.029), amp = 20 + 24 * Math.sin(t * 0.25 + i * 0.7);
+        for (var px = 0; px <= reach; px += 10) { var y = yb + Math.sin(px * 0.0035 + t * 0.55 + i * 0.32) * amp + Math.sin(px * 0.012 - t * 0.8 + i) * 6; px ? x.lineTo(px, y) : x.moveTo(px, y); }
+        var strong = i % 6 === 2; x.strokeStyle = strong ? 'rgba(122,46,58,.5)' : 'rgba(122,46,58,.12)'; x.lineWidth = strong ? 1.3 : .8; x.stroke(); }
+      t += .010; intro += .012; if (run && !RM) requestAnimationFrame(frame); }
+    if (RM) { intro = 1; frame(); } else { requestAnimationFrame(frame);
+      new IntersectionObserver(function(e){ var v = e[0].isIntersecting; if (v && !run) { run = true; requestAnimationFrame(frame); } run = v; }).observe(c); } }
+  if (!RM) {
+    gsap.timeline({ defaults: { ease: 'power4.out' } })
+      .from('.hero .reg', { opacity: 0, y: 16, duration: 1 }, .2)
+      .from('.h1 .l span', { yPercent: 110, duration: 1.3, stagger: .12 }, .35)
+      .from('.hero .lead, .hero .row', { opacity: 0, y: 18, duration: 1, stagger: .1 }, .9)
+      .from('.cue', { opacity: 0, duration: 1 }, 1.5);
+    gsap.to('.hero-in', { yPercent: -16, opacity: .25, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    if (document.querySelector('.track')) {
+      gsap.to('.track .fill', { scaleX: 1, ease: 'none', scrollTrigger: { trigger: '.track', start: 'top 75%', end: 'bottom 55%', scrub: true } });
+      gsap.from('.stop', { opacity: 0, y: 24, stagger: .18, duration: .9, scrollTrigger: { trigger: '.track', start: 'top 78%' } });
+    }
+  }
+})();
+
+</script>
+</body>
+</html>

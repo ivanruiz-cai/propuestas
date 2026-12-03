@@ -1,0 +1,120 @@
+{
+ "slug": "alvarezglogger",
+ "name": "Escribanía Alvarez Glogger",
+ "brand": "Alvarez Glogger",
+ "registro": "1355",
+ "barrio": "Palermo",
+ "desc": "Escribanía en Palermo con más de 30 años: escrituras, fideicomisos, hipotecas, poderes, sociedades y autorizaciones. Registro 1355, CABA.",
+ "h1": [
+  "Desde 1988,",
+  "cada detalle cuidado"
+ ],
+ "lead": "Escrituras, fideicomisos, sociedades y poderes en Palermo. La Escribana Alejandra Glogger y su equipo te asesoran en cada paso.",
+ "street": "",
+ "addr_lines": [
+  "Palermo, Ciudad de Buenos Aires",
+  "Consultas por WhatsApp y teléfono"
+ ],
+ "email": "contacto@escribaniahda.com.ar",
+ "instagram": "https://www.instagram.com/laescribaniahda",
+ "instagram_show": "@laescribaniahda",
+ "wa": "5491152632005",
+ "phones": [
+  "5263-2005"
+ ],
+ "hours": [],
+ "facts": [
+  [
+   "Registro notarial",
+   "N.º 1355"
+  ],
+  [
+   "Fundada",
+   "1988, por el Esc. Hugo D. Alvarez"
+  ],
+  [
+   "Escribana",
+   "Alejandra Glogger"
+  ],
+  [
+   "Teléfono",
+   "5263-2005"
+  ]
+ ],
+ "groups": [
+  [
+   "Inmuebles",
+   [
+    "Escrituras de compraventa",
+    "Fideicomisos",
+    "Hipotecas",
+    "Contratos de locación"
+   ]
+  ],
+  [
+   "Familia y patrimonio",
+   [
+    "Donaciones",
+    "Testamentos",
+    "Actos de autoprotección",
+    "Autorizaciones de viaje"
+   ]
+  ],
+  [
+   "Empresas",
+   [
+    "Sociedades comerciales",
+    "Contratos privados"
+   ]
+  ],
+  [
+   "Certificaciones",
+   [
+    "Poderes notariales",
+    "Actas notariales",
+    "Certificaciones notariales",
+    "Autorizaciones de manejo"
+   ]
+  ]
+ ],
+ "chips": [
+  "Escritura",
+  "Poder",
+  "SAS",
+  "Fideicomiso",
+  "Viaje",
+  "Testamento"
+ ],
+ "tram_h2": "Todo lo notarial, en un solo lugar",
+ "tram_lead": "Clientes nacionales y extranjeros. Buscá tu trámite y escribinos.",
+ "process": {
+  "kicker": "Antes de firmar",
+  "nav": "Cómo trabajamos",
+  "h2": "Así cuidamos tu escritura",
+  "steps": [
+   {
+    "h": "Te escuchamos",
+    "p": "Consulta sin cargo para entender qué necesitás.",
+    "note": "Consulta sin cargo"
+   },
+   {
+    "h": "Estudiamos cada detalle",
+    "p": "Revisamos la documentación y te informamos todo lo que hace falta.",
+    "note": "Documentación revisada"
+   },
+   {
+    "h": "Te explicamos el porqué",
+    "p": "Sabés qué se está haciendo y por qué, antes de firmar.",
+    "note": "Todo explicado"
+   },
+   {
+    "h": "Firmamos",
+    "p": "Con la experiencia de más de 30 años de escribanía.",
+    "note": "Escritura firmada"
+   }
+  ]
+ },
+ "ext": null,
+ "theme": "",
+ "lote": "2026-12-03"
+}

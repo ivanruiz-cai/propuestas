@@ -16,7 +16,7 @@ La fuente es **solo** `data/raw/<slug>.txt` (el texto de su web actual) y `data/
 | `registro` | Solo dígitos, si su web lo dice. Si no, `""`. |
 | `barrio` | Del lead. |
 | `desc` | Meta descripción, 120–160 caracteres, con barrio y 3 trámites. |
-| `h1` | Dos líneas, cada una de máx. 24 caracteres. Habla del beneficio para el cliente y suena a esta escribanía (su barrio, su especialidad, cómo atienden). Que no se repita entre leads. |
+| `h1` | Dos líneas, cada una de máx. 20 caracteres (si no, se parten en tres o cuatro renglones). Habla del beneficio para el cliente y suena a esta escribanía (su barrio, su especialidad, cómo atienden). Que no se repita entre leads. |
 | `lead` | Una oración de máx. 170 caracteres: qué hacen, dónde, cómo atienden. |
 | `street`, `addr_lines` | Dirección real; `addr_lines` en 1–2 líneas. |
 | `email`, `phones`, `hours`, `instagram`, `instagram_show` | Solo si están. `phones`: formato `4771-0904`. `hours`: `[["Lunes a viernes","10 a 17 h"]]`. |

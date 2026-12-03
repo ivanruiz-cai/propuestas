@@ -1,0 +1,134 @@
+{
+ "slug": "carolinafernandez",
+ "name": "Escribana Carolina Fernández",
+ "brand": "Escribana Carolina Fernández",
+ "registro": "1448",
+ "barrio": "Belgrano",
+ "desc": "Escribana Carolina Fernández, Registro 1448, en Virrey Olaguer y Feliú 2462, Belgrano: compraventas, sucesiones, donaciones, poderes y sociedades.",
+ "h1": [
+  "Firmá una vez.",
+  "Firmá bien."
+ ],
+ "lead": "Compraventas, sucesiones, donaciones y poderes en Belgrano, con atención directa de la escribana y turno previo por WhatsApp.",
+ "street": "Virrey Olaguer y Feliú 2462",
+ "addr_lines": [
+  "Virrey Olaguer y Feliú 2462,",
+  "Belgrano, CABA"
+ ],
+ "email": "escribanacarolinafernandez@gmail.com",
+ "wa": "5491165966596",
+ "phones": [],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "11 a 18 h"
+  ],
+  [
+   "Sábado y domingo",
+   "Cerrado"
+  ]
+ ],
+ "facts": [
+  [
+   "Registro notarial",
+   "N.º 1448"
+  ],
+  [
+   "Dirección",
+   "Virrey Olaguer y Feliú 2462"
+  ],
+  [
+   "Horario",
+   "Lunes a viernes, 11 a 18"
+  ],
+  [
+   "WhatsApp",
+   "11 6596-6596"
+  ]
+ ],
+ "groups": [
+  [
+   "Inmuebles",
+   [
+    "Compraventas",
+    "Donaciones",
+    "Hipotecas",
+    "Reglamentos de copropiedad",
+    "Usufructo"
+   ]
+  ],
+  [
+   "Familia",
+   [
+    "Sucesiones",
+    "Testamentos",
+    "Protección de la vivienda familiar",
+    "Medidas de autoprotección",
+    "Autorizaciones de viaje para menores"
+   ]
+  ],
+  [
+   "Sociedades y empresas",
+   [
+    "Constitución de sociedades",
+    "Modificaciones estatutarias",
+    "Asesoramiento societario"
+   ]
+  ],
+  [
+   "Poderes, actas y certificaciones",
+   [
+    "Poderes generales y especiales",
+    "Certificación de firmas",
+    "Certificación de copias",
+    "Actas de constatación"
+   ]
+  ]
+ ],
+ "chips": [
+  "Sucesión",
+  "Compraventa",
+  "Donación",
+  "Poder",
+  "Viaje"
+ ],
+ "tram_h2": "Todo lo que necesitás, en un solo lugar",
+ "tram_lead": "Escribanía y patrocinio letrado en el mismo equipo. Buscá tu trámite.",
+ "process": {
+  "kicker": "Sucesiones",
+  "nav": "Sucesiones",
+  "h2": "Tu sucesión, paso a paso",
+  "steps": [
+   {
+    "h": "Analizamos tu caso",
+    "p": "Herederos, bienes y documentación: salís de la primera reunión con un panorama claro.",
+    "note": "Caso analizado"
+   },
+   {
+    "h": "Abrimos la sucesión",
+    "p": "Iniciamos el juicio sucesorio ante el juzgado que corresponde.",
+    "note": "Sucesión iniciada"
+   },
+   {
+    "h": "Declaratoria de herederos",
+    "p": "El juez reconoce quiénes son los herederos o aprueba el testamento.",
+    "note": "Herederos declarados"
+   },
+   {
+    "h": "Inscribimos y adjudicamos",
+    "p": "Los bienes quedan a nombre de los herederos, regularizados.",
+    "note": "Bienes inscriptos"
+   }
+  ],
+  "paper": [
+   "CAUSANTE",
+   "HEREDEROS",
+   "BIENES",
+   "DECLARATORIA",
+   "INSCRIPCIÓN"
+  ]
+ },
+ "ext": null,
+ "theme": "",
+ "lote": "2026-12-03"
+}

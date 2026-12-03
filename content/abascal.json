@@ -1,0 +1,17 @@
+{"slug":"abascal","name":"Escribanía Abascal","brand":"Escribanía Abascal","registro":"","barrio":"Belgrano",
+"desc":"Escribanía Abascal en Av. del Libertador 6710, CABA: compraventas, poderes, autorizaciones de viaje y de manejo, fideicomisos. Turnos por WhatsApp.",
+"kicker_hero":"Escribanía · Av. del Libertador 6710",
+"h1":["Pedí tu turno","por WhatsApp."],
+"lead":"Compraventas, poderes, autorizaciones de viaje y de manejo, en Av. del Libertador 6710. Te explicamos qué necesitás antes de venir.",
+"street":"Av. del Libertador 6710","addr_lines":["Av. del Libertador 6710,","Ciudad de Buenos Aires"],"email":"escribaniaabascal@gmail.com",
+"wa":"5491132993244","phones":[],"hours":[],
+"facts":[["Dirección","Av. del Libertador 6710"],["Turnos","Por WhatsApp"],["Correo","escribaniaabascal@gmail.com"],["WhatsApp","11 3299-3244"]],
+"groups":[["Inmuebles",["Compraventa","Hipoteca","Usufructo","Fideicomiso inmobiliario"]],["Familia",["Protección de vivienda","Testamento","Autorización de viaje para menores"]],["Empresas",["Constitución de sociedades","Actos societarios"]],["Certificaciones y poderes",["Certificación de firmas","Certificación de fotocopias","Poderes","Autorización de manejo"]]],
+"chips":["Viaje","Manejo","Poder","Compraventa","Firma"],
+"tram_h2":"Los trámites que hacemos","tram_lead":"Buscá el tuyo y pedí turno directo por WhatsApp.",
+"process":{"kicker":"Antes de firmar","nav":"Cómo trabajamos","h2":"Así preparamos una compraventa","steps":[
+ {"h":"Analizamos el título","p":"El título de propiedad del vendedor se estudia junto con sus antecedentes.","note":"Título analizado"},
+ {"h":"Pedimos los certificados","p":"Dominio, inhibiciones y deudas del inmueble, antes de la firma.","note":"Certificados pedidos"},
+ {"h":"Te contamos cada paso","p":"Asesoramiento personalizado: te decimos qué traer y qué vas a firmar.","note":"Todo explicado"},
+ {"h":"Firmás la escritura","p":"Con el pago del precio, el dominio pasa al comprador.","note":"Escritura firmada"}]},
+"ext":null,"theme":"","lote":"2026-12-03"}

@@ -6,8 +6,8 @@
  "host": "escribaniareyes.com.ar",
  "whatsapp": "5491130632547",
  "plataforma": "Joomla",
- "estado": "califica",
- "motivo": "icono roto; placeholders; lenta en compu",
+ "estado": "descartado",
+ "motivo": "Web rápida en celular (2,2 s, nota 87): el mensaje no convence",
  "antes": {
   "mob": {
    "s": 2.2,

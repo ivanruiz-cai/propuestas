@@ -1,0 +1,125 @@
+{
+ "slug": "charlin",
+ "name": "Escribanía Charlin",
+ "brand": "Escribanía Charlin",
+ "registro": "1704",
+ "barrio": "Palermo",
+ "desc": "Escribanía Charlin, Registro Notarial 1704, en Vidt 2075, CABA. Desde 1995: poderes, compraventas, sociedades, testamentos e hipotecas.",
+ "h1": [
+  "Registro 1704,",
+  "desde 1995."
+ ],
+ "lead": "La Escribana Nora E. Charlin atiende personalmente poderes, compraventas, sociedades y testamentos en Vidt 2075. Respondemos dentro de las 24 horas.",
+ "street": "Vidt 2075, piso 2 C",
+ "addr_lines": [
+  "Vidt 2075, piso 2 C,",
+  "CABA · CP 1425"
+ ],
+ "email": "contacto@escribaniacharlin.com.ar",
+ "wa": "5491132476013",
+ "phones": [
+  "4824-9464"
+ ],
+ "hours": [],
+ "facts": [
+  [
+   "Registro notarial",
+   "N.º 1704"
+  ],
+  [
+   "Escribana titular",
+   "Nora Edith Charlin"
+  ],
+  [
+   "Dirección",
+   "Vidt 2075, piso 2 C"
+  ],
+  [
+   "WhatsApp",
+   "11 3247-6013"
+  ]
+ ],
+ "groups": [
+  [
+   "Inmuebles",
+   [
+    "Compraventas",
+    "Operaciones inmobiliarias",
+    "Hipotecas",
+    "Cancelaciones de hipoteca",
+    "Cesiones"
+   ]
+  ],
+  [
+   "Familia y vivienda",
+   [
+    "Testamentos",
+    "Afectación a vivienda",
+    "Desafectación de vivienda"
+   ]
+  ],
+  [
+   "Sociedades",
+   [
+    "Constitución de sociedades",
+    "Actas",
+    "Protocolizaciones"
+   ]
+  ],
+  [
+   "Poderes y certificaciones",
+   [
+    "Poderes",
+    "Autorizaciones",
+    "Certificación de firmas",
+    "Certificación de fotocopias"
+   ]
+  ]
+ ],
+ "chips": [
+  "Poder",
+  "Compraventa",
+  "Sociedad",
+  "Testamento",
+  "Hipoteca"
+ ],
+ "tram_h2": "Los trámites que hacemos",
+ "tram_lead": "Buscá el tuyo y consultalo por WhatsApp.",
+ "process": {
+  "kicker": "Sociedades",
+  "nav": "Sociedades",
+  "h2": "Así constituimos tu sociedad",
+  "steps": [
+   {
+    "h": "Definimos el tipo",
+    "p": "Te asesoramos con la experiencia de una ex docente de Derecho Societario de la UBA.",
+    "note": "Tipo definido"
+   },
+   {
+    "h": "Redactamos el estatuto",
+    "p": "Objeto, capital, socios y administración, a la medida del proyecto.",
+    "note": "Estatuto redactado"
+   },
+   {
+    "h": "Firman los socios",
+    "p": "Certificamos las firmas y protocolizamos lo que haga falta.",
+    "note": "Socios firmaron"
+   },
+   {
+    "h": "Presentamos el trámite",
+    "p": "Seguimos la inscripción hasta que la sociedad queda lista.",
+    "note": "Sociedad presentada"
+   }
+  ],
+  "paper": [
+   "SOCIOS",
+   "DENOMINACIÓN",
+   "OBJETO",
+   "CAPITAL",
+   "FIRMA DE LOS SOCIOS"
+  ]
+ },
+ "ext": null,
+ "theme": "",
+ "lote": "2026-12-03"
+}

@@ -23,7 +23,7 @@ def check(f):
         if not c.get(k): err.append(f"falta {k}")
     if err: return err
     if L and c["wa"] != L.get("whatsapp"): err.append("wa no coincide con data/leads")
-    if len(c["h1"]) != 2 or any(len(x) > 26 for x in c["h1"]): err.append("h1: dos líneas de hasta 24 caracteres")
+    if len(c["h1"]) != 2 or any(len(x) > 20 for x in c["h1"]): err.append("h1: dos líneas de hasta 20 caracteres")
     if len(c["lead"]) > 190: err.append("lead muy largo")
     if len(c["brand"]) > 30: err.append("brand muy largo")
     if len(c["facts"]) != 4: err.append("facts: tienen que ser 4")
