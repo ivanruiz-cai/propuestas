@@ -1,0 +1,127 @@
+{
+ "slug": "odontosalud",
+ "rubro": "odontologia",
+ "name": "Odonto Salud",
+ "brand": "Odonto Salud",
+ "registro": "",
+ "barrio": "Belgrano",
+ "kicker_hero": "Odontología integral · Belgrano",
+ "desc": "Odonto Salud, consultorio en Belgrano: implantes dentales, periodoncia, ortodoncia y alineadores invisibles, carillas de porcelana y blanqueamiento.",
+ "h1": [
+  "Cuatro especialistas",
+  "en un consultorio."
+ ],
+ "lead": "Implantes, periodoncia, ortodoncia y endodoncia en Belgrano, con especialistas que trabajan en conjunto. Turnos por WhatsApp.",
+ "street": "Mariscal A. Sucre 2320, 1.º piso, depto. 5",
+ "addr_lines": [
+  "Mariscal A. Sucre 2320,",
+  "1.º piso, depto. 5, Belgrano"
+ ],
+ "email": "info@odonto-salud.com",
+ "instagram": "",
+ "wa": "5491162898595",
+ "phones": [
+  "4787-3783"
+ ],
+ "hours": [],
+ "facts": [
+  [
+   "Dirección",
+   "Mariscal A. Sucre 2320, 1.º 5"
+  ],
+  [
+   "Atención",
+   "Con turno previo"
+  ],
+  [
+   "Implantes y prótesis",
+   "Dr. Claudio Vollmer"
+  ],
+  [
+   "Teléfono",
+   "4787-3783"
+  ]
+ ],
+ "groups": [
+  [
+   "Estética",
+   [
+    "Blanqueamiento dental",
+    "Carillas de porcelana",
+    "Manchas dentales"
+   ]
+  ],
+  [
+   "Ortodoncia",
+   [
+    "Ortodoncia para niños y adultos",
+    "Alineadores invisibles"
+   ]
+  ],
+  [
+   "Encías e implantes",
+   [
+    "Periodoncia",
+    "Retracción de encías y sensibilidad",
+    "Implantes dentales",
+    "Prótesis"
+   ]
+  ],
+  [
+   "Otras consultas",
+   [
+    "Tratamiento de conducto",
+    "Bruxismo",
+    "Mal aliento"
+   ]
+  ]
+ ],
+ "chips": [
+  "Implante",
+  "Encías",
+  "Alineadores",
+  "Blanqueamiento",
+  "Bruxismo",
+  "Conducto"
+ ],
+ "tram_h2": "Tratamientos y problemas frecuentes",
+ "tram_lead": "Buscá el tuyo y contanos por WhatsApp qué necesitás.",
+ "process": {
+  "kicker": "Atención integral",
+  "nav": "Primera consulta",
+  "h2": "Un diagnóstico, varias miradas",
+  "steps": [
+   {
+    "h": "Escribinos",
+    "p": "Contanos por WhatsApp, en pocas líneas, qué necesitás.",
+    "note": "Turno coordinado"
+   },
+   {
+    "h": "Diagnóstico integral",
+    "p": "Revisamos tu boca completa, no solo lo que te trajo.",
+    "note": "Diagnóstico completo"
+   },
+   {
+    "h": "Plan entre especialistas",
+    "p": "Implantes, encías, ortodoncia o conductos: cada parte la ve quien se especializa.",
+    "note": "Plan personalizado"
+   },
+   {
+    "h": "Tratamiento y controles",
+    "p": "Te explicamos alternativas, indicaciones y cuidados en cada etapa.",
+    "note": "Cuidados explicados"
+   }
+  ],
+  "paper": [
+   "PACIENTE",
+   "DIAGNÓSTICO",
+   "ESPECIALISTAS",
+   "TRATAMIENTO",
+   "CONTROLES"
+  ]
+ },
+ "ext": null,
+ "contact_h2": "Coordiná tu consulta",
+ "theme": "bosque",
+ "lote": "2026-12-03"
+}

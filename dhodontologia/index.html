@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>DH Odontología · Palermo</title>
+<meta name="description" content="DH Odontología, Av. Cabildo 559, Palermo: implantes, ortodoncia invisible, coronas CEREC en una visita, limpiezas y urgencias. Desde 1983.">
+<meta name="theme-color" content="#F3ECEC">
+<meta property="og:title" content="DH Odontología · Palermo">
+<meta property="og:description" content="DH Odontología, Av. Cabildo 559, Palermo: implantes, ortodoncia invisible, coronas CEREC en una visita, limpiezas y urgencias. Desde 1983.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_AR">
+<link rel="preload" href="../assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/base.css">
+<meta name="o3d-src" content="../assets/js/obj3d.js">
+<style>
+@font-face{font-family:"Playfair Display";src:url("../assets/fonts/playfair-display.woff2") format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Manrope";src:url("../assets/fonts/manrope.woff2") format("woff2");font-weight:200 800;font-display:swap}
+
+:root{--bg:#FBF8F7;--ink:#2A1428;--muted:#5F4E5C;--line:color-mix(in srgb,#2A1428 13%,transparent);--line-strong:color-mix(in srgb,#2A1428 30%,transparent);--accent:#C98E8A;--accent-ink:#2A1428;--dark:#4A2346;--soft:#F3ECEC;--display:"Playfair Display",Georgia,serif;--body:"Manrope",system-ui,sans-serif;--nav-ink:#2A1428;--field:#fff}
+.btn-wa{background:var(--accent);color:#2A1428}.btn-wa svg{color:#2A1428}
+.hero{position:relative;min-height:100svh;background:radial-gradient(ellipse at 78% 40%,color-mix(in srgb,#C98E8A 22%,transparent),transparent 60%),#F3ECEC;color:#2A1428;overflow:hidden;display:flex;align-items:center}
+.hero canvas.fx{position:absolute;inset:0;width:100%;height:100%}
+.hero-in{position:relative;z-index:2;padding:140px 0 120px;max-width:min(760px,62vw)}
+.reg{font-size:.95rem;letter-spacing:.02em;color:#4A2346;margin:0 0 28px}
+.h1{font-size:clamp(2.8rem,6.6vw,6.2rem);font-weight:400;line-height:1;letter-spacing:-.02em}
+.h1 .l{display:block;overflow:hidden;padding-bottom:.06em}.h1 .l span{display:inline-block}
+.hero .lead{color:#5F4E5C;margin:32px 0 40px;max-width:46ch}
+.hero .btn-ghost{color:#2A1428;border-color:color-mix(in srgb,#2A1428 35%,transparent)}
+.cue{position:absolute;left:50%;bottom:28px;z-index:2;transform:translateX(-50%);font-size:.85rem;color:#5F4E5C;display:flex;flex-direction:column;align-items:center;gap:8px}
+.cue i{width:1px;height:42px;background:linear-gradient(#C98E8A,transparent);animation:drip 2.2s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+.facts dd{font-family:var(--display);font-size:1.25rem}
+.sig{background:#F3ECEC}
+.pin{min-height:100vh;display:flex;align-items:center;padding:110px 0 60px}
+.sig-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.sts{list-style:none;margin:40px 0 0;padding:0}
+.st{display:flex;gap:20px;padding:20px 0;border-top:1px solid var(--line);opacity:.38;transition:opacity .45s}
+.st.on,.st.done{opacity:1}
+.st .n{font-family:var(--display);font-size:1.6rem;color:#C98E8A;width:28px;flex:none;line-height:1.1}
+.st h3{font-family:var(--body);font-weight:700;font-size:1.12rem;letter-spacing:0;line-height:1.3}
+.st p{color:var(--muted);margin-top:4px;font-size:1rem}
+.sig-r{position:relative}
+.paper{background:#fff;border-radius:6px;padding:40px 44px 36px;box-shadow:0 1px 0 rgba(0,0,0,.05),0 30px 60px -30px color-mix(in srgb,#4A2346 45%,transparent);font-size:.82rem;color:var(--muted);transform:rotate(-1.2deg)}
+.paper .ph{display:flex;justify-content:space-between;gap:12px;font-family:var(--display);color:var(--ink);font-size:1rem;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.blk{padding:10px 12px;margin:0 -12px 8px;border-radius:4px;transition:background .5s,box-shadow .5s}
+.blk b{display:block;color:var(--ink);font-size:.72rem;letter-spacing:.04em;margin-bottom:6px}
+.ln{height:6px;border-radius:3px;background:#E3E6EA;margin:7px 0}.ln.s{width:62%}.ln.m{width:84%}
+.sig[data-k="0"] .b0,.sig[data-k="1"] .b1,.sig[data-k="2"] .b2,.sig[data-k="3"] .b3{background:color-mix(in srgb,#C98E8A 16%,transparent);box-shadow:inset 3px 0 0 #C98E8A}
+.sign{display:flex;justify-content:space-between;align-items:flex-end;margin-top:14px}
+.sign svg{width:190px;height:60px}
+.sign path{stroke:#4A2346;stroke-width:2;fill:none;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 1.4s ease}
+.sig[data-k="3"] .sign path{stroke-dashoffset:0}
+.seal{width:62px;height:62px;border-radius:50%;border:1.5px solid #C98E8A;display:grid;place-items:center;font-family:var(--display);color:#C98E8A;font-size:.7rem;text-align:center;line-height:1.1;opacity:0;transform:scale(1.5) rotate(-12deg);transition:all .5s cubic-bezier(.3,1.6,.5,1)}
+.sig[data-k="3"] .seal{opacity:1;transform:rotate(-8deg)}
+.note{position:absolute;right:-18px;background:#4A2346;color:#F3EEE4;font-size:.92rem;padding:12px 16px;border-radius:8px;max-width:250px;box-shadow:0 18px 40px -16px color-mix(in srgb,#4A2346 60%,transparent);opacity:0;transform:translateY(10px);transition:all .45s}
+.note.x0{top:24%}.note.x1{top:44%}.note.x2{top:63%}.note.x3{top:80%}
+.sig[data-k="0"] .x0,.sig[data-k="1"] .x1,.sig[data-k="2"] .x2,.sig[data-k="3"] .x3{opacity:1;transform:none}
+.sig.flat .pin{min-height:0;padding:100px 0}.sig.flat .sig-grid{grid-template-columns:1fr}.sig.flat .note{display:none}
+.sig.flat .blk{background:color-mix(in srgb,#C98E8A 10%,transparent)}.sig.flat .sign path{stroke-dashoffset:0}.sig.flat .seal{opacity:1;transform:rotate(-8deg)}
+@media (max-width:899px){.sig-grid{grid-template-columns:1fr;gap:48px}.paper{padding:28px 24px}.hero-in{max-width:none}}
+.ext{background:#4A2346;color:#F3EEE4}.ext .lead{color:rgba(243,238,228,.75)}.ext .kicker{color:#C98E8A}
+.track{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:72px}
+.track::before{content:"";position:absolute;left:0;right:0;top:27px;height:1px;background:rgba(243,238,228,.18)}
+.track .fill{position:absolute;left:0;right:0;top:27px;height:1px;background:#C98E8A;transform:scaleX(0);transform-origin:0}
+.stop .dot{width:55px;height:55px;border-radius:50%;border:1px solid #C98E8A;background:#4A2346;display:grid;place-items:center;font-family:var(--display);font-size:1.4rem;color:#C98E8A;position:relative}
+.stop h3{font-family:var(--display);font-size:2rem;margin:26px 0 10px}
+.stop p{color:rgba(243,238,228,.75);max-width:30ch}
+@media (max-width:760px){.track{grid-template-columns:1fr}.track::before,.track .fill{display:none}}
+.foot{background:#4A2346;color:rgba(243,238,228,.72);border:0}
+
+
+.o3d{position:absolute;pointer-events:none;z-index:1}
+.o3d canvas{display:block;opacity:0}
+.o3d-r{right:2vw;top:50%;width:min(36vw,520px);height:min(72vh,640px);transform:translateY(-50%)}
+.o3d-hi{top:8vh;transform:none;height:min(46vh,420px);width:min(30vw,420px);right:6vw}
+.o3d-in{inset:-18%}
+.stamp .o3d-on ~ svg,.stamp .o3d-on ~ .core{opacity:0;transition:opacity .8s}
+.o3d-edge{right:-3vw;width:min(28vw,420px)}
+@media (max-width:760px){.o3d-r,.o3d-hi{top:72px;right:4px;width:132px;height:168px;transform:none}
+.o3d-mb{top:auto;bottom:70px;right:8px;width:112px;height:140px}
+.o3d-hi{top:66px;width:104px;height:128px}
+[data-o3d-host]:has(.o3d-hi){padding-top:200px}}
+@media print{.o3d{display:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Notary", "name": "DH Odontología", "description": "DH Odontología, Av. Cabildo 559, Palermo: implantes, ortodoncia invisible, coronas CEREC en una visita, limpiezas y urgencias. Desde 1983.", "address": {"@type": "PostalAddress", "streetAddress": "Av. Cabildo 559", "addressLocality": "Ciudad Autónoma de Buenos Aires", "addressCountry": "AR"}, "telephone": "", "email": "info@dhodontologia.com"}</script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<div class="progress" aria-hidden="true"></div>
+<nav class="nav" aria-label="Principal"><div class="wrap">
+<a class="brand" href="#top"><span style="font-family:var(--display)">DH Odontología</span></a>
+<ul><li><a href="#proceso">Primera consulta</a></li><li><a href="#tramites">Tratamientos</a></li><li><a href="#contacto">Contacto</a></li></ul>
+<a class="btn btn-wa btn-sm" href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20pedir%20un%20turno."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3a8.5 8.5 0 1 1 15.5-4.6z"/><path d="M9 8.8c.2 2.3 2.2 4.6 5 5.4l1.2-1.3 1.9.9-.4 1.7c-4.4.4-9-3.9-8.9-8.4l1.6-.5.9 1.9z" fill="currentColor" stroke="none"/></svg>WhatsApp</a>
+</div></nav>
+<main id="main">
+<header class="hero" id="top" data-o3d-host><div class="o3d o3d-r o3d-mb" aria-hidden="true" data-o3d='{&quot;kind&quot;: &quot;tooth&quot;, &quot;accent&quot;: &quot;#C98E8A&quot;, &quot;dark&quot;: &quot;#4A2346&quot;, &quot;handle&quot;: &quot;#6B4A2E&quot;, &quot;faceBg&quot;: &quot;#e6d6b5&quot;, &quot;faceFg&quot;: &quot;#4a3a1c&quot;, &quot;ring&quot;: &quot;DH Odontología · Palermo ·&quot;, &quot;center&quot;: &quot;DH&quot;, &quot;sub&quot;: &quot;&quot;}'></div>
+<div class="wrap"><div class="hero-in">
+<p class="reg">Odontología integral · Palermo</p>
+<h1 class="h1"><span class="l"><span>Sobre Cabildo,</span></span><span class="l"><span>desde 1983.</span></span></h1>
+<p class="lead">Atención odontológica para chicos, adultos y adultos mayores en Av. Cabildo 559: implantes, ortodoncia invisible, estética y urgencias.</p>
+<div class="row"><a class="btn btn-wa" href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20pedir%20un%20turno."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3a8.5 8.5 0 1 1 15.5-4.6z"/><path d="M9 8.8c.2 2.3 2.2 4.6 5 5.4l1.2-1.3 1.9.9-.4 1.7c-4.4.4-9-3.9-8.9-8.4l1.6-.5.9 1.9z" fill="currentColor" stroke="none"/></svg>Escribir por WhatsApp</a><a class="btn btn-ghost" href="#tramites">Buscar mi tratamiento</a></div>
+</div></div>
+<div class="cue" aria-hidden="true">Bajá<i></i></div>
+</header>
+<section class="facts" aria-label="Datos del consultorio"><dl class="wrap" style="margin-block:0"><div class="fact"><dt>Dirección</dt><dd>Av. Cabildo 559</dd></div><div class="fact"><dt>Fundación</dt><dd>1983</dd></div><div class="fact"><dt>Director</dt><dd>Dr. Daniel Herszkowicz</dd></div><div class="fact"><dt>Teléfono</dt><dd>4776-0508</dd></div></dl></section>
+
+<section class="sig flat" id="proceso" data-steps><div class="pin"><div class="wrap sig-grid">
+<div><p class="kicker">Tu primera consulta</p><h2 class="h2" data-split>Un plan pensado para tu boca</h2><ol class="sts"><li class="st"><span class="n">1</span><div><h3>Pedí tu turno</h3><p>Por WhatsApp o al 4776-0508.</p></div></li><li class="st"><span class="n">2</span><div><h3>Diagnóstico</h3><p>Revisamos tu boca y escuchamos qué te molesta o qué querés mejorar.</p></div></li><li class="st"><span class="n">3</span><div><h3>Plan de tratamiento</h3><p>Te proponemos un plan adaptado a tus necesidades y te acompañamos en cada etapa.</p></div></li><li class="st"><span class="n">4</span><div><h3>Mantenimiento</h3><p>Después del tratamiento, controles y limpiezas para cuidar dientes e implantes.</p></div></li></ol></div>
+<div class="sig-r" aria-hidden="true"><div class="paper"><div class="ph"><span>Plan de tratamiento</span><span>DH Odontología</span></div><div class="blk"><b>PACIENTE</b><div class="ln"></div><div class="ln m"></div></div><div class="blk b0"><b>DIAGNÓSTICO</b><div class="ln"></div><div class="ln m"></div><div class="ln s"></div></div><div class="blk b1"><b>TRATAMIENTO</b><div class="ln m"></div><div class="ln"></div></div><div class="blk b2"><b>CONTROLES</b><div class="ln"></div><div class="ln s"></div></div><div class="blk b3"><b>ALTA</b><div class="sign"><svg viewBox="0 0 190 60"><path d="M6 44c18-30 30-34 34-24s-8 24 4 18 20-34 30-30-6 32 6 30 14-20 22-18 2 14 12 12 20-14 30-16 12 4 20 2"/></svg><div class="seal">DH</div></div></div></div><div class="note x0">Turno pedido</div><div class="note x1">Diagnóstico hecho</div><div class="note x2">Plan a medida</div><div class="note x3">Controles al día</div></div>
+</div></div></section>
+<section class="sec" id="tramites"><div class="wrap">
+<div class="t-head"><div><p class="kicker">Tratamientos</p><h2 class="h2" data-split>Odontología integral, de chicos a mayores</h2><p class="lead" style="margin-top:20px">Buscá tu tratamiento y consultalo por WhatsApp.</p></div>
+<div class="search"><label for="q">Escribí lo que necesitás</label><input id="q" type="search" placeholder="Por ejemplo: implante, ortodoncia, limpieza" autocomplete="off"><div class="chips"><button class="chip" type="button" data-q="Implante" aria-pressed="false">Implante</button><button class="chip" type="button" data-q="Ortodoncia" aria-pressed="false">Ortodoncia</button><button class="chip" type="button" data-q="Limpieza" aria-pressed="false">Limpieza</button><button class="chip" type="button" data-q="Urgencia" aria-pressed="false">Urgencia</button><button class="chip" type="button" data-q="Carillas" aria-pressed="false">Carillas</button><button class="chip" type="button" data-q="Caries" aria-pressed="false">Caries</button></div></div></div>
+<div class="tgrid"><div class="tg"><h3>Controles y arreglos</h3><ul><li data-t="Limpieza dental Controles y arreglos">Limpieza dental<a href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20consultar%20por%20limpieza%20dental." aria-label="Consultar por limpieza dental por WhatsApp">Consultar</a></li><li data-t="Caries Controles y arreglos">Caries<a href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20consultar%20por%20caries." aria-label="Consultar por caries por WhatsApp">Consultar</a></li><li data-t="Tratamiento de conducto Controles y arreglos">Tratamiento de conducto<a href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20consultar%20por%20tratamiento%20de%20conducto." aria-label="Consultar por tratamiento de conducto por WhatsApp">Consultar</a></li><li data-t="Urgencias dentales Controles y arreglos">Urgencias dentales<a href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20consultar%20por%20urgencias%20dentales." aria-label="Consultar por urgencias dentales por WhatsApp">Consultar</a></li></ul></div><div class="tg"><h3>Implantes y prótesis</h3><ul><li data-t="Implantes dentales Implantes y prótesis">Implantes dentales<a href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20consultar%20por%20implantes%20dentales." aria-label="Consultar por implantes dentales por WhatsApp">Consultar</a></li><li data-t="Implantes con carga inmediata Implantes y prótesis">Implantes con carga inmediata<a href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20consultar%20por%20implantes%20con%20carga%20inmediata." aria-label="Consultar por implantes con carga inmediata por WhatsApp">Consultar</a></li><li data-t="Prótesis fijas Implantes y prótesis">Prótesis fijas<a href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20consultar%20por%20pr%C3%B3tesis%20fijas." aria-label="Consultar por prótesis fijas por WhatsApp">Consultar</a></li><li data-t="Cirugías dentales Implantes y prótesis">Cirugías dentales<a href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20consultar%20por%20cirug%C3%ADas%20dentales." aria-label="Consultar por cirugías dentales por WhatsApp">Consultar</a></li></ul></div><div class="tg"><h3>Ortodoncia</h3><ul><li data-t="Ortodoncia invisible Ortodoncia">Ortodoncia invisible<a href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20consultar%20por%20ortodoncia%20invisible." aria-label="Consultar por ortodoncia invisible por WhatsApp">Consultar</a></li><li data-t="Corrección de la mordida Ortodoncia">Corrección de la mordida<a href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20consultar%20por%20correcci%C3%B3n%20de%20la%20mordida." aria-label="Consultar por corrección de la mordida por WhatsApp">Consultar</a></li></ul></div><div class="tg"><h3>Estética y CEREC</h3><ul><li data-t="Coronas en una sola visita Estética y CEREC">Coronas en una sola visita<a href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20consultar%20por%20coronas%20en%20una%20sola%20visita." aria-label="Consultar por coronas en una sola visita por WhatsApp">Consultar</a></li><li data-t="Carillas Estética y CEREC">Carillas<a href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20consultar%20por%20carillas." aria-label="Consultar por carillas por WhatsApp">Consultar</a></li><li data-t="Incrustaciones Estética y CEREC">Incrustaciones<a href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20consultar%20por%20incrustaciones." aria-label="Consultar por incrustaciones por WhatsApp">Consultar</a></li></ul></div></div>
+<p class="t-empty" hidden>No lo encontramos en la lista. <a data-base="https://wa.me/5491159114015?text=" href="https://wa.me/5491159114015?text=">Preguntanos por WhatsApp</a> y te decimos si lo hacemos.</p>
+</div></section>
+
+
+<section class="sec" id="contacto"><div class="wrap contact">
+<div><p class="kicker">Contacto</p><h2 class="h2" data-split>Te esperamos sobre Cabildo</h2><p class="addr">Av. Cabildo 559,<br>Palermo, CABA</p><table class="hours"><caption class="sr">Horario de atención</caption><tbody><tr><td>Lunes a miércoles</td><td>11 a 20 h</td></tr><tr><td>Martes, jueves y viernes</td><td>14 a 20 h</td></tr></tbody></table></div>
+<div><ul class="clist"><li><span>WhatsApp</span><a href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20pedir%20un%20turno.">+54 9 11 5911-4015</a></li><li><span>Teléfono</span><a href="tel:+541147760508">4776-0508</a></li><li><span>Correo</span><a href="mailto:info@dhodontologia.com">info@dhodontologia.com</a></li></ul><div class="row"><a class="btn btn-wa" href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20pedir%20un%20turno."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3a8.5 8.5 0 1 1 15.5-4.6z"/><path d="M9 8.8c.2 2.3 2.2 4.6 5 5.4l1.2-1.3 1.9.9-.4 1.7c-4.4.4-9-3.9-8.9-8.4l1.6-.5.9 1.9z" fill="currentColor" stroke="none"/></svg>Escribir por WhatsApp</a><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Av.%20Cabildo%20559%2C%20Buenos%20Aires">Cómo llegar</a></div></div>
+</div></section>
+
+</main>
+<footer class="foot"><div class="wrap"><div>DH Odontología · Palermo, CABA</div>
+<div>© 2026 DH Odontología<br><span class="preview-note">Vista previa de rediseño preparada por CAI Launch. No es el sitio oficial.</span></div></div></footer>
+<a class="fab" href="https://wa.me/5491159114015?text=Hola%2C%20quisiera%20pedir%20un%20turno." aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3a8.5 8.5 0 1 1 15.5-4.6z"/><path d="M9 8.8c.2 2.3 2.2 4.6 5 5.4l1.2-1.3 1.9.9-.4 1.7c-4.4.4-9-3.9-8.9-8.4l1.6-.5.9 1.9z" fill="currentColor" stroke="none"/></svg></a>
+<script src="../assets/js/gsap.min.js"></script>
+<script src="../assets/js/ScrollTrigger.min.js"></script>
+<script src="../assets/js/SplitText.min.js"></script>
+<script src="../assets/js/lenis.min.js"></script>
+<script src="../assets/js/engine.js"></script>
+<script>
+
+(function(){
+  var RM = window.__RM;
+  if (!RM) {
+    gsap.timeline({ defaults: { ease: 'power4.out' } })
+      .from('.hero .reg', { opacity: 0, y: 16, duration: 1 }, .2)
+      .from('.h1 .l span', { yPercent: 110, duration: 1.3, stagger: .12 }, .35)
+      .from('.hero .lead, .hero .row', { opacity: 0, y: 18, duration: 1, stagger: .1 }, .9)
+      .from('.cue', { opacity: 0, duration: 1 }, 1.5);
+    gsap.to('.hero-in', { yPercent: -16, opacity: .25, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    if (document.querySelector('.track')) {
+      gsap.to('.track .fill', { scaleX: 1, ease: 'none', scrollTrigger: { trigger: '.track', start: 'top 75%', end: 'bottom 55%', scrub: true } });
+      gsap.from('.stop', { opacity: 0, y: 24, stagger: .18, duration: .9, scrollTrigger: { trigger: '.track', start: 'top 78%' } });
+    }
+  }
+})();
+
+</script>
+</body>
+</html>

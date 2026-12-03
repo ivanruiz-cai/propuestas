@@ -1,0 +1,128 @@
+{
+ "slug": "chudnovsky",
+ "name": "Centro Odontológico Prof. Dr. Alexis Chudnovsky",
+ "brand": "Centro ACH",
+ "barrio": "Belgrano",
+ "monogram": "ACH",
+ "kicker_hero": "Centro odontológico · Belgrano",
+ "desc": "Centro Odontológico Prof. Dr. Alexis Chudnovsky en Belgrano: implantes, estética dental, ortodoncia invisible y planificación digital de sonrisa.",
+ "h1": [
+  "Primero el plan,",
+  "después la sonrisa."
+ ],
+ "lead": "Implantes, estética dental y ortodoncia en Ciudad de la Paz 1679, con un equipo de especialistas que planifica cada tratamiento antes de empezar.",
+ "street": "Ciudad de la Paz 1679, 1.º A",
+ "addr_lines": [
+  "Ciudad de la Paz 1679, 1.º A,",
+  "Belgrano, CABA"
+ ],
+ "email": "contacto@centroach.com",
+ "instagram": "https://www.instagram.com/centroach",
+ "instagram_show": "@centroach",
+ "wa": "5491122805555",
+ "phones": [
+  "4782-6595"
+ ],
+ "hours": [],
+ "facts": [
+  [
+   "Director",
+   "Prof. Dr. Alexis Chudnovsky"
+  ],
+  [
+   "Especialidad",
+   "Prótesis y estética dental"
+  ],
+  [
+   "Trayectoria",
+   "30 años"
+  ],
+  [
+   "Dirección",
+   "Ciudad de la Paz 1679, 1.º A"
+  ]
+ ],
+ "groups": [
+  [
+   "Estética y sonrisa",
+   [
+    "Estética dental",
+    "Blanqueamiento",
+    "Planificación digital de sonrisa"
+   ]
+  ],
+  [
+   "Implantes y prótesis",
+   [
+    "Implantes dentales",
+    "Prótesis y rehabilitación oral"
+   ]
+  ],
+  [
+   "Ortodoncia y chicos",
+   [
+    "Ortodoncia invisible",
+    "Ortodoncia tradicional",
+    "Odontopediatría"
+   ]
+  ],
+  [
+   "Encías, conductos y cirugía",
+   [
+    "Tratamiento de encías",
+    "Tratamiento de conducto",
+    "Cirugía bucal"
+   ]
+  ]
+ ],
+ "chips": [
+  "Implante",
+  "Blanqueamiento",
+  "Ortodoncia",
+  "Encías",
+  "Conducto",
+  "Sonrisa"
+ ],
+ "tram_h2": "Un especialista para cada área",
+ "tram_lead": "Buscá tu tratamiento y pedí tu consulta por WhatsApp.",
+ "process": {
+  "kicker": "Planificación digital",
+  "nav": "Plan digital",
+  "h2": "Ves tu sonrisa antes de empezar",
+  "steps": [
+   {
+    "h": "Consulta de diagnóstico",
+    "p": "El director y su equipo evalúan tu caso y arman un plan de atención para vos.",
+    "note": "Diagnóstico integral"
+   },
+   {
+    "h": "Estudio fotográfico y dental",
+    "p": "Analizamos tu rostro, la sonrisa, los labios y las proporciones de los dientes.",
+    "note": "Estudio completo"
+   },
+   {
+    "h": "Simulación y mock up",
+    "p": "Ves la simulación digital y probás en tu boca una maqueta 3D, el tiempo que necesites.",
+    "note": "Maqueta en boca"
+   },
+   {
+    "h": "Empieza el tratamiento",
+    "p": "Arrancamos con el plan que acordaste con el profesional, coordinado entre especialistas.",
+    "note": "Plan acordado"
+   }
+  ],
+  "paper": [
+   "PACIENTE",
+   "ESTUDIO",
+   "SIMULACIÓN",
+   "MOCK UP",
+   "REHABILITACIÓN"
+  ]
+ },
+ "contact_h2": "Vení al centro",
+ "rubro": "odontologia",
+ "registro": "",
+ "ext": null,
+ "theme": "bosque",
+ "lote": "2026-12-03"
+}

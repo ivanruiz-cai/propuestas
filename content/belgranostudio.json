@@ -1,0 +1,132 @@
+{
+ "slug": "belgranostudio",
+ "name": "Belgrano Studio Dental",
+ "brand": "Belgrano Studio Dental",
+ "barrio": "Belgrano",
+ "monogram": "BSD",
+ "kicker_hero": "Clínica odontológica · Belgrano",
+ "desc": "Belgrano Studio Dental, Zapiola 1595, Belgrano: implantes, ortodoncia, odontopediatría y estética dental en un solo centro. Turnos por WhatsApp.",
+ "h1": [
+  "Cada especialidad,",
+  "en un solo centro."
+ ],
+ "lead": "Odontólogos de todas las especialidades, para adultos y chicos, en Zapiola 1595. Te evaluamos y coordinamos el tratamiento dentro del mismo centro.",
+ "street": "Zapiola 1595",
+ "addr_lines": [
+  "Zapiola 1595,",
+  "Belgrano, CABA"
+ ],
+ "email": "info@belgranostudiodental.com",
+ "wa": "5491125783078",
+ "phones": [],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "10 a 19 h"
+  ],
+  [
+   "Sábados",
+   "9 a 13 h"
+  ]
+ ],
+ "facts": [
+  [
+   "Dirección",
+   "Zapiola 1595"
+  ],
+  [
+   "Horario",
+   "Lun. a vie. 10 a 19 · sáb. 9 a 13"
+  ],
+  [
+   "Trayectoria",
+   "Más de 15 años"
+  ],
+  [
+   "Atención",
+   "Adultos y chicos"
+  ]
+ ],
+ "groups": [
+  [
+   "Consulta y urgencias",
+   [
+    "Consulta de diagnóstico",
+    "Urgencias",
+    "Tratamiento de conducto",
+    "Sangrado de encías"
+   ]
+  ],
+  [
+   "Implantes y cirugía",
+   [
+    "Implantes",
+    "Coronas y prótesis",
+    "Muelas del juicio",
+    "Cirugía ortognática"
+   ]
+  ],
+  [
+   "Estética y ortodoncia",
+   [
+    "Carillas",
+    "Blanqueamiento",
+    "Recontorneado",
+    "Ortodoncia tradicional",
+    "Ortodoncia invisible"
+   ]
+  ],
+  [
+   "Para los chicos",
+   [
+    "Controles desde el primer año",
+    "Selladores y fluoración",
+    "Caries en dientes de leche",
+    "Ortopedia dental"
+   ]
+  ]
+ ],
+ "chips": [
+  "Implante",
+  "Urgencia",
+  "Ortodoncia",
+  "Conducto",
+  "Chicos",
+  "Blanqueamiento"
+ ],
+ "tram_h2": "Todas las especialidades bajo un mismo techo",
+ "tram_lead": "Buscá tu tratamiento y pedí turno por WhatsApp.",
+ "process": {
+  "kicker": "Cómo trabajamos",
+  "nav": "Cómo trabajamos",
+  "h2": "Primero entendemos qué te pasa",
+  "steps": [
+   {
+    "h": "Contanos qué te pasa",
+    "p": "Por WhatsApp o por teléfono. Si es una urgencia, avisanos y te damos prioridad.",
+    "note": "Caso recibido"
+   },
+   {
+    "h": "Consulta de diagnóstico",
+    "p": "Con diagnóstico por imágenes evaluamos tu caso y te presentamos un plan de tratamiento.",
+    "note": "Plan presentado"
+   },
+   {
+    "h": "Coordinamos especialistas",
+    "p": "Si hace falta más de una especialidad, el trabajo se organiza dentro del mismo equipo.",
+    "note": "Mismo centro"
+   },
+   {
+    "h": "Te acompañamos",
+    "p": "Seguimos tu tratamiento de punta a punta, con opciones de financiación.",
+    "note": "Seguimiento cercano"
+   }
+  ]
+ },
+ "contact_h2": "Vení a Zapiola 1595",
+ "rubro": "odontologia",
+ "registro": "",
+ "ext": null,
+ "theme": "tinta",
+ "lote": "2026-12-03"
+}

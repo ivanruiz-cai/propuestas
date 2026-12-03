@@ -1,0 +1,135 @@
+{
+ "slug": "nkdental",
+ "rubro": "odontologia",
+ "name": "NK Estudio Dental",
+ "brand": "NK Estudio Dental",
+ "registro": "",
+ "barrio": "Núñez",
+ "kicker_hero": "Odontología en Núñez",
+ "desc": "NK Estudio Dental, Av. Cabildo 4275, Núñez: implantes dentales, tratamiento de conducto, limpieza profesional, blanqueamiento y carillas.",
+ "h1": [
+  "Dos especialistas,",
+  "sobre Cabildo."
+ ],
+ "lead": "Implantes, conductos, limpiezas y estética dental en Av. Cabildo 4275, Núñez. Te atienden el Dr. Nielsen y la Dra. Kambourian, con turno.",
+ "street": "Av. Cabildo 4275",
+ "addr_lines": [
+  "Av. Cabildo 4275,",
+  "Núñez, CABA"
+ ],
+ "email": "",
+ "instagram": "https://www.instagram.com/nkestudiodental",
+ "instagram_show": "@nkestudiodental",
+ "wa": "5491139484607",
+ "phones": [
+  "4701-7022"
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "9 a 18 h"
+  ]
+ ],
+ "facts": [
+  [
+   "Dirección",
+   "Av. Cabildo 4275"
+  ],
+  [
+   "Horario",
+   "Lunes a viernes, 9 a 18"
+  ],
+  [
+   "Implantes",
+   "Dr. Maximiliano Nielsen"
+  ],
+  [
+   "Conductos",
+   "Dra. Analia Cecilia Kambourian"
+  ]
+ ],
+ "groups": [
+  [
+   "Implantes y coronas",
+   [
+    "Implantes dentales",
+    "Implantes de carga inmediata",
+    "Coronas",
+    "Prótesis",
+    "Extracción dental"
+   ]
+  ],
+  [
+   "Conductos y caries",
+   [
+    "Tratamiento de conducto",
+    "Caries",
+    "Bruxismo"
+   ]
+  ],
+  [
+   "Limpieza y encías",
+   [
+    "Limpieza dental profesional",
+    "Enfermedad periodontal",
+    "Mal aliento"
+   ]
+  ],
+  [
+   "Estética",
+   [
+    "Blanqueamiento",
+    "Carillas de porcelana o composite",
+    "Estética dental"
+   ]
+  ]
+ ],
+ "chips": [
+  "Implante",
+  "Conducto",
+  "Limpieza",
+  "Blanqueamiento",
+  "Carillas",
+  "Bruxismo"
+ ],
+ "tram_h2": "Tratamientos del estudio",
+ "tram_lead": "Buscá el tuyo y pedí turno por WhatsApp.",
+ "process": {
+  "kicker": "Primera consulta",
+  "nav": "Primera consulta",
+  "h2": "De la evaluación al plan de tratamiento",
+  "steps": [
+   {
+    "h": "Pedí turno",
+    "p": "Por WhatsApp o al 4701-7022, de lunes a viernes.",
+    "note": "Turno confirmado"
+   },
+   {
+    "h": "Evaluación completa",
+    "p": "Revisamos tu boca para ver qué necesitás y en qué orden.",
+    "note": "Diagnóstico claro"
+   },
+   {
+    "h": "Plan a tu medida",
+    "p": "Te explicamos las opciones: implante o prótesis, carilla o corona.",
+    "note": "Opciones explicadas"
+   },
+   {
+    "h": "Tratamiento y cuidados",
+    "p": "Cada etapa con el especialista, y después cómo cuidar lo hecho.",
+    "note": "Cuidados indicados"
+   }
+  ],
+  "paper": [
+   "PACIENTE",
+   "EVALUACIÓN",
+   "PLAN",
+   "TRATAMIENTO",
+   "CUIDADOS"
+  ]
+ },
+ "ext": null,
+ "contact_h2": "Vení a Cabildo 4275",
+ "theme": "ciruela",
+ "lote": "2026-12-03"
+}

@@ -1,0 +1,126 @@
+{
+ "slug": "soluciondental",
+ "rubro": "odontologia",
+ "name": "Solución Dental",
+ "brand": "Solución Dental",
+ "registro": "",
+ "barrio": "Belgrano",
+ "kicker_hero": "Odontología en Belgrano y Palermo",
+ "desc": "Solución Dental, Av. Cabildo 1145, Belgrano, y Arenales 3504, Palermo: brackets, alineadores invisibles, implantes, carillas y tratamiento de ATM.",
+ "h1": [
+  "Ortodoncia en",
+  "Cabildo y Arenales."
+ ],
+ "lead": "Brackets, alineadores, implantes y estética dental en Belgrano y Palermo, con especialistas en cada tratamiento. Turnos por WhatsApp.",
+ "street": "Av. Cabildo 1145, 2.º piso, depto. 6",
+ "addr_lines": [
+  "Av. Cabildo 1145, 2.º piso, depto. 6,",
+  "Belgrano, CABA"
+ ],
+ "email": "hola@soluciondental.com.ar",
+ "instagram": "https://www.instagram.com/soluciondentalodonto",
+ "instagram_show": "@soluciondentalodonto",
+ "wa": "5491126048688",
+ "phones": [],
+ "hours": [],
+ "facts": [
+  [
+   "Sede Belgrano",
+   "Av. Cabildo 1145, 2.º 6"
+  ],
+  [
+   "Sede Palermo",
+   "Arenales 3504"
+  ],
+  [
+   "Trayectoria",
+   "11 años"
+  ],
+  [
+   "WhatsApp",
+   "11 2604-8688"
+  ]
+ ],
+ "groups": [
+  [
+   "Ortodoncia",
+   [
+    "Brackets",
+    "Brackets de zafiro",
+    "Alineadores invisibles"
+   ]
+  ],
+  [
+   "Estética",
+   [
+    "Carillas dentales",
+    "Blanqueamiento dental",
+    "Diseño de sonrisa"
+   ]
+  ],
+  [
+   "Implantes y prótesis",
+   [
+    "Implantes dentales",
+    "Prótesis dentales",
+    "Cirugías"
+   ]
+  ],
+  [
+   "Encías, conductos y ATM",
+   [
+    "Periodoncia",
+    "Tratamiento de conducto",
+    "Tratamiento de ATM"
+   ]
+  ]
+ ],
+ "chips": [
+  "Brackets",
+  "Alineadores",
+  "Implante",
+  "Carillas",
+  "ATM",
+  "Conducto"
+ ],
+ "tram_h2": "Todas las especialidades, en dos sedes",
+ "tram_lead": "Buscá tu tratamiento y pedí turno por WhatsApp en Belgrano o Palermo.",
+ "process": {
+  "kicker": "Ortodoncia",
+  "nav": "Ortodoncia",
+  "h2": "Antes de los brackets, un diagnóstico",
+  "steps": [
+   {
+    "h": "Consulta con el ortodoncista",
+    "p": "Vemos tu mordida y qué querés corregir.",
+    "note": "Primera evaluación"
+   },
+   {
+    "h": "Estudios",
+    "p": "Radiografías y un análisis completo para diagnosticar la mala oclusión.",
+    "note": "Estudios hechos"
+   },
+   {
+    "h": "Elegimos el sistema",
+    "p": "Brackets, brackets de zafiro o alineadores, según tu caso.",
+    "note": "Plan definido"
+   },
+   {
+    "h": "Controles",
+    "p": "Ajustamos los arcos en cada etapa y te explicamos cada paso.",
+    "note": "Controles periódicos"
+   }
+  ],
+  "paper": [
+   "PACIENTE",
+   "ESTUDIOS",
+   "DIAGNÓSTICO",
+   "APARATOLOGÍA",
+   "CONTROLES"
+  ]
+ },
+ "ext": null,
+ "contact_h2": "Elegí tu sede",
+ "theme": "ciruela",
+ "lote": "2026-12-03"
+}

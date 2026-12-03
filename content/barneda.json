@@ -1,0 +1,126 @@
+{
+ "slug": "barneda",
+ "name": "Dra. Viviana Barneda",
+ "brand": "Dra. Viviana Barneda",
+ "barrio": "Belgrano",
+ "monogram": "VB",
+ "kicker_hero": "Odontología en Belgrano",
+ "desc": "Consultorio de la Dra. Viviana Barneda en Belgrano: estética dental, implantes, ortodoncia y alineadores invisibles. Atiende OSDE y particulares.",
+ "h1": [
+  "Tu dentista",
+  "en Congreso y Arcos."
+ ],
+ "lead": "La Dra. Viviana Barneda hace estética dental, implantes y ortodoncia en Belgrano, con escáner intraoral en lugar de moldes y turnos por WhatsApp.",
+ "street": "Av. Congreso y Arcos",
+ "addr_lines": [
+  "Av. Congreso y Arcos,",
+  "Belgrano, CABA"
+ ],
+ "email": "vivianabarneda@yahoo.com.ar",
+ "instagram": "https://www.instagram.com/dra_viviana_barneda",
+ "instagram_show": "@dra_viviana_barneda",
+ "wa": "5491137749470",
+ "phones": [],
+ "hours": [],
+ "facts": [
+  [
+   "Profesional a cargo",
+   "Dra. Viviana Barneda"
+  ],
+  [
+   "Trayectoria",
+   "Más de 20 años"
+  ],
+  [
+   "Cobertura",
+   "OSDE y particulares"
+  ],
+  [
+   "Dirección",
+   "Av. Congreso y Arcos"
+  ]
+ ],
+ "groups": [
+  [
+   "Controles y arreglos",
+   [
+    "Consultas y controles",
+    "Limpiezas",
+    "Arreglos",
+    "Tratamientos preventivos"
+   ]
+  ],
+  [
+   "Estética",
+   [
+    "Blanqueamiento",
+    "Carillas"
+   ]
+  ],
+  [
+   "Dientes que faltan",
+   [
+    "Implantes",
+    "Coronas",
+    "Prótesis fijas o removibles"
+   ]
+  ],
+  [
+   "Dientes derechos",
+   [
+    "Alineadores invisibles",
+    "Ortodoncia convencional"
+   ]
+  ]
+ ],
+ "chips": [
+  "Implante",
+  "Carillas",
+  "Alineadores",
+  "Blanqueamiento",
+  "Limpieza",
+  "Corona"
+ ],
+ "tram_h2": "Todo lo que tu boca necesita",
+ "tram_lead": "Buscá tu tratamiento y consultalo por WhatsApp.",
+ "process": {
+  "kicker": "Tu primera consulta",
+  "nav": "Primera consulta",
+  "h2": "Ves tu boca en pantalla antes de decidir",
+  "steps": [
+   {
+    "h": "Escribinos por WhatsApp",
+    "p": "Coordinamos el turno y te contamos si te atendemos por OSDE o de forma particular.",
+    "note": "Turno coordinado"
+   },
+   {
+    "h": "Escaneamos tu boca",
+    "p": "Con escáner intraoral digital, sin moldes con pasta: ves el estado de tu boca en pantalla.",
+    "note": "Sin moldes"
+   },
+   {
+    "h": "Planificamos el tratamiento",
+    "p": "Te explicamos las opciones y lo diseñamos digitalmente, a la medida de tu caso.",
+    "note": "Plan a medida"
+   },
+   {
+    "h": "Controles periódicos",
+    "p": "Seguimos tu boca con consultas y limpiezas para cuidarla en el tiempo.",
+    "note": "Controles al día"
+   }
+  ],
+  "paper": [
+   "PACIENTE",
+   "ESCANEO DIGITAL",
+   "PLAN",
+   "TRATAMIENTO",
+   "CONTROLES"
+  ]
+ },
+ "contact_h2": "Te esperamos en Belgrano",
+ "rubro": "odontologia",
+ "registro": "",
+ "ext": null,
+ "theme": "ciruela",
+ "lote": "2026-12-03"
+}

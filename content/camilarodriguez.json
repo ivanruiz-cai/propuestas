@@ -1,0 +1,128 @@
+{
+ "slug": "camilarodriguez",
+ "name": "Dra. Camila Rodríguez",
+ "brand": "Dra. Camila Rodríguez",
+ "barrio": "Palermo",
+ "monogram": "CR",
+ "kicker_hero": "Odontología en Palermo",
+ "desc": "Dra. Camila Rodríguez, odontóloga en Palermo: rehabilitación oral, implantes, prótesis, periodoncia y estética dental. Turnos por WhatsApp.",
+ "h1": [
+  "Con tiempo para",
+  "escucharte."
+ ],
+ "lead": "La Dra. Camila Rodríguez hace rehabilitación oral, implantes y estética dental en Santa Fe 3040, con planes claros y presupuesto antes de empezar.",
+ "street": "Santa Fe 3040, 1.º D",
+ "addr_lines": [
+  "Santa Fe 3040, 1.º D, Palermo,",
+  "entre Coronel Díaz y Billinghurst"
+ ],
+ "email": "camilarodriguezodontologia@gmail.com",
+ "wa": "5491150453619",
+ "phones": [],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "10 a 18 h"
+  ],
+  [
+   "Sábado y domingo",
+   "Cerrado"
+  ]
+ ],
+ "facts": [
+  [
+   "Odontóloga",
+   "FOUBA, recibida en 2013"
+  ],
+  [
+   "Trayectoria",
+   "Más de 12 años"
+  ],
+  [
+   "Dirección",
+   "Santa Fe 3040, 1.º D"
+  ],
+  [
+   "Horario",
+   "Lunes a viernes, 10 a 18"
+  ]
+ ],
+ "groups": [
+  [
+   "Controles y arreglos",
+   [
+    "Diagnóstico completo",
+    "Caries",
+    "Endodoncia",
+    "Controles periódicos"
+   ]
+  ],
+  [
+   "Encías",
+   [
+    "Limpieza dental",
+    "Raspaje y alisado",
+    "Mantenimiento periodontal"
+   ]
+  ],
+  [
+   "Dientes que faltan",
+   [
+    "Implantes con corona",
+    "Prótesis fijas y removibles",
+    "Rehabilitación oral"
+   ]
+  ],
+  [
+   "Estética",
+   [
+    "Blanqueamiento",
+    "Carillas",
+    "Diseño de sonrisa"
+   ]
+  ]
+ ],
+ "chips": [
+  "Implante",
+  "Carillas",
+  "Limpieza",
+  "Prótesis",
+  "Blanqueamiento",
+  "Encías"
+ ],
+ "tram_h2": "Una mirada integral de tu salud bucal",
+ "tram_lead": "Buscá tu tratamiento y escribime por WhatsApp.",
+ "process": {
+  "kicker": "Tu primera consulta",
+  "nav": "Primera consulta",
+  "h2": "Un plan claro antes de empezar",
+  "steps": [
+   {
+    "h": "Escribime por WhatsApp",
+    "p": "Coordinamos tu primera visita en Santa Fe 3040.",
+    "note": "Turno coordinado"
+   },
+   {
+    "h": "Evaluación integral",
+    "p": "En la primera consulta reviso tu boca y te explico las opciones de tratamiento.",
+    "note": "Diagnóstico completo"
+   },
+   {
+    "h": "Presupuesto detallado",
+    "p": "Antes de empezar te paso el detalle de costos. Avanzamos cuando estés conforme.",
+    "note": "Costos claros"
+   },
+   {
+    "h": "Tratamiento y controles",
+    "p": "Hacemos el plan por etapas y después controles cada 6 a 12 meses, según tu caso.",
+    "note": "Controles al día"
+   }
+  ]
+ },
+ "contact_h2": "Te espero en Palermo",
+ "rubro": "odontologia",
+ "registro": "",
+ "ext": null,
+ "theme": "lacre",
+ "lote": "2026-12-03"
+}

@@ -1,0 +1,129 @@
+{
+ "slug": "odontocentro",
+ "rubro": "odontologia",
+ "name": "Odontocentro",
+ "brand": "Odontocentro",
+ "registro": "",
+ "barrio": "Belgrano",
+ "kicker_hero": "Odontología en Belgrano",
+ "desc": "Odontocentro, Av. Congreso 2444, Belgrano: implantes, ortodoncia, limpiezas, extracciones y blanqueamiento. Primera consulta sin cargo.",
+ "h1": [
+  "Primera consulta",
+  "sin cargo."
+ ],
+ "lead": "Implantes, ortodoncia, limpiezas y blanqueamiento en Belgrano, para toda la familia. Atendemos de lunes a sábado y la consulta es sin cargo.",
+ "street": "Av. Congreso 2444",
+ "addr_lines": [
+  "Av. Congreso 2444,",
+  "Belgrano, CABA"
+ ],
+ "email": "info@odontocentro.com",
+ "instagram": "",
+ "wa": "5491130814928",
+ "phones": [
+  "4706-0900"
+ ],
+ "hours": [
+  [
+   "Lunes a viernes",
+   "8 a 21 h"
+  ],
+  [
+   "Sábados",
+   "9 a 14:30 h"
+  ],
+  [
+   "Domingos",
+   "Cerrado"
+  ]
+ ],
+ "facts": [
+  [
+   "Dirección",
+   "Av. Congreso 2444"
+  ],
+  [
+   "Horario",
+   "Lunes a viernes, 8 a 21"
+  ],
+  [
+   "Consulta",
+   "Sin cargo"
+  ],
+  [
+   "Otra sede",
+   "Av. Corrientes 5311, Villa Crespo"
+  ]
+ ],
+ "groups": [
+  [
+   "Limpieza y encías",
+   [
+    "Limpiezas",
+    "Tratamiento de encías",
+    "Enseñanza de cepillado"
+   ]
+  ],
+  [
+   "Cirugía e implantes",
+   [
+    "Implantes dentales",
+    "Extracciones simples y complejas"
+   ]
+  ],
+  [
+   "Ortodoncia y blanqueamiento",
+   [
+    "Ortodoncia",
+    "Blanqueamiento con láser"
+   ]
+  ]
+ ],
+ "chips": [
+  "Implante",
+  "Ortodoncia",
+  "Limpieza",
+  "Extracción",
+  "Blanqueamiento"
+ ],
+ "tram_h2": "Odontología para toda la familia",
+ "tram_lead": "Buscá tu tratamiento y pedí la consulta por WhatsApp.",
+ "process": {
+  "kicker": "Consulta sin cargo",
+  "nav": "Primera consulta",
+  "h2": "Primero tus dudas, después el tratamiento",
+  "steps": [
+   {
+    "h": "Pedí la consulta",
+    "p": "Por WhatsApp o al 4706-0900, de lunes a sábado.",
+    "note": "Turno confirmado"
+   },
+   {
+    "h": "Consulta sin cargo",
+    "p": "Revisamos tu boca y respondemos tus dudas, sin compromiso.",
+    "note": "Sin compromiso"
+   },
+   {
+    "h": "Plan de tratamiento",
+    "p": "Te contamos qué hace falta y cómo seguir.",
+    "note": "Plan explicado"
+   },
+   {
+    "h": "Empezás cuando quieras",
+    "p": "Pedís otro turno para comenzar cuando te quede cómodo.",
+    "note": "A tu tiempo"
+   }
+  ],
+  "paper": [
+   "PACIENTE",
+   "DIAGNÓSTICO",
+   "TRATAMIENTO",
+   "CONTROLES",
+   "ALTA"
+  ]
+ },
+ "ext": null,
+ "contact_h2": "Vení a Av. Congreso 2444",
+ "theme": "tinta",
+ "lote": "2026-12-03"
+}

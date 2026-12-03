@@ -1,0 +1,127 @@
+{
+ "slug": "hansenyordoqui",
+ "rubro": "odontologia",
+ "name": "Hansen & Ordoqui",
+ "brand": "Hansen & Ordoqui",
+ "registro": "",
+ "barrio": "Belgrano",
+ "kicker_hero": "Odontología en Belgrano",
+ "desc": "Hansen & Ordoqui, odontología en Belgrano: carillas, blanqueamiento, implantes y tratamiento de conducto. Atienden OSDE, Medifé y particulares.",
+ "h1": [
+  "Estética dental,",
+  "con OSDE y Medifé."
+ ],
+ "lead": "Carillas, implantes, conductos y odontología general en Juramento 2017, Belgrano. Atienden OSDE, Medifé y particulares, martes y jueves.",
+ "street": "Juramento 2017, 5.º piso, depto. B",
+ "addr_lines": [
+  "Juramento 2017, 5.º piso, depto. B,",
+  "Belgrano, CABA"
+ ],
+ "email": "info@hansenyordoqui.com",
+ "instagram": "",
+ "wa": "5491125245932",
+ "phones": [
+  "4784-0051"
+ ],
+ "hours": [
+  [
+   "Martes y jueves",
+   "9 a 17 h"
+  ]
+ ],
+ "facts": [
+  [
+   "Dirección",
+   "Juramento 2017, 5.º B"
+  ],
+  [
+   "Horario",
+   "Martes y jueves, 9 a 17"
+  ],
+  [
+   "Prepagas",
+   "OSDE, Medifé y particulares"
+  ],
+  [
+   "Turnos",
+   "4784-0051"
+  ]
+ ],
+ "groups": [
+  [
+   "Estética y alineadores",
+   [
+    "Carillas de porcelana",
+    "Diseño de sonrisa digital",
+    "Blanqueamiento dental",
+    "Alineadores transparentes"
+   ]
+  ],
+  [
+   "Implantes y conductos",
+   [
+    "Implantes dentales",
+    "Coronas de porcelana sin metal",
+    "Tratamiento de conducto"
+   ]
+  ],
+  [
+   "Control y prevención",
+   [
+    "Limpieza",
+    "Caries",
+    "Extracciones",
+    "Cirugías dentales",
+    "Prevención bucal"
+   ]
+  ]
+ ],
+ "chips": [
+  "Carillas",
+  "Blanqueamiento",
+  "Implante",
+  "Conducto",
+  "Limpieza",
+  "Alineadores"
+ ],
+ "tram_h2": "Lo que hacemos en el consultorio",
+ "tram_lead": "Buscá tu tratamiento y consultalo por WhatsApp, también por la cobertura de tu prepaga.",
+ "process": {
+  "kicker": "Primera consulta",
+  "nav": "Primera consulta",
+  "h2": "De la primera consulta a tu plan",
+  "steps": [
+   {
+    "h": "Escribinos",
+    "p": "Al Dr. Hansen o a la Dra. Ordoqui, según lo que necesites.",
+    "note": "Turno coordinado"
+   },
+   {
+    "h": "Revisamos tu boca",
+    "p": "Vemos qué necesitás y consultamos la cobertura de tu OSDE o Medifé.",
+    "note": "Cobertura consultada"
+   },
+   {
+    "h": "Armamos el plan",
+    "p": "Te explicamos las opciones, las etapas y las facilidades de pago.",
+    "note": "Plan acordado"
+   },
+   {
+    "h": "Seguimos tu caso",
+    "p": "Seguimiento personalizado, con prepaga o como particular.",
+    "note": "Controles al día"
+   }
+  ],
+  "paper": [
+   "PACIENTE",
+   "PREPAGA",
+   "DIAGNÓSTICO",
+   "TRATAMIENTO",
+   "CONTROLES"
+  ]
+ },
+ "ext": null,
+ "contact_h2": "Vení a Juramento 2017",
+ "theme": "ciruela",
+ "lote": "2026-12-03"
+}

@@ -1,0 +1,130 @@
+{
+ "slug": "dhodontologia",
+ "name": "DH Odontología",
+ "brand": "DH Odontología",
+ "barrio": "Palermo",
+ "monogram": "DH",
+ "kicker_hero": "Odontología integral · Palermo",
+ "desc": "DH Odontología, Av. Cabildo 559, Palermo: implantes, ortodoncia invisible, coronas CEREC en una visita, limpiezas y urgencias. Desde 1983.",
+ "h1": [
+  "Sobre Cabildo,",
+  "desde 1983."
+ ],
+ "lead": "Atención odontológica para chicos, adultos y adultos mayores en Av. Cabildo 559: implantes, ortodoncia invisible, estética y urgencias.",
+ "street": "Av. Cabildo 559",
+ "addr_lines": [
+  "Av. Cabildo 559,",
+  "Palermo, CABA"
+ ],
+ "email": "info@dhodontologia.com",
+ "wa": "5491159114015",
+ "phones": [
+  "4776-0508"
+ ],
+ "hours": [
+  [
+   "Lunes a miércoles",
+   "11 a 20 h"
+  ],
+  [
+   "Martes, jueves y viernes",
+   "14 a 20 h"
+  ]
+ ],
+ "facts": [
+  [
+   "Dirección",
+   "Av. Cabildo 559"
+  ],
+  [
+   "Fundación",
+   "1983"
+  ],
+  [
+   "Director",
+   "Dr. Daniel Herszkowicz"
+  ],
+  [
+   "Teléfono",
+   "4776-0508"
+  ]
+ ],
+ "groups": [
+  [
+   "Controles y arreglos",
+   [
+    "Limpieza dental",
+    "Caries",
+    "Tratamiento de conducto",
+    "Urgencias dentales"
+   ]
+  ],
+  [
+   "Implantes y prótesis",
+   [
+    "Implantes dentales",
+    "Implantes con carga inmediata",
+    "Prótesis fijas",
+    "Cirugías dentales"
+   ]
+  ],
+  [
+   "Ortodoncia",
+   [
+    "Ortodoncia invisible",
+    "Corrección de la mordida"
+   ]
+  ],
+  [
+   "Estética y CEREC",
+   [
+    "Coronas en una sola visita",
+    "Carillas",
+    "Incrustaciones"
+   ]
+  ]
+ ],
+ "chips": [
+  "Implante",
+  "Ortodoncia",
+  "Limpieza",
+  "Urgencia",
+  "Carillas",
+  "Caries"
+ ],
+ "tram_h2": "Odontología integral, de chicos a mayores",
+ "tram_lead": "Buscá tu tratamiento y consultalo por WhatsApp.",
+ "process": {
+  "kicker": "Tu primera consulta",
+  "nav": "Primera consulta",
+  "h2": "Un plan pensado para tu boca",
+  "steps": [
+   {
+    "h": "Pedí tu turno",
+    "p": "Por WhatsApp o al 4776-0508.",
+    "note": "Turno pedido"
+   },
+   {
+    "h": "Diagnóstico",
+    "p": "Revisamos tu boca y escuchamos qué te molesta o qué querés mejorar.",
+    "note": "Diagnóstico hecho"
+   },
+   {
+    "h": "Plan de tratamiento",
+    "p": "Te proponemos un plan adaptado a tus necesidades y te acompañamos en cada etapa.",
+    "note": "Plan a medida"
+   },
+   {
+    "h": "Mantenimiento",
+    "p": "Después del tratamiento, controles y limpiezas para cuidar dientes e implantes.",
+    "note": "Controles al día"
+   }
+  ]
+ },
+ "contact_h2": "Te esperamos sobre Cabildo",
+ "rubro": "odontologia",
+ "registro": "",
+ "ext": null,
+ "theme": "ciruela",
+ "lote": "2026-12-03"
+}
