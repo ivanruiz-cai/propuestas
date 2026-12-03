@@ -1,7 +1,7 @@
 // Objeto 3D liviano para el inicio de cada web. Se carga después del contenido.
 import {
   Scene, PerspectiveCamera, WebGLRenderer, Group, Mesh, MeshStandardMaterial, MeshPhysicalMaterial,
-  CylinderGeometry, LatheGeometry, TorusGeometry, BoxGeometry, ConeGeometry, ExtrudeGeometry, Shape, Path,
+  CylinderGeometry, LatheGeometry, TorusGeometry, BoxGeometry, ConeGeometry, SphereGeometry, ExtrudeGeometry, Shape, Path,
   Vector2, CanvasTexture, AmbientLight, DirectionalLight, PMREMGenerator, SRGBColorSpace,
   ACESFilmicToneMapping, Color, RepeatWrapping
 } from 'three';
@@ -143,7 +143,54 @@ function building(o, q) {
   return wrap;
 }
 
-const KINDS = { seal, pen, wax, key, building };
+function tooth(o, q) {
+  const g = new Group();
+  const enamel = new MeshPhysicalMaterial({ color: '#F6F3EC', roughness: 0.18, metalness: 0, clearcoat: 1, clearcoatRoughness: 0.06, sheen: 0.3 });
+  const crown = new Mesh(lathe([[0, -0.05], [0.62, -0.02], [0.78, 0.25], [0.84, 0.6], [0.78, 0.9], [0.55, 1.02], [0.2, 0.96], [0, 0.92]], q), enamel);
+  g.add(crown);
+  [[0.36, 0.36], [-0.36, 0.36], [0.36, -0.36], [-0.36, -0.36]].forEach(([x, z]) => {
+    const c = new Mesh(new SphereGeometry(0.34, q / 2, q / 4), enamel); c.position.set(x, 0.92, z); c.scale.y = 0.55; g.add(c);
+  });
+  [[-0.38, 0.22], [0.38, -0.22]].forEach(([x, rz]) => {
+    const r = new Mesh(lathe([[0, -1.25], [0.12, -1.15], [0.24, -0.6], [0.36, 0], [0, 0]], q), enamel);
+    r.position.x = x; r.rotation.z = rz; g.add(r);
+  });
+  const ring = new Mesh(new TorusGeometry(1.25, 0.022, 8, q), metal(o.accent, 0.2));
+  ring.rotation.x = Math.PI / 2.4; ring.position.y = 0.35; g.add(ring);
+  const spark = new Mesh(new SphereGeometry(0.07, 16, 8), metal(o.accent, 0.15)); spark.position.set(1.25, 0.35, 0); g.add(spark);
+  g.position.y = -0.1;
+  g.scale.setScalar(0.95);
+  const wrap = new Group(); wrap.add(g);
+  wrap.userData.rest = { rx: 0.28, rz: -0.12 };
+  wrap.userData.spin = 0.3;
+  return wrap;
+}
+
+function scales(o, q) {
+  const g = new Group();
+  const m = metal(o.accent, 0.24);
+  const base = new Mesh(lathe([[0, -1.6], [0.75, -1.6], [0.78, -1.5], [0.55, -1.42], [0.2, -1.3], [0.12, -1.2], [0, -1.2]], q), lacquer(o.dark));
+  g.add(base);
+  const col = new Mesh(new CylinderGeometry(0.06, 0.08, 2.6, q), m); col.position.y = 0.05; g.add(col);
+  const top = new Mesh(new SphereGeometry(0.13, q / 2, q / 4), m); top.position.y = 1.42; g.add(top);
+  const beam = new Mesh(new BoxGeometry(2.6, 0.06, 0.06), m); beam.position.y = 1.2; g.add(beam);
+  const pivot = new Mesh(new TorusGeometry(0.12, 0.03, 8, q), m); pivot.position.y = 1.2; g.add(pivot);
+  [-1.25, 1.25].forEach((x) => {
+    [-0.28, 0.28].forEach((dx) => {
+      const ch = new Mesh(new CylinderGeometry(0.012, 0.012, 1.15, 6), m);
+      ch.position.set(x + dx / 2, 0.66, 0); ch.rotation.z = dx > 0 ? -0.24 : 0.24; g.add(ch);
+    });
+    const pan = new Mesh(lathe([[0, -0.08], [0.32, -0.06], [0.44, 0.04], [0.46, 0.08], [0, 0.0]], q), m);
+    pan.position.set(x, 0.08, 0); g.add(pan);
+  });
+  g.scale.setScalar(0.78);
+  const wrap = new Group(); wrap.add(g);
+  wrap.userData.rest = { rx: 0.18, rz: 0 };
+  wrap.userData.spin = 0.32;
+  return wrap;
+}
+
+const KINDS = { seal, pen, wax, key, building, tooth, scales };
 
 export function mount(el, opts) {
   const o = Object.assign({ kind: 'seal', accent: '#C29B5A', dark: '#0E3B5C', faceBg: '#e8dcc4', faceFg: '#5b4520', ring: '', center: '', sub: '' }, opts || {});

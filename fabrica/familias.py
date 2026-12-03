@@ -34,6 +34,23 @@ THEMES = {
 }
 ORDER = ["tinta", "bosque", "lacre", "cobalto", "ciruela"]
 
+# Textos y objeto 3D que cambian según el rubro del lead ("rubro" en content/<slug>.json).
+RUBROS = {
+    "escribania": dict(wa_txt="Hola, quisiera hacer una consulta en la escribanía.", contact="Vení a la escribanía", nav="Trámites", btn="Buscar mi trámite",
+                       kicker="Antes de firmar", paper="Escritura número ___", labels=["COMPARECEN", "TÍTULO ANTECEDENTE", "CERTIFICADOS", "LECTURA", "FIRMA E INSCRIPCIÓN"],
+                       aria="Datos de la escribanía", tk="Trámites", ph="Por ejemplo: poder, viaje, sociedad", kind=None, lugar="la escribanía"),
+    "abogados": dict(wa_txt="Hola, quisiera hacer una consulta con el estudio.", contact="Vení al estudio", nav="Áreas", btn="Buscar mi tema",
+                     kicker="Tu consulta", paper="Consulta n.º ___", labels=["CONSULTANTE", "HECHOS", "DOCUMENTACIÓN", "ESTRATEGIA", "PRESENTACIÓN"],
+                     aria="Datos del estudio", tk="Áreas de práctica", ph="Por ejemplo: despido, divorcio, sucesión", kind="scales", lugar="el estudio"),
+    "odontologia": dict(wa_txt="Hola, quisiera pedir un turno.", contact="Vení al consultorio", nav="Tratamientos", btn="Buscar mi tratamiento",
+                        kicker="Tu primera consulta", paper="Plan de tratamiento", labels=["PACIENTE", "DIAGNÓSTICO", "TRATAMIENTO", "CONTROLES", "ALTA"],
+                        aria="Datos del consultorio", tk="Tratamientos", ph="Por ejemplo: implante, ortodoncia, limpieza", kind="tooth", lugar="el consultorio"),
+}
+
+
+def rubro(c):
+    return RUBROS.get(c.get("rubro") or "escribania", RUBROS["escribania"])
+
 
 def pick(c, index):
     t = c.get("theme") or ORDER[index % len(ORDER)]
@@ -155,9 +172,10 @@ def body(c, th, pal):
     steps = c["process"]["steps"][:4]
     sts = "".join(f'<li class="st"><span class="n">{i+1}</span><div><h3>{E(x["h"])}</h3><p>{E(x["p"])}</p></div></li>' for i, x in enumerate(steps))
     notes = "".join(f'<div class="note x{i}">{E(x.get("note", x["h"]))}</div>' for i, x in enumerate(steps))
-    labels = c["process"].get("paper", ["COMPARECEN", "TÍTULO ANTECEDENTE", "CERTIFICADOS", "LECTURA", "FIRMA E INSCRIPCIÓN"])
+    R = rubro(c)
+    labels = c["process"].get("paper", R["labels"])
     seal_txt = f"Reg.<br>{E(reg)}" if reg else E(c.get("monogram", c["brand"][:2]))
-    paper = (f'<div class="paper"><div class="ph"><span>Escritura número ___</span><span>{("Registro " + E(reg)) if reg else E(c["brand"])}</span></div>'
+    paper = (f'<div class="paper"><div class="ph"><span>{E(R["paper"])}</span><span>{("Registro " + E(reg)) if reg else E(c["brand"])}</span></div>'
              f'<div class="blk"><b>{E(labels[0])}</b><div class="ln"></div><div class="ln m"></div></div>'
              f'<div class="blk b0"><b>{E(labels[1])}</b><div class="ln"></div><div class="ln m"></div><div class="ln s"></div></div>'
              f'<div class="blk b1"><b>{E(labels[2])}</b><div class="ln m"></div><div class="ln"></div></div>'
@@ -170,9 +188,9 @@ def body(c, th, pal):
         ext = (f'<section class="sec ext" id="exterior"><div class="wrap"><p class="kicker">{E(e.get("kicker", "Documentos para el exterior"))}</p>'
                f'<h2 class="h2" data-split>{E(e["h2"])}</h2><p class="lead" style="margin-top:20px">{E(e["lead"])}</p>'
                f'<div class="track"><span class="fill" aria-hidden="true"></span>{stops}</div></div></section>')
-    links = [("#proceso", c["process"].get("nav", "Cómo trabajamos")), ("#tramites", "Trámites")] + ([("#exterior", "Exterior")] if ext else []) + [("#contacto", "Contacto")]
+    links = [("#proceso", c["process"].get("nav", "Cómo trabajamos")), ("#tramites", R["nav"])] + ([("#exterior", "Exterior")] if ext else []) + [("#contacto", "Contacto")]
     fx = '<canvas class="fx" aria-hidden="true"></canvas>' if th["hero"] == "dark" else ""
-    o3d = dict(kind=th["kind"], accent=pal[1], dark=pal[0], handle="#6B4A2E", faceBg="#e6d6b5" if th["kind"] != "building" else pal[0], faceFg="#4a3a1c",
+    o3d = dict(kind=R["kind"] or th["kind"], accent=pal[1], dark=pal[0], handle="#6B4A2E", faceBg="#e6d6b5" if th["kind"] != "building" else pal[0], faceFg="#4a3a1c",
                ring=(c.get("seal_ring") or (c["brand"] + " · " + c.get("barrio", "") + " ·")), center=(reg or c.get("monogram", c["brand"][:2])), sub=("Registro" if reg else ""))
     o3d_div = f"<div class=\"o3d o3d-r o3d-mb\" aria-hidden=\"true\" data-o3d='{E(json.dumps(o3d, ensure_ascii=False))}'></div>"
     h1 = "".join(f'<span class="l"><span>{E(l)}</span></span>' for l in c["h1"])
@@ -182,25 +200,26 @@ def body(c, th, pal):
 <p class="reg">{E(c.get("kicker_hero", ("Registro Notarial " + reg + " · " + c.get("barrio", "")) if reg else c.get("barrio", "")))}</p>
 <h1 class="h1">{h1}</h1>
 <p class="lead">{E(c["lead"])}</p>
-<div class="row"><a class="btn btn-wa" href="{B.wa(s["wa"], s["wa_txt"])}">{B.WA_SVG}Escribir por WhatsApp</a><a class="btn btn-ghost" href="#tramites">Buscar mi trámite</a></div>
+<div class="row"><a class="btn btn-wa" href="{B.wa(s["wa"], s["wa_txt"])}">{B.WA_SVG}Escribir por WhatsApp</a><a class="btn btn-ghost" href="#tramites">{E(R["btn"])}</a></div>
 </div></div>
 <div class="cue" aria-hidden="true">Bajá<i></i></div>
 </header>
 {B.facts(s)}
 <section class="sig flat" id="proceso" data-steps><div class="pin"><div class="wrap sig-grid">
-<div><p class="kicker">{E(c["process"].get("kicker", "Antes de firmar"))}</p><h2 class="h2" data-split>{E(c["process"]["h2"])}</h2><ol class="sts">{sts}</ol></div>
+<div><p class="kicker">{E(c["process"].get("kicker", R["kicker"]))}</p><h2 class="h2" data-split>{E(c["process"]["h2"])}</h2><ol class="sts">{sts}</ol></div>
 <div class="sig-r" aria-hidden="true">{paper}{notes}</div>
 </div></div></section>
-{B.tramites(s, c["tram_h2"], c["tram_lead"], c["chips"])}
+{B.tramites(s, c["tram_h2"], c["tram_lead"], c["chips"], R["tk"], R["ph"])}
 {ext}
-{B.contact(s, c.get("contact_h2", "Vení a la escribanía"))}
+{B.contact(s, c.get("contact_h2", R["contact"]))}
 </main>
 {B.foot(s)}'''
 
 
 def normalize(c):
     """Completa campos que usan los bloques compartidos."""
-    c.setdefault("wa_txt", "Hola, quisiera hacer una consulta en la escribanía.")
+    c.setdefault("wa_txt", rubro(c)["wa_txt"])
+    c.setdefault("facts_aria", rubro(c)["aria"])
     wa = c["wa"]
     c.setdefault("wa_show", "+54 9 11 " + wa[-8:-4] + "-" + wa[-4:] if wa.startswith("54911") else "+" + wa)
     c.setdefault("brand_html", f'<span style="font-family:var(--display)">{E(c["brand"])}</span>')

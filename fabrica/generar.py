@@ -45,7 +45,7 @@ def prop_data(slug, host, base=None):
     if not am:
         if base and met and met.get("mob"):
             d["after"] = met["mob"]["s"]
-            d["line"] = f"Hoy {host} no abre: quien busca la escribanía solo encuentra sus redes. Esta carga en {seg(met['mob']['s'])} segundos."
+            d["line"] = f"Hoy {host} no abre: quien busca {F.rubro(lead)["lugar"]} solo encuentra sus redes. Esta carga en {seg(met['mob']['s'])} segundos."
         return d if base else None
     if not met or not met.get("mob"):
         d.update(before=am["s"], after=None, line=f"En un celular, tu web tarda {B._n(round(am['s'], 1))} segundos en mostrar su contenido.")
@@ -101,7 +101,7 @@ def main():
 def hub(made):
     E = B.E
     rows = "".join(f'<li><a class="go" href="{s}/index.html"><span class="nm">{E(n)}</span><span class="hk">{E(b)}</span><span class="cta">Ver la web nueva</span></a><span class="lk"><a class="old" href="{s}/propuesta.html">Propuesta</a></span></li>' for s, n, b in made)
-    page = f"""<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Webs nuevas para escribanías · CAI Launch</title>
+    page = f"""<!doctype html><html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>Webs nuevas · CAI Launch</title>
 <style>@font-face{{font-family:"Fraunces";src:url("assets/fonts/fraunces.woff2") format("woff2");font-weight:100 900}}@font-face{{font-family:"Instrument Sans";src:url("assets/fonts/instrument-sans.woff2") format("woff2");font-weight:400 700}}
 body{{margin:0;background:#101418;color:#EDEFF2;font-family:"Instrument Sans",system-ui,sans-serif;line-height:1.55}}
 .w{{width:min(1040px,100% - 48px);margin:0 auto;padding:88px 0 96px}}
@@ -114,7 +114,7 @@ li{{display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;bord
 .go:hover .nm{{text-decoration:underline;text-underline-offset:5px}}.old{{color:#7D8793;font-size:.92rem;white-space:nowrap}}
 @media (max-width:760px){{li,.go{{grid-template-columns:1fr}}.go{{gap:4px;padding-bottom:6px}}.old{{padding-bottom:20px}}}}
 small{{display:block;color:#7D8793;margin-top:40px}}</style></head>
-<body><main class="w"><h1>Webs nuevas para escribanías</h1>
+<body><main class="w"><h1>Webs nuevas</h1>
 <p class="l">{len(made)} vistas previas de rediseño. Cada una tiene su propuesta con la comparación de velocidad.</p>
 <ul>{rows}</ul><small>Vistas previas de rediseño preparadas por CAI Launch. No son los sitios oficiales.</small></main></body></html>"""
     (ROOT / "index.html").write_text(page, encoding="utf-8")

@@ -40,7 +40,7 @@ def main():
         content = ROOT / "content" / f"{s}.json"
         lote = json.loads(content.read_text(encoding="utf-8")).get("lote", "") if content.exists() else ("2026-12-02" if L.get("a_medida") else "")
         out.append(dict(
-            slug=s, nombre=L["nombre"], barrio=L.get("barrio", ""), web_vieja=L.get("web", ""), whatsapp=L.get("whatsapp", ""),
+            slug=s, nombre=L["nombre"], rubro={"abogados": "Abogados", "odontologia": "Odontología"}.get(L.get("rubro"), "Escribanía"), barrio=L.get("barrio", ""), web_vieja=L.get("web", ""), whatsapp=L.get("whatsapp", ""),
             cel_antes_s=am.get("s"), cel_antes_nota=am.get("nota"), compu_antes_s=ad.get("s"), compu_antes_nota=ad.get("nota"),
             web_nueva=BASE + s + "/" if hecha else "", propuesta=prop,
             cel_despues_s=nm.get("s"), compu_despues_s=nd.get("s"),

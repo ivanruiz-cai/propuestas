@@ -72,9 +72,9 @@ def nav(s, links):
 
 def facts(s):
     dl = "".join(f'<div class="fact"><dt>{E(a)}</dt><dd>{E(b)}</dd></div>' for a, b in s["facts"])
-    return f'<section class="facts" aria-label="Datos de la escribanía"><dl class="wrap" style="margin-block:0">{dl}</dl></section>\n'
+    return f'<section class="facts" aria-label="{E(s.get('facts_aria', 'Datos de la escribanía'))}"><dl class="wrap" style="margin-block:0">{dl}</dl></section>\n'
 
-def tramites(s, h2, lead, chips):
+def tramites(s, h2, lead, chips, kicker="Trámites", ph="Por ejemplo: poder, viaje, sociedad"):
     groups = ""
     for g, items in s["groups"]:
         lis = "".join(f'<li data-t="{E(i)} {E(g)}">{E(i)}<a href="{wa(s["wa"], "Hola, quisiera consultar por " + i.lower() + ".")}" aria-label="Consultar por {E(i.lower())} por WhatsApp">Consultar</a></li>' for i in items)
@@ -82,8 +82,8 @@ def tramites(s, h2, lead, chips):
     ch = "".join(f'<button class="chip" type="button" data-q="{E(c)}" aria-pressed="false">{E(c)}</button>' for c in chips)
     base = f"https://wa.me/{s['wa']}?text="
     return f'''<section class="sec" id="tramites"><div class="wrap">
-<div class="t-head"><div><p class="kicker">Trámites</p><h2 class="h2" data-split>{E(h2)}</h2><p class="lead" style="margin-top:20px">{E(lead)}</p></div>
-<div class="search"><label for="q">Escribí lo que necesitás</label><input id="q" type="search" placeholder="Por ejemplo: poder, viaje, sociedad" autocomplete="off"><div class="chips">{ch}</div></div></div>
+<div class="t-head"><div><p class="kicker">{E(kicker)}</p><h2 class="h2" data-split>{E(h2)}</h2><p class="lead" style="margin-top:20px">{E(lead)}</p></div>
+<div class="search"><label for="q">Escribí lo que necesitás</label><input id="q" type="search" placeholder="{E(ph)}" autocomplete="off"><div class="chips">{ch}</div></div></div>
 <div class="tgrid">{groups}</div>
 <p class="t-empty" hidden>No lo encontramos en la lista. <a data-base="{base}" href="{base}">Preguntanos por WhatsApp</a> y te decimos si lo hacemos.</p>
 </div></section>
@@ -888,7 +888,7 @@ def proposal(s, d=None):
     bars += f'<div class="brow new"><span>Esta web</span><div class="track"><b data-w="{d["after"]/mx*100:.1f}"></b></div><em>{str(d["after"]).replace(".", ",")} s</em></div>'
     cta_btn = f'<a href="{wa(IVAN_WA, "Hola, vi la propuesta para " + s["name"] + " y me interesa.")}" target="_blank" rel="noopener">Quiero esta web</a>' if IVAN_WA else ""
     price = f'<span class="price">{E(PRICE)}, publicada en tu dominio.</span>' if PRICE else ""
-    inc = "".join(f"<li>{E(x)}</li>" for x in ["Diseño a medida, con animaciones", "Versión pensada para el celular", "Buscador de trámites que abre WhatsApp", "Botón de WhatsApp siempre visible", "Publicación en tu dominio, sin tocar tu correo", "Medición de clics y mapa de calor, con informe al mes"])
+    inc = "".join(f"<li>{E(x)}</li>" for x in ["Diseño a medida, con animaciones", "Versión pensada para el celular", {"abogados": "Buscador de temas que abre WhatsApp", "odontologia": "Buscador de tratamientos que abre WhatsApp"}.get(s.get("rubro"), "Buscador de trámites que abre WhatsApp"), "Botón de WhatsApp siempre visible", "Publicación en tu dominio, sin tocar tu correo", "Medición de clics y mapa de calor, con informe al mes"])
     return f"""<!doctype html>
 <html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Propuesta de web nueva para {E(s["name"])} · CAI Launch</title>

@@ -12,6 +12,7 @@ La fuente es **solo** `data/raw/<slug>.txt` (el texto de su web actual) y `data/
 ## Campos
 | Campo | Qué va |
 |---|---|
+| `rubro` | `escribania` (o vacío), `abogados` u `odontologia`, igual que en `data/leads/<slug>.json`. Cambia los textos fijos (menú, botones, contacto) y el objeto 3D del inicio. |
 | `slug`, `name`, `brand` | `name` como figura en su web. `brand`: versión corta para el menú (máx. 28 caracteres). |
 | `registro` | Solo dígitos, si su web lo dice. Si no, `""`. |
 | `barrio` | Del lead. |
@@ -31,3 +32,8 @@ La fuente es **solo** `data/raw/<slug>.txt` (el texto de su web actual) y `data/
 | `lote` | Fecha de hoy, `AAAA-MM-DD`. |
 
 Antes de subir: `cd fabrica && python validar.py` tiene que terminar sin errores.
+
+## Otros rubros
+- **Abogados** (`"rubro": "abogados"`): `registro` vacío (la matrícula, si figura, va en `facts`). `groups` son áreas de práctica con los casos como los diría un cliente ("Me despidieron", "Divorcio de común acuerdo"). Nada de promesas de resultado ("ganamos", "cobrás seguro"). `process` cuenta la primera consulta y lo que sigue; `paper` opcional (por defecto CONSULTANTE, HECHOS, DOCUMENTACIÓN, ESTRATEGIA, PRESENTACIÓN). `ext`: `null`.
+- **Odontología** (`"rubro": "odontologia"`): `registro` vacío (la matrícula, si figura, va en `facts`). `groups` son tratamientos tal como figuran en su web; obras sociales solo si las nombran. Nada de promesas de salud ("sin dolor", "resultados garantizados"). `process` cuenta la primera consulta y el plan de tratamiento; `paper` opcional (por defecto PACIENTE, DIAGNÓSTICO, TRATAMIENTO, CONTROLES, ALTA). `ext`: `null`.
+- `contact_h2` por defecto: "Vení al estudio" / "Vení al consultorio". `kicker_hero` conviene usarlo ("Odontología en Belgrano", "Abogados laboralistas · Palermo").
