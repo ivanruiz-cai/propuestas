@@ -12,7 +12,7 @@ import psi
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
-KEYS = ("contact", "servicio", "tramite", "trámite", "nosotros", "estudio", "quienes", "quiénes", "escriban", "equipo", "faq", "preguntas")
+KEYS = ("contact", "servicio", "tramite", "trámite", "nosotros", "estudio", "quienes", "quiénes", "escriban", "equipo", "faq", "preguntas", "tratamiento", "especialidad", "area", "área", "practica", "práctica", "profesional", "staff", "abogad", "odontolog", "turno")
 
 
 class Text(HTMLParser):
@@ -82,7 +82,7 @@ def leer(web):
 def uno(c):
     slug = c["slug"]
     f = ROOT / "data/leads" / f"{slug}.json"
-    L = json.loads(f.read_text(encoding="utf-8")) if f.exists() else dict(slug=slug, nombre=c["nombre"], barrio=c.get("barrio", ""), web=c["web"], whatsapp=c.get("whatsapp", ""), estado="pendiente")
+    L = json.loads(f.read_text(encoding="utf-8")) if f.exists() else dict(slug=slug, nombre=c["nombre"], barrio=c.get("barrio", ""), web=c["web"], whatsapp=c.get("whatsapp", ""), rubro=c.get("rubro", "escribania"), estado="pendiente")
     raw = ROOT / "data/raw" / f"{slug}.txt"
     raw.parent.mkdir(parents=True, exist_ok=True)
     try:
