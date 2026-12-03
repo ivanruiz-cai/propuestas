@@ -6,6 +6,7 @@ import json, pathlib, urllib.parse
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BASE = "https://ivanruiz-cai.github.io/propuestas/"
 TPL = (ROOT / "fabrica/mensaje.txt").read_text(encoding="utf-8").strip()
+TPL_CAIDA = (ROOT / "fabrica/mensaje_web_caida.txt").read_text(encoding="utf-8").strip()
 
 
 def n(x):
@@ -29,6 +30,9 @@ def main():
         msg = link = ""
         if hecha and nm and am.get("s") and L.get("whatsapp"):
             msg = TPL.format(nombre=L["nombre"], segundos=n(round(am["s"], 1)), propuesta=prop)
+        elif hecha and nm and not am and L.get("whatsapp"):
+            msg = TPL_CAIDA.format(nombre=L["nombre"], propuesta=prop)
+        if msg:
             link = f"https://wa.me/{L['whatsapp']}?text=" + urllib.parse.quote(msg)
         content = ROOT / "content" / f"{s}.json"
         lote = json.loads(content.read_text(encoding="utf-8")).get("lote", "") if content.exists() else ("2026-12-02" if L.get("a_medida") else "")

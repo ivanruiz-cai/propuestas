@@ -96,6 +96,10 @@ def uno(c):
             L.update(estado="sin_web", motivo=f"La web no abre: {type(e).__name__}")
         f.write_text(json.dumps(L, ensure_ascii=False, indent=1), encoding="utf-8")
         return slug, L["estado"]
+    if L.get("estado") == "califica" and not (L.get("antes") or {}).get("desk"):
+        a = psi.ambos(final)
+        if a.get("mob") and a.get("desk"):
+            L["antes"] = dict(a, fecha=datetime.date.today().isoformat())
     if L.get("estado") == "pendiente":
         a = psi.ambos(final)
         a["fecha"] = datetime.date.today().isoformat()
@@ -121,7 +125,8 @@ def main():
         f = ROOT / "data/leads" / f"{c['slug']}.json"
         L = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
         falta_texto = L.get("estado") == "califica" and not (ROOT / "data/raw" / f"{c['slug']}.txt").exists() and not L.get("a_medida")
-        if not L or L.get("estado") == "pendiente" or falta_texto:
+        sin_compu = L.get("estado") == "califica" and not L.get("a_medida") and not (L.get("antes") or {}).get("desk")
+        if not L or L.get("estado") == "pendiente" or falta_texto or sin_compu:
             hacer.append(c)
     hacer = hacer[:tope]
     with ThreadPoolExecutor(4) as ex:

@@ -38,6 +38,9 @@ def prop_data(slug, host, base=None):
     d.setdefault("host", host)
     am, ad = a.get("mob"), a.get("desk")
     if not am:
+        if base and met and met.get("mob"):
+            d["after"] = met["mob"]["s"]
+            d["line"] = f"Hoy {host} no abre: quien busca la escribanía solo encuentra sus redes. Esta carga en {seg(met['mob']['s'])} segundos."
         return d if base else None
     if not met or not met.get("mob"):
         d.update(before=am["s"], after=None, line=f"En un celular, tu web tarda {B._n(round(am['s'], 1))} segundos en mostrar su contenido.")
