@@ -386,5 +386,135 @@
    "cls": 0
   },
   "fecha": "2026-12-03"
+ },
+ "barneda": {
+  "mob": {
+   "s": 1.2,
+   "nota": 100,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.4,
+   "nota": 100,
+   "cls": 0.0
+  },
+  "fecha": "2026-12-03"
+ },
+ "belgranostudio": {
+  "mob": {
+   "s": 1.2,
+   "nota": 98,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.4,
+   "nota": 100,
+   "cls": 0.0
+  },
+  "fecha": "2026-12-03"
+ },
+ "camilarodriguez": {
+  "mob": {
+   "s": 1.3,
+   "nota": 97,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.3,
+   "nota": 100,
+   "cls": 0.0
+  },
+  "fecha": "2026-12-03"
+ },
+ "chudnovsky": {
+  "mob": {
+   "s": 1.9,
+   "nota": 99,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.5,
+   "nota": 100,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "dhodontologia": {
+  "mob": {
+   "s": 0.9,
+   "nota": 100,
+   "cls": 0.014
+  },
+  "desk": {
+   "s": 0.3,
+   "nota": 100,
+   "cls": 0.0
+  },
+  "fecha": "2026-12-03"
+ },
+ "hansenyordoqui": {
+  "mob": {
+   "s": 1.1,
+   "nota": 100,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.3,
+   "nota": 100,
+   "cls": 0.0
+  },
+  "fecha": "2026-12-03"
+ },
+ "nkdental": {
+  "mob": {
+   "s": 1.3,
+   "nota": 98,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.3,
+   "nota": 100,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "odontocentro": {
+  "mob": {
+   "s": 1.2,
+   "nota": 100,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.4,
+   "nota": 100,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "odontosalud": {
+  "mob": {
+   "s": 1.2,
+   "nota": 98,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.3,
+   "nota": 100,
+   "cls": 0
+  },
+  "fecha": "2026-12-03"
+ },
+ "soluciondental": {
+  "mob": {
+   "s": 0.9,
+   "nota": 100,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.3,
+   "nota": 100,
+   "cls": 0.0
+  },
+  "fecha": "2026-12-03"
  }
 }
