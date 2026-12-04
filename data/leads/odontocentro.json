@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 7.3 s, nota 67"
+ "motivo": "Celular: 7.3 s, nota 67",
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "Belgrano"
+ },
+ "alertas": []
 }

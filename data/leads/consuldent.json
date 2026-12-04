@@ -6,5 +6,6 @@
  "whatsapp": "",
  "rubro": "odontologia",
  "estado": "sin_web",
- "motivo": "La web no abre: URLError"
+ "motivo": "La web no abre: URLError",
+ "alertas": []
 }

@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Fuera de zona: Córdoba"
+ "motivo": "Fuera de zona: Córdoba",
+ "zona": {
+  "veredicto": "fuera",
+  "detalle": "cordoba"
+ },
+ "alertas": []
 }

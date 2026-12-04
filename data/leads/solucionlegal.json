@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Fuera de zona: Av. de Mayo 1370 (centro)"
+ "motivo": "Fuera de zona: Av. de Mayo 1370 (centro)",
+ "zona": {
+  "veredicto": "revisar",
+  "detalle": "su web nombra Belgrano y también viamonte 1390 (centro)"
+ },
+ "alertas": []
 }

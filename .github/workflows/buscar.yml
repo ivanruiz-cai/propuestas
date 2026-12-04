@@ -1,0 +1,35 @@
+name: Buscar candidatos
+# Busca escribanías, estudios de abogados y consultorios en Google Maps (API de Places),
+# los suma a la cola y los califica en el mismo paso.
+# Necesita el secreto PLACES_KEY: una clave de Google Cloud con "Places API (New)" habilitada.
+on:
+  workflow_dispatch:
+    inputs:
+      rubro: { description: "escribania, abogados, odontologia o todos", default: "todos" }
+      barrios: { description: "Barrios separados por coma", default: "Belgrano,Palermo,Núñez,Colegiales,Villa Urquiza,Saavedra,Coghlan,Recoleta" }
+      max: { description: "Máximo de candidatos nuevos", default: "40" }
+permissions:
+  contents: write
+concurrency:
+  group: fabrica-calificar
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Buscar en Google Maps
+        env: { PLACES_KEY: "${{ secrets.PLACES_KEY }}", PSI_KEY: "${{ secrets.PSI_KEY }}" }
+        run: cd fabrica && python buscar.py --rubro "${{ inputs.rubro }}" --barrios "${{ inputs.barrios }}" --max "${{ inputs.max }}"
+      - name: Calificar los nuevos
+        env: { PSI_KEY: "${{ secrets.PSI_KEY }}" }
+        run: cd fabrica && python calificar.py 60
+      - name: Guardar
+        run: |
+          git config user.name "fabrica-bot"; git config user.email "fabrica-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "Buscar y calificar: $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

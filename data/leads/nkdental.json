@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 11.1 s, nota 61"
+ "motivo": "Celular: 11.1 s, nota 61",
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "Núñez"
+ },
+ "alertas": []
 }

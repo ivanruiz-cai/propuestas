@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 7.7 s, nota 72"
+ "motivo": "Celular: 7.7 s, nota 72",
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "su web nombra Núñez y también vicente lopez"
+ },
+ "alertas": []
 }

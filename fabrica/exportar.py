@@ -38,6 +38,7 @@ def main():
         if msg:
             link = f"https://wa.me/{L['whatsapp']}?text=" + urllib.parse.quote(msg)
         content = ROOT / "content" / f"{s}.json"
+        al = [a for a in (L.get("alertas") or []) if not (content.exists() and a.startswith("Revisar zona"))]
         lote = json.loads(content.read_text(encoding="utf-8")).get("lote", "") if content.exists() else ("2026-12-02" if L.get("a_medida") else "")
         out.append(dict(
             slug=s, nombre=L["nombre"], rubro={"abogados": "Abogados", "odontologia": "Odontología"}.get(L.get("rubro"), "Escribanía"), barrio=L.get("barrio", ""), web_vieja=L.get("web", ""), whatsapp=L.get("whatsapp", ""),
@@ -45,7 +46,7 @@ def main():
             web_nueva=BASE + s + "/" if hecha else "", propuesta=prop,
             cel_despues_s=nm.get("s"), compu_despues_s=nd.get("s"),
             estado_web=("Publicada" if msg else "Midiendo" if hecha else "Por hacer"),
-            nota_web=L.get("motivo", ""), mensaje=msg, link_whatsapp=link, lote=lote))
+            nota_web=" · ".join([L.get("motivo", "")] + al), alertas=al, mensaje=msg, link_whatsapp=link, lote=lote))
     (ROOT / "salida").mkdir(exist_ok=True)
     (ROOT / "salida/leads.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     listos = sum(1 for x in out if x["mensaje"])

@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Fuera de zona: Perú 345, Monserrat"
+ "motivo": "Fuera de zona: Perú 345, Monserrat",
+ "zona": {
+  "veredicto": "fuera",
+  "detalle": "peru 345 (centro)"
+ },
+ "alertas": []
 }

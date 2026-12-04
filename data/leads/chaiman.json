@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Web rápida (celular 1.5 s, nota 90)"
+ "motivo": "Web rápida (celular 1.5 s, nota 90)",
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "Belgrano"
+ },
+ "alertas": []
 }

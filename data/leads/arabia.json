@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Fuera de zona: Perón 1561 (centro)"
+ "motivo": "Fuera de zona: Perón 1561 (centro)",
+ "zona": {
+  "veredicto": "fuera",
+  "detalle": "peron 1561 (centro)"
+ },
+ "alertas": []
 }

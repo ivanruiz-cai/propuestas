@@ -13,5 +13,12 @@
  "google": {
   "nota": "5,0",
   "resenas": 178
- }
+ },
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "zona (CP C1428)"
+ },
+ "alertas": [
+  "WhatsApp cargado como línea fija (sin el 9): puede que no abra el chat"
+ ]
 }

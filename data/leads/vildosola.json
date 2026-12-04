@@ -19,5 +19,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Web rápida (celular 0.8 s, nota 99)"
+ "motivo": "Web rápida (celular 0.8 s, nota 99)",
+ "zona": {
+  "veredicto": "fuera",
+  "detalle": "montevideo 665 (centro)"
+ },
+ "alertas": []
 }

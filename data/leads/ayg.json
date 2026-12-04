@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Fuera de zona: Viamonte 1479 (Tribunales)"
+ "motivo": "Fuera de zona: Viamonte 1479 (Tribunales)",
+ "zona": {
+  "veredicto": "fuera",
+  "detalle": "viamonte 1479 (centro)"
+ },
+ "alertas": []
 }

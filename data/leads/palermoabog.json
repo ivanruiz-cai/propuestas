@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Sin WhatsApp"
+ "motivo": "Sin WhatsApp",
+ "zona": {
+  "veredicto": "revisar",
+  "detalle": "su web nombra Palermo y también lavalle 1290 (centro)"
+ },
+ "alertas": []
 }

@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Sin WhatsApp"
+ "motivo": "Sin WhatsApp",
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "Belgrano"
+ },
+ "alertas": []
 }

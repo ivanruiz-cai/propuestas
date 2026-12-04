@@ -19,5 +19,6 @@
   },
   "fecha": "2026-12-02"
  },
- "a_medida": true
+ "a_medida": true,
+ "alertas": []
 }

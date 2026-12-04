@@ -13,5 +13,10 @@
  "google": {
   "nota": "4,8",
   "resenas": 16
- }
+ },
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "zona (CP C1428)"
+ },
+ "alertas": []
 }

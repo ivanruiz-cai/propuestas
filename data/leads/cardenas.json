@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Sin dirección en su web: no se puede ubicar el barrio"
+ "motivo": "Sin dirección en su web: no se puede ubicar el barrio",
+ "zona": {
+  "veredicto": "revisar",
+  "detalle": "su web no dice el barrio"
+ },
+ "alertas": []
 }

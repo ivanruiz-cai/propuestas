@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Fuera de zona: zona sur del GBA"
+ "motivo": "Fuera de zona: zona sur del GBA",
+ "zona": {
+  "veredicto": "revisar",
+  "detalle": "su web no dice el barrio"
+ },
+ "alertas": []
 }

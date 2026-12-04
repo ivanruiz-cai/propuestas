@@ -11,5 +11,10 @@
   "desk": null,
   "fecha": "2026-12-03"
  },
- "motivo": "Sin WhatsApp"
+ "motivo": "Sin WhatsApp",
+ "zona": {
+  "veredicto": "revisar",
+  "detalle": "su web no dice el barrio"
+ },
+ "alertas": []
 }

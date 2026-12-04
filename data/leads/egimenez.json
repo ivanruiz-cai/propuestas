@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Fuera de zona: La Plata"
+ "motivo": "Fuera de zona: La Plata",
+ "zona": {
+  "veredicto": "fuera",
+  "detalle": "la plata"
+ },
+ "alertas": []
 }

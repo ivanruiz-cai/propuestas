@@ -19,5 +19,12 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 8.1 s, nota 74"
+ "motivo": "Celular: 8.1 s, nota 74",
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "Núñez"
+ },
+ "alertas": [
+  "WhatsApp cargado como línea fija (sin el 9): puede que no abra el chat"
+ ]
 }

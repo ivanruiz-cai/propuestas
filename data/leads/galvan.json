@@ -20,5 +20,12 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 7.4 s, nota 68"
+ "motivo": "Celular: 7.4 s, nota 68",
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "Belgrano"
+ },
+ "alertas": [
+  "WhatsApp de otra zona (código 387): confirmá que es el suyo"
+ ]
 }

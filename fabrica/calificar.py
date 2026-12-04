@@ -8,7 +8,7 @@ import json, pathlib, re, sys, datetime, html as H
 import urllib.request, urllib.parse
 from html.parser import HTMLParser
 from concurrent.futures import ThreadPoolExecutor
-import psi
+import psi, zona, alertas
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
@@ -96,23 +96,31 @@ def uno(c):
             L.update(estado="sin_web", motivo=f"La web no abre: {type(e).__name__}")
         f.write_text(json.dumps(L, ensure_ascii=False, indent=1), encoding="utf-8")
         return slug, L["estado"]
+    v, det = zona.veredicto(text)
+    L["zona"] = dict(veredicto=v, detalle=det)
+    if v == "ok" and not L.get("barrio") and not det.startswith("zona"):
+        L["barrio"] = det
+    L["alertas"] = alertas.de_lead(L)
     if L.get("estado") == "califica" and not (L.get("antes") or {}).get("desk"):
         a = psi.ambos(final)
         if a.get("mob") and a.get("desk"):
             L["antes"] = dict(a, fecha=datetime.date.today().isoformat())
-    if L.get("estado") == "pendiente":
+    if L.get("estado") == "pendiente" and not L.get("whatsapp"):
+        L.update(estado="descartado", motivo="Sin WhatsApp")  # sin medir: ahorra PageSpeed
+    elif L.get("estado") == "pendiente" and v == "fuera":
+        L.update(estado="descartado", motivo=f"Fuera de zona: {det}")
+    elif L.get("estado") == "pendiente":
         a = psi.ambos(final)
         a["fecha"] = datetime.date.today().isoformat()
         L["antes"] = a
         mob = a.get("mob")
-        if not L.get("whatsapp"):
-            L.update(estado="descartado", motivo="Sin WhatsApp")
-        elif not mob:
+        if not mob:
             L.update(estado="pendiente", motivo="No se pudo medir; se reintenta")
         elif mob["nota"] < 80 or mob["s"] > 4:
             L.update(estado="califica", motivo=f"Celular: {mob['s']} s, nota {mob['nota']}")
         else:
             L.update(estado="descartado", motivo=f"Web rápida (celular {mob['s']} s, nota {mob['nota']})")
+    L["alertas"] = alertas.de_lead(L)
     f.write_text(json.dumps(L, ensure_ascii=False, indent=1), encoding="utf-8")
     return slug, L["estado"]
 

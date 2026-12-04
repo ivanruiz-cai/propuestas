@@ -19,5 +19,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Web rápida (celular 2.0 s, nota 93)"
+ "motivo": "Web rápida (celular 2.0 s, nota 93)",
+ "zona": {
+  "veredicto": "fuera",
+  "detalle": "belgrano 748 (centro)"
+ },
+ "alertas": []
 }

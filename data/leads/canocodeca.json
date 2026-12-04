@@ -13,5 +13,10 @@
  "google": {
   "nota": "4,9",
   "resenas": 144
- }
+ },
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "su web no dice el barrio"
+ },
+ "alertas": []
 }

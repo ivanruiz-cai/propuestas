@@ -20,5 +20,12 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 39.8 s, nota 44"
+ "motivo": "Celular: 39.8 s, nota 44",
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "Belgrano"
+ },
+ "alertas": [
+  "WhatsApp con pinta de número de relleno: probalo antes de mandar"
+ ]
 }

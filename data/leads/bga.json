@@ -16,5 +16,10 @@
   },
   "fecha": "2026-12-04"
  },
- "motivo": "No se pudo medir; se reintenta"
+ "motivo": "No se pudo medir; se reintenta",
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "Palermo"
+ },
+ "alertas": []
 }

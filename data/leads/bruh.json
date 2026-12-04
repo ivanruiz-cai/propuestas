@@ -5,5 +5,6 @@
  "web": "https://www.escribaniaramosmejia.com.ar/",
  "whatsapp": "",
  "estado": "sin_web",
- "motivo": "La web no abre: URLError"
+ "motivo": "La web no abre: URLError",
+ "alertas": []
 }

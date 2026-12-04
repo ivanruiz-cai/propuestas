@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Web rápida (celular 2.9 s, nota 94)"
+ "motivo": "Web rápida (celular 2.9 s, nota 94)",
+ "zona": {
+  "veredicto": "revisar",
+  "detalle": "su web nombra Saavedra y también provincia de cordoba"
+ },
+ "alertas": []
 }

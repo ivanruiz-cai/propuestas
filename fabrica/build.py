@@ -30,7 +30,7 @@ def fontfaces(fams):
     return "\n".join(out)
 
 def head(s):
-    ld = {"@context": "https://schema.org", "@type": "Notary", "name": s["name"], "description": s["desc"],
+    ld = {"@context": "https://schema.org", "@type": s.get("ld_type", "Notary"), "name": s["name"], "description": s["desc"],
           "address": {"@type": "PostalAddress", "streetAddress": s["street"], "addressLocality": "Ciudad Autónoma de Buenos Aires", "addressCountry": "AR"},
           "telephone": s.get("tel_ld", ""), "email": s.get("email", "")}
     pre = FONT_FILES[s["fonts"][0]][0]

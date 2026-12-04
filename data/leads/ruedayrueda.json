@@ -19,5 +19,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Web rápida (celular 0.9 s, nota 96)"
+ "motivo": "Web rápida (celular 0.9 s, nota 96)",
+ "zona": {
+  "veredicto": "fuera",
+  "detalle": "viamonte 1167 (centro)"
+ },
+ "alertas": []
 }

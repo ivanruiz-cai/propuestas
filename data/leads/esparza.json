@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Web rápida (celular 1.0 s, nota 100)"
+ "motivo": "Web rápida (celular 1.0 s, nota 100)",
+ "zona": {
+  "veredicto": "fuera",
+  "detalle": "uruguay 651 (centro)"
+ },
+ "alertas": []
 }

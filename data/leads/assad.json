@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Web rápida (celular 3.1 s, nota 92)"
+ "motivo": "Web rápida (celular 3.1 s, nota 92)",
+ "zona": {
+  "veredicto": "revisar",
+  "detalle": "su web no dice el barrio"
+ },
+ "alertas": []
 }

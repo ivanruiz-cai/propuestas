@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Fuera de zona: Paraná 785 (centro)"
+ "motivo": "Fuera de zona: Paraná 785 (centro)",
+ "zona": {
+  "veredicto": "fuera",
+  "detalle": "parana 785 (centro)"
+ },
+ "alertas": []
 }

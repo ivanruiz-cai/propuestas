@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 10.8 s, nota 61"
+ "motivo": "Celular: 10.8 s, nota 61",
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "Villa Urquiza"
+ },
+ "alertas": []
 }

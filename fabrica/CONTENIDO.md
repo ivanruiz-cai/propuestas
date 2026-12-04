@@ -28,10 +28,14 @@ La fuente es **solo** `data/raw/<slug>.txt` (el texto de su web actual) y `data/
 | `process` | `kicker`, `h2`, `nav` (texto del menú, máx. 18 caracteres) y 4 `steps` `{h, p, note}` que cuentan su trámite principal antes de firmar. `note`: máx. 4 palabras. Opcional `paper`: 5 rótulos en mayúsculas de las partes del documento de ese trámite. |
 | `ext` | Solo si su web menciona apostillas, exterior o legalizaciones: `{kicker, h2, lead, stops:[3 × {h,p}]}`. Si no, `null`. |
 | `contact_h2` | Opcional. Por defecto "Vení a la escribanía". |
+| `faq` | Opcional. Solo si su web tiene preguntas frecuentes: `[["pregunta", "respuesta"], …]`, hasta 8, con sus respuestas resumidas (sin agregar datos). Suma la sección "Preguntas" al menú. |
+| `cierre_h2`, `cierre_p` | Opcionales. Título y bajada de la franja de cierre antes del contacto. Por defecto, uno por rubro ("¿Querés pedir un turno?"). |
 | `theme` | Vacío: se reparte solo entre `tinta`, `bosque`, `lacre`, `cobalto`, `ciruela` y queda fijado al armar la web. Elegí uno solo si encaja claramente con su marca. |
 | `lote` | Fecha de hoy, `AAAA-MM-DD`. |
 
-Antes de subir: `cd fabrica && python validar.py` tiene que terminar sin errores.
+Antes de subir:
+1. `cd fabrica && python3 validar.py` tiene que terminar sin errores. Los "(aviso)" no frenan, pero conviene mirarlos (h1 repetido, celular en `phones`, sin dirección).
+2. `python3 generar.py` y después `python3 revisar.py` (sin argumentos revisa el lote más reciente): abre cada web en compu y celular y avisa si hay errores de JavaScript, scroll horizontal o un h1 de más de 4 renglones. Las capturas quedan en `salida/revision/index.html`.
 
 ## Otros rubros
 - **Abogados** (`"rubro": "abogados"`): `registro` vacío (la matrícula, si figura, va en `facts`). `groups` son áreas de práctica con los casos como los diría un cliente ("Me despidieron", "Divorcio de común acuerdo"). Nada de promesas de resultado ("ganamos", "cobrás seguro"). `process` cuenta la primera consulta y lo que sigue; `paper` opcional (por defecto CONSULTANTE, HECHOS, DOCUMENTACIÓN, ESTRATEGIA, PRESENTACIÓN). `ext`: `null`.

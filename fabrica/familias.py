@@ -6,6 +6,7 @@ elige tema y paleta, y arma la web con los mismos bloques probados en las 5 prim
 """
 import hashlib, json
 import build as B
+import bloques as K
 
 E = B.E
 
@@ -188,7 +189,7 @@ def body(c, th, pal):
         ext = (f'<section class="sec ext" id="exterior"><div class="wrap"><p class="kicker">{E(e.get("kicker", "Documentos para el exterior"))}</p>'
                f'<h2 class="h2" data-split>{E(e["h2"])}</h2><p class="lead" style="margin-top:20px">{E(e["lead"])}</p>'
                f'<div class="track"><span class="fill" aria-hidden="true"></span>{stops}</div></div></section>')
-    links = [("#proceso", c["process"].get("nav", "Cómo trabajamos")), ("#tramites", R["nav"])] + ([("#exterior", "Exterior")] if ext else []) + [("#contacto", "Contacto")]
+    links = [("#proceso", c["process"].get("nav", "Cómo trabajamos")), ("#tramites", R["nav"])] + ([("#exterior", "Exterior")] if ext else []) + ([("#preguntas", "Preguntas")] if c.get("faq") else []) + [("#contacto", "Contacto")]
     fx = '<canvas class="fx" aria-hidden="true"></canvas>' if th["hero"] == "dark" else ""
     o3d = dict(kind=R["kind"] or th["kind"], accent=pal[1], dark=pal[0], handle="#6B4A2E", faceBg="#e6d6b5" if th["kind"] != "building" else pal[0], faceFg="#4a3a1c",
                ring=(c.get("seal_ring") or (c["brand"] + " · " + c.get("barrio", "") + " ·")), center=(reg or c.get("monogram", c["brand"][:2])), sub=("Registro" if reg else ""))
@@ -204,24 +205,41 @@ def body(c, th, pal):
 </div></div>
 <div class="cue" aria-hidden="true">Bajá<i></i></div>
 </header>
-{B.facts(s)}
+{K.facts(c, R["aria"])}
+{K.cinta(c)}
 <section class="sig flat" id="proceso" data-steps><div class="pin"><div class="wrap sig-grid">
 <div><p class="kicker">{E(c["process"].get("kicker", R["kicker"]))}</p><h2 class="h2" data-split>{E(c["process"]["h2"])}</h2><ol class="sts">{sts}</ol></div>
 <div class="sig-r" aria-hidden="true">{paper}{notes}</div>
 </div></div></section>
-{B.tramites(s, c["tram_h2"], c["tram_lead"], c["chips"], R["tk"], R["ph"])}
+{K.tarjetas(B.tramites(s, c["tram_h2"], c["tram_lead"], c["chips"], R["tk"], R["ph"]), c)}
 {ext}
-{B.contact(s, c.get("contact_h2", R["contact"]))}
+{K.faq(c)}{K.cierre(c)}{B.contact(s, c.get("contact_h2", R["contact"])).replace('<div><ul class="clist">', '<div>' + K.mapa(c) + '<ul class="clist">', 1)}
 </main>
-{B.foot(s)}'''
+{B.foot(s)}{K.barra(c)}'''
+
+
+def fmt_wa(wa):
+    """5491147770089 → +54 9 11 4777-0089 · 5493874819166 → +54 9 387 481-9166 · 541147016098 → 011 4701-6098"""
+    if wa.startswith("54911") and len(wa) == 13:
+        return "+54 9 11 " + wa[5:9] + "-" + wa[9:]
+    if wa.startswith("549") and len(wa) == 13:
+        area = wa[3:6] if wa[3] in "23" else wa[3:5]
+        rest = wa[3 + len(area):]
+        return f"+54 9 {area} {rest[:-4]}-{rest[-4:]}"
+    if wa.startswith("5411") and len(wa) == 12:
+        return "011 " + wa[4:8] + "-" + wa[8:]
+    return "+" + wa
 
 
 def normalize(c):
     """Completa campos que usan los bloques compartidos."""
     c.setdefault("wa_txt", rubro(c)["wa_txt"])
     c.setdefault("facts_aria", rubro(c)["aria"])
+    c.setdefault("ld_type", {"abogados": "Attorney", "odontologia": "Dentist"}.get(c.get("rubro"), "Notary"))
+    if c.get("phones") and not c.get("tel_ld"):
+        c["tel_ld"] = "+54 11 " + c["phones"][0]
     wa = c["wa"]
-    c.setdefault("wa_show", "+54 9 11 " + wa[-8:-4] + "-" + wa[-4:] if wa.startswith("54911") else "+" + wa)
+    c.setdefault("wa_show", fmt_wa(wa))
     c.setdefault("brand_html", f'<span style="font-family:var(--display)">{E(c["brand"])}</span>')
     c.setdefault("foot_line", ((("Registro Notarial " + c["registro"] + " · ") if c.get("registro") else "") + (c.get("barrio") + ", " if c.get("barrio") else "") + "CABA"))
     c.setdefault("title", f'{c["name"]} · {c.get("barrio", "")}')
@@ -239,7 +257,7 @@ def page(c, index):
     c["fonts"] = th["fonts"]
     c["theme"] = pal[0] if th["hero"] == "dark" else pal[3]
     c["tint2"] = pal[1]
-    c["css"] = css(th, pal)
+    c["css"] = css(th, pal) + K.css(pal[1], pal[0], pal[3], lum(pal[1]) > 0.3)
     c["js"] = js(th, pal)
     html = B.head(c) + body(c, th, pal) + B.scripts(c["js"])
     html = html.replace("</style>", B.O3D_CSS + "</style>", 1)

@@ -97,3 +97,5 @@ section{position:relative}
 /* Pasos fijos: versión apilada */
 [data-steps].flat .pin{height:auto!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.contact>*{min-width:0}.addr{overflow-wrap:break-word}.nav .brand{min-width:0;overflow:hidden}.nav .btn{flex:none}
+.clist a{overflow-wrap:anywhere}

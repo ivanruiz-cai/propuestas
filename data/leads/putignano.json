@@ -19,5 +19,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 12.3 s, nota 60"
+ "motivo": "Celular: 12.3 s, nota 60",
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "su web no dice el barrio"
+ },
+ "alertas": []
 }

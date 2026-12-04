@@ -19,5 +19,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Web rápida (celular 2.5 s, nota 97)"
+ "motivo": "Web rápida (celular 2.5 s, nota 97)",
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "Villa Urquiza"
+ },
+ "alertas": []
 }

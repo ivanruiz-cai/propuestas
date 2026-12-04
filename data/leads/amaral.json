@@ -5,5 +5,6 @@
  "web": "https://www.amaral.com.ar/",
  "whatsapp": "",
  "estado": "sin_web",
- "motivo": "La web no abre: RemoteDisconnected"
+ "motivo": "La web no abre: RemoteDisconnected",
+ "alertas": []
 }

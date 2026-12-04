@@ -19,5 +19,10 @@
   },
   "fecha": "2026-12-02"
  },
- "a_medida": false
+ "a_medida": false,
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "su web no dice el barrio"
+ },
+ "alertas": []
 }

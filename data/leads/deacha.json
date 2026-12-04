@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Fuera de zona: Florida, Vicente López"
+ "motivo": "Fuera de zona: Florida, Vicente López",
+ "zona": {
+  "veredicto": "fuera",
+  "detalle": "san isidro"
+ },
+ "alertas": []
 }

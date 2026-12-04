@@ -5,7 +5,7 @@
  "web": "http://escribaniatorraca.com/",
  "whatsapp": "5492976257073",
  "rubro": "escribania",
- "estado": "califica",
+ "estado": "descartado",
  "host": "escribaniatorraca.com",
  "antes": {
   "mob": {
@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-04"
  },
- "motivo": "Celular: 23.6 s, nota 60"
+ "motivo": "Fuera de zona: Comodoro Rivadavia, Chubut",
+ "zona": {
+  "veredicto": "fuera",
+  "detalle": "comodoro rivadavia"
+ },
+ "alertas": []
 }

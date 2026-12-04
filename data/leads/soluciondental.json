@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Celular: 20.8 s, nota 35"
+ "motivo": "Celular: 20.8 s, nota 35",
+ "zona": {
+  "veredicto": "ok",
+  "detalle": "Palermo"
+ },
+ "alertas": []
 }

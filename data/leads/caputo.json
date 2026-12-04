@@ -20,5 +20,10 @@
   },
   "fecha": "2026-12-03"
  },
- "motivo": "Fuera de zona: Hipólito Yrigoyen 1116 (Monserrat)"
+ "motivo": "Fuera de zona: Hipólito Yrigoyen 1116 (Monserrat)",
+ "zona": {
+  "veredicto": "fuera",
+  "detalle": "hipolito yrigoyen 1116 (centro)"
+ },
+ "alertas": []
 }
