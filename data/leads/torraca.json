@@ -1,0 +1,24 @@
+{
+ "slug": "torraca",
+ "nombre": "Escribanía Torraca",
+ "barrio": "",
+ "web": "http://escribaniatorraca.com/",
+ "whatsapp": "5492976257073",
+ "rubro": "escribania",
+ "estado": "califica",
+ "host": "escribaniatorraca.com",
+ "antes": {
+  "mob": {
+   "s": 23.6,
+   "nota": 60,
+   "cls": 0
+  },
+  "desk": {
+   "s": 3.6,
+   "nota": 79,
+   "cls": 0.027
+  },
+  "fecha": "2026-12-04"
+ },
+ "motivo": "Celular: 23.6 s, nota 60"
+}

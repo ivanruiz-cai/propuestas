@@ -1,0 +1,10 @@
+{
+ "slug": "roa",
+ "nombre": "Escribanía Roa",
+ "barrio": "",
+ "web": "https://escribaniaroa.com.ar/",
+ "whatsapp": "",
+ "rubro": "escribania",
+ "estado": "sin_web",
+ "motivo": "La web no abre: URLError"
+}

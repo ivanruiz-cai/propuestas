@@ -1,0 +1,10 @@
+{
+ "slug": "featherston",
+ "nombre": "Escribanía Featherston",
+ "barrio": "",
+ "web": "https://escribaniaf.com/",
+ "whatsapp": "",
+ "rubro": "escribania",
+ "estado": "sin_web",
+ "motivo": "La web no abre: URLError"
+}
