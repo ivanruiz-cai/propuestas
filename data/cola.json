@@ -762,5 +762,29 @@
   "barrio": "",
   "web": "https://estudioassad.com.ar/",
   "rubro": "abogados"
+ },
+ {
+  "slug": "roa",
+  "nombre": "Escribanía Roa",
+  "barrio": "",
+  "web": "https://escribaniaroa.com.ar/"
+ },
+ {
+  "slug": "featherston",
+  "nombre": "Escribanía Featherston",
+  "barrio": "",
+  "web": "https://escribaniaf.com/"
+ },
+ {
+  "slug": "drucaroffrivero",
+  "nombre": "Escribanía Drucaroff Rivero",
+  "barrio": "",
+  "web": "http://www.escribaniarivero.com.ar/"
+ },
+ {
+  "slug": "torraca",
+  "nombre": "Escribanía Torraca",
+  "barrio": "",
+  "web": "http://escribaniatorraca.com/"
  }
 ]
