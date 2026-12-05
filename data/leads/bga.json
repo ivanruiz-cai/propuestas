@@ -9,8 +9,12 @@
  "host": "bgaodontologia.com.ar",
  "antes": {
   "mob": null,
-  "desk": null,
-  "fecha": "2026-12-04"
+  "desk": {
+   "s": 0.6,
+   "nota": 89,
+   "cls": 0.012
+  },
+  "fecha": "2026-12-05"
  },
  "motivo": "No se pudo medir; se reintenta",
  "zona": {

@@ -1,0 +1,29 @@
+{
+ "slug": "peral",
+ "nombre": "Escribanía Peral",
+ "barrio": "",
+ "web": "https://escribaniaperal.com.ar/",
+ "whatsapp": "5492664464092",
+ "rubro": "escribania",
+ "estado": "descartado",
+ "host": "escribaniaperal.com.ar",
+ "zona": {
+  "veredicto": "revisar",
+  "detalle": "su web no dice el barrio"
+ },
+ "alertas": [],
+ "antes": {
+  "mob": {
+   "s": 3.8,
+   "nota": 86,
+   "cls": 0
+  },
+  "desk": {
+   "s": 0.5,
+   "nota": 100,
+   "cls": 0.0
+  },
+  "fecha": "2026-12-05"
+ },
+ "motivo": "Web rápida (celular 3.8 s, nota 86)"
+}

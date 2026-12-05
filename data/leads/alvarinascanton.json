@@ -1,0 +1,31 @@
+{
+ "slug": "alvarinascanton",
+ "nombre": "Escribanía Alvariñas Cantón - Lautz - Catalá - Nizzoli",
+ "barrio": "",
+ "web": "https://escribania-ac.com.ar/",
+ "whatsapp": "5491155265203",
+ "rubro": "escribania",
+ "estado": "califica",
+ "host": "escribania-ac.com.ar",
+ "zona": {
+  "veredicto": "revisar",
+  "detalle": "su web no dice el barrio"
+ },
+ "alertas": [
+  "Revisar zona: su web no dice el barrio"
+ ],
+ "antes": {
+  "mob": {
+   "s": 5.4,
+   "nota": 76,
+   "cls": 0
+  },
+  "desk": {
+   "s": 1.1,
+   "nota": 96,
+   "cls": 0
+  },
+  "fecha": "2026-12-05"
+ },
+ "motivo": "Celular: 5.4 s, nota 76"
+}

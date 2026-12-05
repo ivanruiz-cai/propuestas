@@ -1,0 +1,31 @@
+{
+ "slug": "rosato",
+ "nombre": "Escribanía Paula Rosato",
+ "barrio": "",
+ "web": "https://escribanapaularosato.com/",
+ "whatsapp": "5491171212424",
+ "rubro": "escribania",
+ "estado": "califica",
+ "host": "escribanapaularosato.com",
+ "zona": {
+  "veredicto": "revisar",
+  "detalle": "su web no dice el barrio"
+ },
+ "alertas": [
+  "Revisar zona: su web no dice el barrio"
+ ],
+ "antes": {
+  "mob": {
+   "s": 5.3,
+   "nota": 69,
+   "cls": 0
+  },
+  "desk": {
+   "s": 1.5,
+   "nota": 69,
+   "cls": 0.001
+  },
+  "fecha": "2026-12-05"
+ },
+ "motivo": "Celular: 5.3 s, nota 69"
+}

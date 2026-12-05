@@ -1,0 +1,29 @@
+{
+ "slug": "llinas",
+ "nombre": "Escribanía González Llinas",
+ "barrio": "",
+ "web": "http://www.escribaniallinas.com.ar/",
+ "whatsapp": "5491155023943",
+ "rubro": "escribania",
+ "estado": "descartado",
+ "host": "escribaniallinas.com.ar",
+ "zona": {
+  "veredicto": "revisar",
+  "detalle": "su web no dice el barrio"
+ },
+ "alertas": [],
+ "antes": {
+  "mob": {
+   "s": 2.1,
+   "nota": 97,
+   "cls": 0.022
+  },
+  "desk": {
+   "s": 0.6,
+   "nota": 86,
+   "cls": 0.006
+  },
+  "fecha": "2026-12-05"
+ },
+ "motivo": "Web rápida (celular 2.1 s, nota 97)"
+}
