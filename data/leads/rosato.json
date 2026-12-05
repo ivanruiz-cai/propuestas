@@ -5,15 +5,13 @@
  "web": "https://escribanapaularosato.com/",
  "whatsapp": "5491171212424",
  "rubro": "escribania",
- "estado": "califica",
+ "estado": "descartado",
  "host": "escribanapaularosato.com",
  "zona": {
-  "veredicto": "revisar",
-  "detalle": "su web no dice el barrio"
+  "veredicto": "fuera",
+  "detalle": "valle 1108 (caballito)"
  },
- "alertas": [
-  "Revisar zona: su web no dice el barrio"
- ],
+ "alertas": [],
  "antes": {
   "mob": {
    "s": 5.3,
@@ -27,5 +25,5 @@
   },
   "fecha": "2026-12-05"
  },
- "motivo": "Celular: 5.3 s, nota 69"
+ "motivo": "Fuera de zona: Valle 1108 (Caballito)"
 }

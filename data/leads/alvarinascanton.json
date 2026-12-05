@@ -5,15 +5,13 @@
  "web": "https://escribania-ac.com.ar/",
  "whatsapp": "5491155265203",
  "rubro": "escribania",
- "estado": "califica",
+ "estado": "descartado",
  "host": "escribania-ac.com.ar",
  "zona": {
-  "veredicto": "revisar",
-  "detalle": "su web no dice el barrio"
+  "veredicto": "fuera",
+  "detalle": "dr. ricardo rojas 401 (retiro)"
  },
- "alertas": [
-  "Revisar zona: su web no dice el barrio"
- ],
+ "alertas": [],
  "antes": {
   "mob": {
    "s": 5.4,
@@ -27,5 +25,5 @@
   },
   "fecha": "2026-12-05"
  },
- "motivo": "Celular: 5.4 s, nota 76"
+ "motivo": "Fuera de zona: Dr. Ricardo Rojas 401 (Retiro / Catalinas)"
 }
