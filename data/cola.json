@@ -786,5 +786,33 @@
   "nombre": "Escribanía Torraca",
   "barrio": "",
   "web": "http://escribaniatorraca.com/"
+ },
+ {
+  "slug": "peral",
+  "nombre": "Escribanía Peral",
+  "barrio": "",
+  "web": "https://escribaniaperal.com.ar/",
+  "rubro": "escribania"
+ },
+ {
+  "slug": "llinas",
+  "nombre": "Escribanía González Llinas",
+  "barrio": "",
+  "web": "http://www.escribaniallinas.com.ar/",
+  "rubro": "escribania"
+ },
+ {
+  "slug": "alvarinascanton",
+  "nombre": "Escribanía Alvariñas Cantón - Lautz - Catalá - Nizzoli",
+  "barrio": "",
+  "web": "https://escribania-ac.com.ar/",
+  "rubro": "escribania"
+ },
+ {
+  "slug": "rosato",
+  "nombre": "Escribanía Paula Rosato",
+  "barrio": "",
+  "web": "https://escribanapaularosato.com/",
+  "rubro": "escribania"
  }
 ]
