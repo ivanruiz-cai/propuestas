@@ -1,0 +1,16 @@
+{
+ "slug": "garciacecilia",
+ "nombre": "Escribana Cecilia R. García",
+ "barrio": "",
+ "web": "http://escribanagarcia.com.ar/",
+ "whatsapp": "",
+ "rubro": "escribania",
+ "estado": "descartado",
+ "host": "escribanagarcia.com.ar",
+ "zona": {
+  "veredicto": "revisar",
+  "detalle": "su web no dice el barrio"
+ },
+ "alertas": [],
+ "motivo": "Sin WhatsApp"
+}
