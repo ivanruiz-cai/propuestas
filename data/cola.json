@@ -1,832 +1,832 @@
 [
-  {
-    "slug": "romero-pierri",
-    "nombre": "Escribanía Paurici & Romero Pierri",
-    "barrio": "Belgrano",
-    "web": "https://escribaniaromeropierri.com/",
-    "whatsapp": "5491147770089"
-  },
-  {
-    "slug": "estudio-fyv",
-    "nombre": "Estudio F&V",
-    "barrio": "Belgrano",
-    "web": "https://estudiofyv.com.ar/",
-    "whatsapp": "5491153462954"
-  },
-  {
-    "slug": "sivilo",
-    "nombre": "Escribanía Federico Sivilo",
-    "barrio": "Belgrano",
-    "web": "https://escribania-sivilo.webflow.io/",
-    "whatsapp": "5491170505410"
-  },
-  {
-    "slug": "corvalan-olivera",
-    "nombre": "Escribanía Corvalán Olivera",
-    "barrio": "Belgrano",
-    "web": "https://corvalanescribania.com/",
-    "whatsapp": "5491166932133"
-  },
-  {
-    "slug": "hdb-escribanas",
-    "nombre": "HD.B Escribanas",
-    "barrio": "Belgrano",
-    "web": "https://escribaniahdb.com.ar/",
-    "whatsapp": "5491123991738"
-  },
-  {
-    "slug": "psescribanas",
-    "nombre": "PS Escribanas y Abogadas",
-    "barrio": "Belgrano",
-    "web": "https://psescribanas.ar/",
-    "whatsapp": "5491139562627"
-  },
-  {
-    "slug": "picasso",
-    "nombre": "Picasso & Asociados",
-    "barrio": "Belgrano",
-    "web": "https://escpicasso.com.ar/",
-    "whatsapp": "5491123956811"
-  },
-  {
-    "slug": "carolinafernandez",
-    "nombre": "Escribana Carolina Fernandez",
-    "barrio": "Belgrano",
-    "web": "https://escribaniacf.com.ar/",
-    "whatsapp": "5491165966596"
-  },
-  {
-    "slug": "muntaner",
-    "nombre": "Escribania Muntaner",
-    "barrio": "Palermo",
-    "web": "https://muntaner.com.ar/",
-    "whatsapp": "5491124649279"
-  },
-  {
-    "slug": "ovejerolopez",
-    "nombre": "Escribania Ovejero Lopez",
-    "barrio": "Palermo",
-    "web": "https://www.escribaniaovejerolopez.com.ar/",
-    "whatsapp": "5491158856031"
-  },
-  {
-    "slug": "alvarezglogger",
-    "nombre": "Escribania Alvarez Glogger",
-    "barrio": "Palermo",
-    "web": "https://escribaniahda.com.ar/",
-    "whatsapp": "5491152632005"
-  },
-  {
-    "slug": "folcosilbert",
-    "nombre": "Escribania Folco & Silbert",
-    "barrio": "Belgrano",
-    "web": "https://escribaniafolcosil.wixsite.com/my-site",
-    "whatsapp": "5491138330191"
-  },
-  {
-    "slug": "nieva",
-    "nombre": "Escribania Nieva",
-    "barrio": "Palermo",
-    "web": "https://escribanianieva.wixsite.com/escribania",
-    "whatsapp": "5491133120965"
-  },
-  {
-    "slug": "marianobecerra",
-    "nombre": "Escribania Mariano Becerra",
-    "barrio": "Palermo",
-    "web": "https://escribaniamarianobecerra.com/",
-    "whatsapp": "5491164217003"
-  },
-  {
-    "slug": "gilnemirovsky",
-    "nombre": "Escribania Gil-Nemirovsky",
-    "barrio": "Palermo",
-    "web": "https://escribaniagilnemirovsky.com.ar/",
-    "whatsapp": "5491126123891"
-  },
-  {
-    "slug": "abascal",
-    "nombre": "Escribania Abascal",
-    "barrio": "Belgrano/Nunez",
-    "web": "https://escribaniaabascal.com.ar/",
-    "whatsapp": "5491132993244"
-  },
-  {
-    "slug": "ratzer",
-    "nombre": "Escribania Ratzer",
-    "barrio": "Villa Crespo",
-    "web": "https://escribaniaratzer.com.ar/",
-    "whatsapp": "5491132816971"
-  },
-  {
-    "slug": "osswald",
-    "nombre": "Escribania Sandra Osswald",
-    "barrio": "Belgrano",
-    "web": "https://escribaniaosswald.com.ar/",
-    "whatsapp": "541121793675"
-  },
-  {
-    "slug": "assettabouza",
-    "nombre": "Escribania Assetta Bouza",
-    "barrio": "Palermo",
-    "web": "https://assettabouza.com.ar/",
-    "whatsapp": "5491135018513"
-  },
-  {
-    "slug": "fercortez",
-    "nombre": "Escribania Fernanda Cortez",
-    "barrio": "Belgrano",
-    "web": "https://escribanafercortez.com/",
-    "whatsapp": "5491134702905"
-  },
-  {
-    "slug": "reyes",
-    "nombre": "Escribania Marcela Reyes",
-    "barrio": "Belgrano",
-    "web": "https://escribaniareyes.com.ar/",
-    "whatsapp": "5491130632547"
-  },
-  {
-    "slug": "charlin",
-    "nombre": "Escribania Nora Charlin",
-    "barrio": "Palermo",
-    "web": "http://www.escribaniacharlin.com.ar/",
-    "whatsapp": "5491132476013"
-  },
-  {
-    "slug": "fg",
-    "nombre": "Escribanía FG",
-    "barrio": "Belgrano",
-    "web": "https://escribaniafg.com/"
-  },
-  {
-    "slug": "serebrisky",
-    "nombre": "Escribanía Serebrisky",
-    "barrio": "Belgrano",
-    "web": "https://www.escribaniaserebrisky.com/"
-  },
-  {
-    "slug": "bubisfirpo",
-    "nombre": "Escribanía Bubis-Firpo",
-    "barrio": "Belgrano",
-    "web": "https://www.estudio-firpo.com.ar/"
-  },
-  {
-    "slug": "cerianileyria",
-    "nombre": "Escribanía Ceriani, Leyria & Novaro",
-    "barrio": "Belgrano",
-    "web": "https://cerianicernadasleyrianovaro.com/"
-  },
-  {
-    "slug": "putignano",
-    "nombre": "Escribanía Virginia Putignano",
-    "barrio": "Palermo",
-    "web": "https://escribaniavp.com/"
-  },
-  {
-    "slug": "crespo",
-    "nombre": "Escribanía Crespo",
-    "barrio": "Palermo",
-    "web": "https://escribaniacrespo.com.ar/"
-  },
-  {
-    "slug": "cabuli",
-    "nombre": "Escribanía Cabuli Vecslir",
-    "barrio": "Palermo",
-    "web": "https://ecabuli.com.ar/"
-  },
-  {
-    "slug": "vg",
-    "nombre": "VG Escribanía",
-    "barrio": "Palermo",
-    "web": "https://vgescribania.com.ar/"
-  },
-  {
-    "slug": "copesscarano",
-    "nombre": "Escribanía Victoria Copes Scarano",
-    "barrio": "Palermo",
-    "web": "https://www.escribaniavictoriacopesscarano.com/"
-  },
-  {
-    "slug": "ruedayrueda",
-    "nombre": "Escribanía Rueda & Rueda",
-    "barrio": "Palermo",
-    "web": "https://ruedayrueda.com.ar/"
-  },
-  {
-    "slug": "dagostino",
-    "nombre": "Escribanía D'Agostino",
-    "barrio": "Núñez",
-    "web": "https://estudiokrell.blogspot.com/"
-  },
-  {
-    "slug": "caballero",
-    "nombre": "Caballero Escribanos",
-    "barrio": "Núñez",
-    "web": "https://www.caballeroescribanos.com/"
-  },
-  {
-    "slug": "amaral",
-    "nombre": "Escribanía Amaral",
-    "barrio": "Núñez",
-    "web": "https://www.amaral.com.ar/"
-  },
-  {
-    "slug": "canzani",
-    "nombre": "Escribanía C.C.",
-    "barrio": "Núñez",
-    "web": "https://escribaniacanzani.com/"
-  },
-  {
-    "slug": "salierno",
-    "nombre": "Escribanía Salierno",
-    "barrio": "Núñez",
-    "web": "https://escribaniasalierno.com.ar/"
-  },
-  {
-    "slug": "galdismith",
-    "nombre": "Escribanía Galdi & Smith",
-    "barrio": "Núñez",
-    "web": "https://www.escribaniasmith.com.ar/"
-  },
-  {
-    "slug": "solaribarrios",
-    "nombre": "Escribanía Solari Barrios",
-    "barrio": "Belgrano",
-    "web": "https://www.escribaniasolaribarrios.com.ar/"
-  },
-  {
-    "slug": "rodriguezpareja",
-    "nombre": "Escribanía Rodríguez Pareja",
-    "barrio": "Núñez",
-    "web": "https://escribaniarodriguez.com.ar/"
-  },
-  {
-    "slug": "vildosola",
-    "nombre": "Escribanía Vildósola",
-    "barrio": "Palermo",
-    "web": "https://www.escribaniavildosola.com.ar/"
-  },
-  {
-    "slug": "manganaro",
-    "nombre": "Escribanía Manganaro",
-    "barrio": "Palermo",
-    "web": "https://escribania.ar/"
-  },
-  {
-    "slug": "martinmata",
-    "nombre": "Escribanía Verónica Martín y Mata",
-    "barrio": "Belgrano",
-    "web": "https://www.escribaniavmartinmata.com.ar/"
-  },
-  {
-    "slug": "bruh",
-    "nombre": "Escribanía Bruh",
-    "barrio": "Belgrano",
-    "web": "https://www.escribaniaramosmejia.com.ar/"
-  },
-  {
-    "slug": "bmg",
-    "nombre": "Escribanía Berro Madero & Guerrero",
-    "barrio": "Belgrano",
-    "web": "https://www.escribaniabmg.com.ar/"
-  },
-  {
-    "slug": "grillo",
-    "nombre": "Escribanía Grillo",
-    "barrio": "Villa Urquiza",
-    "web": "https://escribaniagrillo.com/"
-  },
-  {
-    "slug": "cirulli",
-    "nombre": "Escribanía Cirulli",
-    "barrio": "Villa Urquiza",
-    "web": "https://www.escribaniacirulli.com.ar/"
-  },
-  {
-    "slug": "busacca",
-    "nombre": "Escribanía Busacca",
-    "barrio": "Recoleta",
-    "web": "https://escribaniabusacca.com.ar/"
-  },
-  {
-    "slug": "zappacosta",
-    "nombre": "Escribana Zappacosta",
-    "barrio": "Villa Urquiza",
-    "web": "https://escribaniaurquiza.com.ar/"
-  },
-  {
-    "slug": "cerof",
-    "nombre": "CEROF Odontología Especializada",
-    "barrio": "Belgrano",
-    "web": "https://clinicacerof.com/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "barneda",
-    "nombre": "Dra. Viviana Barneda",
-    "barrio": "Belgrano",
-    "web": "https://www.vivianabarneda.com/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "belgranostudio",
-    "nombre": "Belgrano Studio Dental",
-    "barrio": "Belgrano",
-    "web": "https://belgranostudiodental.com/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "bga",
-    "nombre": "BGA Odontología",
-    "barrio": "Palermo",
-    "web": "https://www.bgaodontologia.com.ar/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "epelbaum",
-    "nombre": "Odontología Epelbaum",
-    "barrio": "Palermo",
-    "web": "https://epelbaum.com.ar/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "camilarodriguez",
-    "nombre": "Dra. Camila Rodríguez Odontología",
-    "barrio": "Palermo",
-    "web": "https://www.camilarodriguezodontologia.com/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "dhodontologia",
-    "nombre": "DH Odontología",
-    "barrio": "Palermo",
-    "web": "https://www.dhodontologia.com/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "nkdental",
-    "nombre": "NK Estudio Dental",
-    "barrio": "",
-    "web": "https://nkestudiodental.com/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "hansenyordoqui",
-    "nombre": "Hansen Yordoqui Odontología",
-    "barrio": "",
-    "web": "http://www.hansenyordoqui.com/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "chudnovsky",
-    "nombre": "Centro Odontológico Dr. Alexis Chudnovsky",
-    "barrio": "",
-    "web": "https://www.centroach.com/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "odontocentro",
-    "nombre": "Odontocentro",
-    "barrio": "Belgrano",
-    "web": "https://www.odontocentro.com/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "consuldent",
-    "nombre": "Consuldent",
-    "barrio": "",
-    "web": "http://www.consuldent.com.ar/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "sisodental",
-    "nombre": "SISO Dental",
-    "barrio": "",
-    "web": "https://sisodental.com.ar/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "btodontologia",
-    "nombre": "BT Odontología",
-    "barrio": "",
-    "web": "https://www.btodontologia.com/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "odontosalud",
-    "nombre": "Odonto Salud",
-    "barrio": "",
-    "web": "https://odonto-salud.com/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "ciome",
-    "nombre": "CIOME",
-    "barrio": "",
-    "web": "https://ciomeba.com/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "soluciondental",
-    "nombre": "Solución Dental",
-    "barrio": "",
-    "web": "https://soluciondental.com.ar/",
-    "rubro": "odontologia"
-  },
-  {
-    "slug": "drcastro",
-    "nombre": "Estudio Jurídico Dr. Castro & Asociados",
-    "barrio": "",
-    "web": "https://www.estudiodrcastro.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "palermoyasoc",
-    "nombre": "Palermo y Asociados",
-    "barrio": "",
-    "web": "https://www.palermoyasociados.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "mwabogados",
-    "nombre": "Estudio Jurídico MW",
-    "barrio": "",
-    "web": "https://estudiojuridicomw.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "guaita",
-    "nombre": "Estudio Jurídico Guaita & Asoc.",
-    "barrio": "Núñez",
-    "web": "https://aieservicios.wixsite.com/estjuridicoguaita",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "numa",
-    "nombre": "Núñez Martínez Abogados",
-    "barrio": "",
-    "web": "https://abogadosnuma.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "nunezasoc",
-    "nombre": "Estudio Nuñez & Asociados",
-    "barrio": "",
-    "web": "https://www.estudiojuridiconunez.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "vieitez",
-    "nombre": "Gabriela Vieitez",
-    "barrio": "",
-    "web": "https://gabrielavieitez.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "perezballester",
-    "nombre": "Pérez Ballester",
-    "barrio": "",
-    "web": "https://perezballester.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "ejbelgrano",
-    "nombre": "Estudio Jurídico Belgrano",
-    "barrio": "Belgrano",
-    "web": "https://estudio-juridico-abogado-en-belgrano.webnode.page/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "gervasi",
-    "nombre": "Estudio Jurídico Gervasi & Asociados",
-    "barrio": "",
-    "web": "https://www.estudiojuridicogervasi.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "rdm",
-    "nombre": "Estudio Jurídico RDM",
-    "barrio": "",
-    "web": "https://www.estudiordm.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "galvan",
-    "nombre": "Galván Abogados",
-    "barrio": "",
-    "web": "https://galvanabogados.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "jvestudio",
-    "nombre": "J&V Estudio",
-    "barrio": "",
-    "web": "https://www.jvestudio.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "zarate",
-    "nombre": "Estudio Jurídico Zárate",
-    "barrio": "Palermo",
-    "web": "https://www.estudiozarate.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "pellegrini",
-    "nombre": "Estudio Pellegrini",
-    "barrio": "",
-    "web": "https://estudiopellegrini.net/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "chaiman",
-    "nombre": "Estudio Chaiman",
-    "barrio": "",
-    "web": "https://estudiochaiman.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "sanchezferre",
-    "nombre": "Estudio Jurídico Sánchez Ferré",
-    "barrio": "",
-    "web": "https://estudiosanchezferre.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "saavedraabog",
-    "nombre": "Estudio Saavedra Abogados",
-    "barrio": "",
-    "web": "https://www.estudio-saavedra.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "caputo",
-    "nombre": "Escribanía Caputo",
-    "barrio": "",
-    "web": "https://escribaniacaputo.net.ar/",
-    "rubro": "escribania"
-  },
-  {
-    "slug": "vilaplana",
-    "nombre": "Estudio Vilaplana",
-    "barrio": "",
-    "web": "https://estudiovilaplana.com.ar/",
-    "rubro": "escribania"
-  },
-  {
-    "slug": "esparza",
-    "nombre": "Dra. Andrea Esparza",
-    "barrio": "",
-    "web": "https://draandreaesparza.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "levetti",
-    "nombre": "Estudio Jurídico Norberto Levetti",
-    "barrio": "",
-    "web": "https://estudiojuridiconorbertolevetti.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "ayg",
-    "nombre": "AyG Abogados",
-    "barrio": "",
-    "web": "https://www.abogadosayg.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "gdt",
-    "nombre": "GDT Abogados",
-    "barrio": "",
-    "web": "https://gdtabogados.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "cardenas",
-    "nombre": "Cárdenas y Asociados",
-    "barrio": "",
-    "web": "https://www.cardenasyasociados.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "deacha",
-    "nombre": "Estudio de Acha",
-    "barrio": "",
-    "web": "https://abogados.estudiodeacha.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "feito",
-    "nombre": "Feito Abogados",
-    "barrio": "",
-    "web": "https://feitoabogados.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "villaasoc",
-    "nombre": "Villa & Asociados",
-    "barrio": "",
-    "web": "https://www.estudio-villa.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "arabia",
-    "nombre": "Arabia y Asociados",
-    "barrio": "",
-    "web": "https://www.arabiayasociados.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "pasquinelli",
-    "nombre": "Estudio Pasquinelli",
-    "barrio": "",
-    "web": "https://pasquinelli.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "spoltore",
-    "nombre": "Spoltore Maurin Abogados",
-    "barrio": "",
-    "web": "https://spoltoremaurin.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "solucionlegal",
-    "nombre": "Solución Legal Abogados",
-    "barrio": "",
-    "web": "https://solucionlegal.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "duben",
-    "nombre": "Estudio Duben y Asociados",
-    "barrio": "",
-    "web": "https://estudioduben.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "palermoabog",
-    "nombre": "Palermo Abogados",
-    "barrio": "",
-    "web": "https://palermoabogados.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "svyasoc",
-    "nombre": "Salisky, Vaena & Asoc.",
-    "barrio": "Belgrano",
-    "web": "https://svyasociados.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "reinke",
-    "nombre": "Reinke Abogados",
-    "barrio": "",
-    "web": "https://www.reinkeabogados.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "castroabog",
-    "nombre": "Castro Abogados",
-    "barrio": "",
-    "web": "https://www.castro-abogados.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "sanchezorlando",
-    "nombre": "Estudio Sánchez Orlando",
-    "barrio": "",
-    "web": "https://estudiosanchezorlando.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "crg",
-    "nombre": "CRG Abogados",
-    "barrio": "",
-    "web": "https://www.crgabogados.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "allegrone",
-    "nombre": "Estudio Allegrone & Asociados",
-    "barrio": "",
-    "web": "https://www.estudioallegrone.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "previsional",
-    "nombre": "Estudio Previsional Jurídico",
-    "barrio": "",
-    "web": "https://estudioprevisionaljuridico.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "orero",
-    "nombre": "Estudio Jurídico Orero",
-    "barrio": "",
-    "web": "http://estudioorero.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "bfg",
-    "nombre": "Estudio BFG",
-    "barrio": "",
-    "web": "https://estudiobfg.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "egimenez",
-    "nombre": "Estudio Jurídico Giménez",
-    "barrio": "",
-    "web": "https://www.e-gimenez.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "aliciagonzalez",
-    "nombre": "Dra. Alicia González",
-    "barrio": "",
-    "web": "https://aliciagonzalez.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "grimaldi",
-    "nombre": "Grimaldi Briganti",
-    "barrio": "",
-    "web": "https://grimaldibriganti.com/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "assad",
-    "nombre": "Estudio Assad & Asociados",
-    "barrio": "",
-    "web": "https://estudioassad.com.ar/",
-    "rubro": "abogados"
-  },
-  {
-    "slug": "roa",
-    "nombre": "Escribanía Roa",
-    "barrio": "",
-    "web": "https://escribaniaroa.com.ar/"
-  },
-  {
-    "slug": "featherston",
-    "nombre": "Escribanía Featherston",
-    "barrio": "",
-    "web": "https://escribaniaf.com/"
-  },
-  {
-    "slug": "drucaroffrivero",
-    "nombre": "Escribanía Drucaroff Rivero",
-    "barrio": "",
-    "web": "http://www.escribaniarivero.com.ar/"
-  },
-  {
-    "slug": "torraca",
-    "nombre": "Escribanía Torraca",
-    "barrio": "",
-    "web": "http://escribaniatorraca.com/"
-  },
-  {
-    "slug": "peral",
-    "nombre": "Escribanía Peral",
-    "barrio": "",
-    "web": "https://escribaniaperal.com.ar/",
-    "rubro": "escribania"
-  },
-  {
-    "slug": "llinas",
-    "nombre": "Escribanía González Llinas",
-    "barrio": "",
-    "web": "http://www.escribaniallinas.com.ar/",
-    "rubro": "escribania"
-  },
-  {
-    "slug": "alvarinascanton",
-    "nombre": "Escribanía Alvariñas Cantón - Lautz - Catalá - Nizzoli",
-    "barrio": "",
-    "web": "https://escribania-ac.com.ar/",
-    "rubro": "escribania"
-  },
-  {
-    "slug": "rosato",
-    "nombre": "Escribanía Paula Rosato",
-    "barrio": "",
-    "web": "https://escribanapaularosato.com/",
-    "rubro": "escribania"
-  },
-  {
-    "slug": "garciacecilia",
-    "nombre": "Escribana Cecilia R. García",
-    "barrio": "",
-    "web": "http://escribanagarcia.com.ar/",
-    "rubro": "escribania"
-  },
-  {
-    "slug": "arribasgandulfo",
-    "nombre": "Escribanía Arribas Gandulfo",
-    "barrio": "",
-    "web": "https://escribania-ag.com/",
-    "rubro": "escribania"
-  }
+ {
+  "slug": "romero-pierri",
+  "nombre": "Escribanía Paurici & Romero Pierri",
+  "barrio": "Belgrano",
+  "web": "https://escribaniaromeropierri.com/",
+  "whatsapp": "5491147770089"
+ },
+ {
+  "slug": "estudio-fyv",
+  "nombre": "Estudio F&V",
+  "barrio": "Belgrano",
+  "web": "https://estudiofyv.com.ar/",
+  "whatsapp": "5491153462954"
+ },
+ {
+  "slug": "sivilo",
+  "nombre": "Escribanía Federico Sivilo",
+  "barrio": "Belgrano",
+  "web": "https://escribania-sivilo.webflow.io/",
+  "whatsapp": "5491170505410"
+ },
+ {
+  "slug": "corvalan-olivera",
+  "nombre": "Escribanía Corvalán Olivera",
+  "barrio": "Belgrano",
+  "web": "https://corvalanescribania.com/",
+  "whatsapp": "5491166932133"
+ },
+ {
+  "slug": "hdb-escribanas",
+  "nombre": "HD.B Escribanas",
+  "barrio": "Belgrano",
+  "web": "https://escribaniahdb.com.ar/",
+  "whatsapp": "5491123991738"
+ },
+ {
+  "slug": "psescribanas",
+  "nombre": "PS Escribanas y Abogadas",
+  "barrio": "Belgrano",
+  "web": "https://psescribanas.ar/",
+  "whatsapp": "5491139562627"
+ },
+ {
+  "slug": "picasso",
+  "nombre": "Picasso & Asociados",
+  "barrio": "Belgrano",
+  "web": "https://escpicasso.com.ar/",
+  "whatsapp": "5491123956811"
+ },
+ {
+  "slug": "carolinafernandez",
+  "nombre": "Escribana Carolina Fernandez",
+  "barrio": "Belgrano",
+  "web": "https://escribaniacf.com.ar/",
+  "whatsapp": "5491165966596"
+ },
+ {
+  "slug": "muntaner",
+  "nombre": "Escribania Muntaner",
+  "barrio": "Palermo",
+  "web": "https://muntaner.com.ar/",
+  "whatsapp": "5491124649279"
+ },
+ {
+  "slug": "ovejerolopez",
+  "nombre": "Escribania Ovejero Lopez",
+  "barrio": "Palermo",
+  "web": "https://www.escribaniaovejerolopez.com.ar/",
+  "whatsapp": "5491158856031"
+ },
+ {
+  "slug": "alvarezglogger",
+  "nombre": "Escribania Alvarez Glogger",
+  "barrio": "Palermo",
+  "web": "https://escribaniahda.com.ar/",
+  "whatsapp": "5491152632005"
+ },
+ {
+  "slug": "folcosilbert",
+  "nombre": "Escribania Folco & Silbert",
+  "barrio": "Belgrano",
+  "web": "https://escribaniafolcosil.wixsite.com/my-site",
+  "whatsapp": "5491138330191"
+ },
+ {
+  "slug": "nieva",
+  "nombre": "Escribania Nieva",
+  "barrio": "Palermo",
+  "web": "https://escribanianieva.wixsite.com/escribania",
+  "whatsapp": "5491133120965"
+ },
+ {
+  "slug": "marianobecerra",
+  "nombre": "Escribania Mariano Becerra",
+  "barrio": "Palermo",
+  "web": "https://escribaniamarianobecerra.com/",
+  "whatsapp": "5491164217003"
+ },
+ {
+  "slug": "gilnemirovsky",
+  "nombre": "Escribania Gil-Nemirovsky",
+  "barrio": "Palermo",
+  "web": "https://escribaniagilnemirovsky.com.ar/",
+  "whatsapp": "5491126123891"
+ },
+ {
+  "slug": "abascal",
+  "nombre": "Escribania Abascal",
+  "barrio": "Belgrano/Nunez",
+  "web": "https://escribaniaabascal.com.ar/",
+  "whatsapp": "5491132993244"
+ },
+ {
+  "slug": "ratzer",
+  "nombre": "Escribania Ratzer",
+  "barrio": "Villa Crespo",
+  "web": "https://escribaniaratzer.com.ar/",
+  "whatsapp": "5491132816971"
+ },
+ {
+  "slug": "osswald",
+  "nombre": "Escribania Sandra Osswald",
+  "barrio": "Belgrano",
+  "web": "https://escribaniaosswald.com.ar/",
+  "whatsapp": "541121793675"
+ },
+ {
+  "slug": "assettabouza",
+  "nombre": "Escribania Assetta Bouza",
+  "barrio": "Palermo",
+  "web": "https://assettabouza.com.ar/",
+  "whatsapp": "5491135018513"
+ },
+ {
+  "slug": "fercortez",
+  "nombre": "Escribania Fernanda Cortez",
+  "barrio": "Belgrano",
+  "web": "https://escribanafercortez.com/",
+  "whatsapp": "5491134702905"
+ },
+ {
+  "slug": "reyes",
+  "nombre": "Escribania Marcela Reyes",
+  "barrio": "Belgrano",
+  "web": "https://escribaniareyes.com.ar/",
+  "whatsapp": "5491130632547"
+ },
+ {
+  "slug": "charlin",
+  "nombre": "Escribania Nora Charlin",
+  "barrio": "Palermo",
+  "web": "http://www.escribaniacharlin.com.ar/",
+  "whatsapp": "5491132476013"
+ },
+ {
+  "slug": "fg",
+  "nombre": "Escribanía FG",
+  "barrio": "Belgrano",
+  "web": "https://escribaniafg.com/"
+ },
+ {
+  "slug": "serebrisky",
+  "nombre": "Escribanía Serebrisky",
+  "barrio": "Belgrano",
+  "web": "https://www.escribaniaserebrisky.com/"
+ },
+ {
+  "slug": "bubisfirpo",
+  "nombre": "Escribanía Bubis-Firpo",
+  "barrio": "Belgrano",
+  "web": "https://www.estudio-firpo.com.ar/"
+ },
+ {
+  "slug": "cerianileyria",
+  "nombre": "Escribanía Ceriani, Leyria & Novaro",
+  "barrio": "Belgrano",
+  "web": "https://cerianicernadasleyrianovaro.com/"
+ },
+ {
+  "slug": "putignano",
+  "nombre": "Escribanía Virginia Putignano",
+  "barrio": "Palermo",
+  "web": "https://escribaniavp.com/"
+ },
+ {
+  "slug": "crespo",
+  "nombre": "Escribanía Crespo",
+  "barrio": "Palermo",
+  "web": "https://escribaniacrespo.com.ar/"
+ },
+ {
+  "slug": "cabuli",
+  "nombre": "Escribanía Cabuli Vecslir",
+  "barrio": "Palermo",
+  "web": "https://ecabuli.com.ar/"
+ },
+ {
+  "slug": "vg",
+  "nombre": "VG Escribanía",
+  "barrio": "Palermo",
+  "web": "https://vgescribania.com.ar/"
+ },
+ {
+  "slug": "copesscarano",
+  "nombre": "Escribanía Victoria Copes Scarano",
+  "barrio": "Palermo",
+  "web": "https://www.escribaniavictoriacopesscarano.com/"
+ },
+ {
+  "slug": "ruedayrueda",
+  "nombre": "Escribanía Rueda & Rueda",
+  "barrio": "Palermo",
+  "web": "https://ruedayrueda.com.ar/"
+ },
+ {
+  "slug": "dagostino",
+  "nombre": "Escribanía D'Agostino",
+  "barrio": "Núñez",
+  "web": "https://estudiokrell.blogspot.com/"
+ },
+ {
+  "slug": "caballero",
+  "nombre": "Caballero Escribanos",
+  "barrio": "Núñez",
+  "web": "https://www.caballeroescribanos.com/"
+ },
+ {
+  "slug": "amaral",
+  "nombre": "Escribanía Amaral",
+  "barrio": "Núñez",
+  "web": "https://www.amaral.com.ar/"
+ },
+ {
+  "slug": "canzani",
+  "nombre": "Escribanía C.C.",
+  "barrio": "Núñez",
+  "web": "https://escribaniacanzani.com/"
+ },
+ {
+  "slug": "salierno",
+  "nombre": "Escribanía Salierno",
+  "barrio": "Núñez",
+  "web": "https://escribaniasalierno.com.ar/"
+ },
+ {
+  "slug": "galdismith",
+  "nombre": "Escribanía Galdi & Smith",
+  "barrio": "Núñez",
+  "web": "https://www.escribaniasmith.com.ar/"
+ },
+ {
+  "slug": "solaribarrios",
+  "nombre": "Escribanía Solari Barrios",
+  "barrio": "Belgrano",
+  "web": "https://www.escribaniasolaribarrios.com.ar/"
+ },
+ {
+  "slug": "rodriguezpareja",
+  "nombre": "Escribanía Rodríguez Pareja",
+  "barrio": "Núñez",
+  "web": "https://escribaniarodriguez.com.ar/"
+ },
+ {
+  "slug": "vildosola",
+  "nombre": "Escribanía Vildósola",
+  "barrio": "Palermo",
+  "web": "https://www.escribaniavildosola.com.ar/"
+ },
+ {
+  "slug": "manganaro",
+  "nombre": "Escribanía Manganaro",
+  "barrio": "Palermo",
+  "web": "https://escribania.ar/"
+ },
+ {
+  "slug": "martinmata",
+  "nombre": "Escribanía Verónica Martín y Mata",
+  "barrio": "Belgrano",
+  "web": "https://www.escribaniavmartinmata.com.ar/"
+ },
+ {
+  "slug": "bruh",
+  "nombre": "Escribanía Bruh",
+  "barrio": "Belgrano",
+  "web": "https://www.escribaniaramosmejia.com.ar/"
+ },
+ {
+  "slug": "bmg",
+  "nombre": "Escribanía Berro Madero & Guerrero",
+  "barrio": "Belgrano",
+  "web": "https://www.escribaniabmg.com.ar/"
+ },
+ {
+  "slug": "grillo",
+  "nombre": "Escribanía Grillo",
+  "barrio": "Villa Urquiza",
+  "web": "https://escribaniagrillo.com/"
+ },
+ {
+  "slug": "cirulli",
+  "nombre": "Escribanía Cirulli",
+  "barrio": "Villa Urquiza",
+  "web": "https://www.escribaniacirulli.com.ar/"
+ },
+ {
+  "slug": "busacca",
+  "nombre": "Escribanía Busacca",
+  "barrio": "Recoleta",
+  "web": "https://escribaniabusacca.com.ar/"
+ },
+ {
+  "slug": "zappacosta",
+  "nombre": "Escribana Zappacosta",
+  "barrio": "Villa Urquiza",
+  "web": "https://escribaniaurquiza.com.ar/"
+ },
+ {
+  "slug": "cerof",
+  "nombre": "CEROF Odontología Especializada",
+  "barrio": "Belgrano",
+  "web": "https://clinicacerof.com/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "barneda",
+  "nombre": "Dra. Viviana Barneda",
+  "barrio": "Belgrano",
+  "web": "https://www.vivianabarneda.com/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "belgranostudio",
+  "nombre": "Belgrano Studio Dental",
+  "barrio": "Belgrano",
+  "web": "https://belgranostudiodental.com/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "bga",
+  "nombre": "BGA Odontología",
+  "barrio": "Palermo",
+  "web": "https://www.bgaodontologia.com.ar/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "epelbaum",
+  "nombre": "Odontología Epelbaum",
+  "barrio": "Palermo",
+  "web": "https://epelbaum.com.ar/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "camilarodriguez",
+  "nombre": "Dra. Camila Rodríguez Odontología",
+  "barrio": "Palermo",
+  "web": "https://www.camilarodriguezodontologia.com/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "dhodontologia",
+  "nombre": "DH Odontología",
+  "barrio": "Palermo",
+  "web": "https://www.dhodontologia.com/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "nkdental",
+  "nombre": "NK Estudio Dental",
+  "barrio": "",
+  "web": "https://nkestudiodental.com/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "hansenyordoqui",
+  "nombre": "Hansen Yordoqui Odontología",
+  "barrio": "",
+  "web": "http://www.hansenyordoqui.com/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "chudnovsky",
+  "nombre": "Centro Odontológico Dr. Alexis Chudnovsky",
+  "barrio": "",
+  "web": "https://www.centroach.com/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "odontocentro",
+  "nombre": "Odontocentro",
+  "barrio": "Belgrano",
+  "web": "https://www.odontocentro.com/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "consuldent",
+  "nombre": "Consuldent",
+  "barrio": "",
+  "web": "http://www.consuldent.com.ar/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "sisodental",
+  "nombre": "SISO Dental",
+  "barrio": "",
+  "web": "https://sisodental.com.ar/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "btodontologia",
+  "nombre": "BT Odontología",
+  "barrio": "",
+  "web": "https://www.btodontologia.com/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "odontosalud",
+  "nombre": "Odonto Salud",
+  "barrio": "",
+  "web": "https://odonto-salud.com/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "ciome",
+  "nombre": "CIOME",
+  "barrio": "",
+  "web": "https://ciomeba.com/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "soluciondental",
+  "nombre": "Solución Dental",
+  "barrio": "",
+  "web": "https://soluciondental.com.ar/",
+  "rubro": "odontologia"
+ },
+ {
+  "slug": "drcastro",
+  "nombre": "Estudio Jurídico Dr. Castro & Asociados",
+  "barrio": "",
+  "web": "https://www.estudiodrcastro.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "palermoyasoc",
+  "nombre": "Palermo y Asociados",
+  "barrio": "",
+  "web": "https://www.palermoyasociados.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "mwabogados",
+  "nombre": "Estudio Jurídico MW",
+  "barrio": "",
+  "web": "https://estudiojuridicomw.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "guaita",
+  "nombre": "Estudio Jurídico Guaita & Asoc.",
+  "barrio": "Núñez",
+  "web": "https://aieservicios.wixsite.com/estjuridicoguaita",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "numa",
+  "nombre": "Núñez Martínez Abogados",
+  "barrio": "",
+  "web": "https://abogadosnuma.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "nunezasoc",
+  "nombre": "Estudio Nuñez & Asociados",
+  "barrio": "",
+  "web": "https://www.estudiojuridiconunez.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "vieitez",
+  "nombre": "Gabriela Vieitez",
+  "barrio": "",
+  "web": "https://gabrielavieitez.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "perezballester",
+  "nombre": "Pérez Ballester",
+  "barrio": "",
+  "web": "https://perezballester.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "ejbelgrano",
+  "nombre": "Estudio Jurídico Belgrano",
+  "barrio": "Belgrano",
+  "web": "https://estudio-juridico-abogado-en-belgrano.webnode.page/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "gervasi",
+  "nombre": "Estudio Jurídico Gervasi & Asociados",
+  "barrio": "",
+  "web": "https://www.estudiojuridicogervasi.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "rdm",
+  "nombre": "Estudio Jurídico RDM",
+  "barrio": "",
+  "web": "https://www.estudiordm.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "galvan",
+  "nombre": "Galván Abogados",
+  "barrio": "",
+  "web": "https://galvanabogados.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "jvestudio",
+  "nombre": "J&V Estudio",
+  "barrio": "",
+  "web": "https://www.jvestudio.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "zarate",
+  "nombre": "Estudio Jurídico Zárate",
+  "barrio": "Palermo",
+  "web": "https://www.estudiozarate.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "pellegrini",
+  "nombre": "Estudio Pellegrini",
+  "barrio": "",
+  "web": "https://estudiopellegrini.net/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "chaiman",
+  "nombre": "Estudio Chaiman",
+  "barrio": "",
+  "web": "https://estudiochaiman.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "sanchezferre",
+  "nombre": "Estudio Jurídico Sánchez Ferré",
+  "barrio": "",
+  "web": "https://estudiosanchezferre.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "saavedraabog",
+  "nombre": "Estudio Saavedra Abogados",
+  "barrio": "",
+  "web": "https://www.estudio-saavedra.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "caputo",
+  "nombre": "Escribanía Caputo",
+  "barrio": "",
+  "web": "https://escribaniacaputo.net.ar/",
+  "rubro": "escribania"
+ },
+ {
+  "slug": "vilaplana",
+  "nombre": "Estudio Vilaplana",
+  "barrio": "",
+  "web": "https://estudiovilaplana.com.ar/",
+  "rubro": "escribania"
+ },
+ {
+  "slug": "esparza",
+  "nombre": "Dra. Andrea Esparza",
+  "barrio": "",
+  "web": "https://draandreaesparza.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "levetti",
+  "nombre": "Estudio Jurídico Norberto Levetti",
+  "barrio": "",
+  "web": "https://estudiojuridiconorbertolevetti.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "ayg",
+  "nombre": "AyG Abogados",
+  "barrio": "",
+  "web": "https://www.abogadosayg.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "gdt",
+  "nombre": "GDT Abogados",
+  "barrio": "",
+  "web": "https://gdtabogados.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "cardenas",
+  "nombre": "Cárdenas y Asociados",
+  "barrio": "",
+  "web": "https://www.cardenasyasociados.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "deacha",
+  "nombre": "Estudio de Acha",
+  "barrio": "",
+  "web": "https://abogados.estudiodeacha.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "feito",
+  "nombre": "Feito Abogados",
+  "barrio": "",
+  "web": "https://feitoabogados.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "villaasoc",
+  "nombre": "Villa & Asociados",
+  "barrio": "",
+  "web": "https://www.estudio-villa.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "arabia",
+  "nombre": "Arabia y Asociados",
+  "barrio": "",
+  "web": "https://www.arabiayasociados.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "pasquinelli",
+  "nombre": "Estudio Pasquinelli",
+  "barrio": "",
+  "web": "https://pasquinelli.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "spoltore",
+  "nombre": "Spoltore Maurin Abogados",
+  "barrio": "",
+  "web": "https://spoltoremaurin.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "solucionlegal",
+  "nombre": "Solución Legal Abogados",
+  "barrio": "",
+  "web": "https://solucionlegal.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "duben",
+  "nombre": "Estudio Duben y Asociados",
+  "barrio": "",
+  "web": "https://estudioduben.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "palermoabog",
+  "nombre": "Palermo Abogados",
+  "barrio": "",
+  "web": "https://palermoabogados.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "svyasoc",
+  "nombre": "Salisky, Vaena & Asoc.",
+  "barrio": "Belgrano",
+  "web": "https://svyasociados.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "reinke",
+  "nombre": "Reinke Abogados",
+  "barrio": "",
+  "web": "https://www.reinkeabogados.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "castroabog",
+  "nombre": "Castro Abogados",
+  "barrio": "",
+  "web": "https://www.castro-abogados.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "sanchezorlando",
+  "nombre": "Estudio Sánchez Orlando",
+  "barrio": "",
+  "web": "https://estudiosanchezorlando.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "crg",
+  "nombre": "CRG Abogados",
+  "barrio": "",
+  "web": "https://www.crgabogados.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "allegrone",
+  "nombre": "Estudio Allegrone & Asociados",
+  "barrio": "",
+  "web": "https://www.estudioallegrone.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "previsional",
+  "nombre": "Estudio Previsional Jurídico",
+  "barrio": "",
+  "web": "https://estudioprevisionaljuridico.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "orero",
+  "nombre": "Estudio Jurídico Orero",
+  "barrio": "",
+  "web": "http://estudioorero.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "bfg",
+  "nombre": "Estudio BFG",
+  "barrio": "",
+  "web": "https://estudiobfg.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "egimenez",
+  "nombre": "Estudio Jurídico Giménez",
+  "barrio": "",
+  "web": "https://www.e-gimenez.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "aliciagonzalez",
+  "nombre": "Dra. Alicia González",
+  "barrio": "",
+  "web": "https://aliciagonzalez.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "grimaldi",
+  "nombre": "Grimaldi Briganti",
+  "barrio": "",
+  "web": "https://grimaldibriganti.com/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "assad",
+  "nombre": "Estudio Assad & Asociados",
+  "barrio": "",
+  "web": "https://estudioassad.com.ar/",
+  "rubro": "abogados"
+ },
+ {
+  "slug": "roa",
+  "nombre": "Escribanía Roa",
+  "barrio": "",
+  "web": "https://escribaniaroa.com.ar/"
+ },
+ {
+  "slug": "featherston",
+  "nombre": "Escribanía Featherston",
+  "barrio": "",
+  "web": "https://escribaniaf.com/"
+ },
+ {
+  "slug": "drucaroffrivero",
+  "nombre": "Escribanía Drucaroff Rivero",
+  "barrio": "",
+  "web": "http://www.escribaniarivero.com.ar/"
+ },
+ {
+  "slug": "torraca",
+  "nombre": "Escribanía Torraca",
+  "barrio": "",
+  "web": "http://escribaniatorraca.com/"
+ },
+ {
+  "slug": "peral",
+  "nombre": "Escribanía Peral",
+  "barrio": "",
+  "web": "https://escribaniaperal.com.ar/",
+  "rubro": "escribania"
+ },
+ {
+  "slug": "llinas",
+  "nombre": "Escribanía González Llinas",
+  "barrio": "",
+  "web": "http://www.escribaniallinas.com.ar/",
+  "rubro": "escribania"
+ },
+ {
+  "slug": "alvarinascanton",
+  "nombre": "Escribanía Alvariñas Cantón - Lautz - Catalá - Nizzoli",
+  "barrio": "",
+  "web": "https://escribania-ac.com.ar/",
+  "rubro": "escribania"
+ },
+ {
+  "slug": "rosato",
+  "nombre": "Escribanía Paula Rosato",
+  "barrio": "",
+  "web": "https://escribanapaularosato.com/",
+  "rubro": "escribania"
+ },
+ {
+  "slug": "garciacecilia",
+  "nombre": "Escribana Cecilia R. García",
+  "barrio": "",
+  "web": "http://escribanagarcia.com.ar/",
+  "rubro": "escribania"
+ },
+ {
+  "slug": "arribasgandulfo",
+  "nombre": "Escribanía Arribas Gandulfo",
+  "barrio": "",
+  "web": "https://escribania-ag.com/",
+  "rubro": "escribania"
+ }
 ]
