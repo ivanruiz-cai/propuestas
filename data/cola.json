@@ -828,5 +828,19 @@
   "barrio": "",
   "web": "https://escribania-ag.com/",
   "rubro": "escribania"
+ },
+ {
+  "slug": "franchini",
+  "nombre": "Escribanía Franchini",
+  "barrio": "Belgrano",
+  "web": "http://www.franchiniescribania.com",
+  "rubro": "escribania"
+ },
+ {
+  "slug": "rotmistrovsky",
+  "nombre": "Escribanía Beiserman - Rotmistrovsky",
+  "barrio": "Palermo",
+  "web": "https://escribaniarotmi.com.ar/",
+  "rubro": "escribania"
  }
 ]
