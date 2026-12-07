@@ -1,0 +1,10 @@
+{
+ "slug": "franchini",
+ "nombre": "Escribanía Franchini",
+ "barrio": "Belgrano",
+ "web": "http://www.franchiniescribania.com",
+ "whatsapp": "",
+ "rubro": "escribania",
+ "estado": "sin_web",
+ "motivo": "La web no abre: URLError"
+}

@@ -1,0 +1,10 @@
+{
+ "slug": "rotmistrovsky",
+ "nombre": "Escribanía Beiserman - Rotmistrovsky",
+ "barrio": "Palermo",
+ "web": "https://escribaniarotmi.com.ar/",
+ "whatsapp": "",
+ "rubro": "escribania",
+ "estado": "sin_web",
+ "motivo": "La web no abre: URLError"
+}
