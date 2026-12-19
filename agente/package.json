@@ -1,0 +1,12 @@
+{
+  "name": "cai-setter",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "probar": "node --no-warnings test/simular.mjs",
+    "publicar": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

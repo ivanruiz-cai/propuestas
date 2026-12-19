@@ -1,0 +1,25 @@
+# Agente de setteo de CAI Launch (Cloudflare Workers, plan gratis).
+name = "cai-setter"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# Cada 15 minutos: empujones dentro de la ventana gratis, lista de las 9 y reporte de las 20.
+[triggers]
+crons = ["*/15 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cai-setter"
+database_id = "COMPLETAR_CON_EL_ID_QUE_DA_wrangler_d1_create"
+
+[vars]
+# Las dos líneas, por su phone_number_id. "secreto" es el nombre de la clave guardada con `wrangler secret put`.
+LINEAS = '{"COMPLETAR_ID_LINEA_A": {"nombre": "Línea A", "proveedor": "360dialog", "secreto": "WA_CLAVE_A"}, "COMPLETAR_ID_LINEA_B": {"nombre": "Línea B", "proveedor": "360dialog", "secreto": "WA_CLAVE_B"}}'
+LINEA_REPORTES = "COMPLETAR_ID_LINEA_A"
+PLANTILLA_AVISO = "aviso_agente"
+PLANTILLA_IDIOMA = "es_AR"
+PANEL_URL = "https://cai-setter.COMPLETAR.workers.dev/panel"
+
+# Secretos (se cargan con `npx wrangler secret put NOMBRE`, nunca acá):
+# ANTHROPIC_API_KEY, WA_CLAVE_A, WA_CLAVE_B, IVAN_PHONE, WEBHOOK_CLAVE, VERIFY_TOKEN,
+# AGENTE_TOKEN, PANEL_CLAVE y, solo si conectás directo con Meta, APP_SECRET.

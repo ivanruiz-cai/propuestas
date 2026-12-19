@@ -1,0 +1,44 @@
+name: Agente de setteo
+on:
+  push:
+    branches: [main]
+    paths: ["agente/**"]
+  workflow_run:
+    workflows: ["Publicar webs"]
+    types: [completed]
+  schedule:
+    - cron: "40 10 * * *"   # 7:40 de Buenos Aires: carga los leads del día en el agente
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  publicar:
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Probar
+        run: cd fabrica && python3 exportar.py && cd ../agente && node --no-warnings test/simular.mjs
+      - name: Publicar en Cloudflare
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then echo "Falta CLOUDFLARE_API_TOKEN: no se publica"; exit 0; fi
+          cd agente && npm ci --no-audit --no-fund && npx wrangler deploy
+  cargar-leads:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Mandar los leads al agente
+        env:
+          AGENTE_URL: ${{ secrets.AGENTE_URL }}
+          AGENTE_TOKEN: ${{ secrets.AGENTE_TOKEN }}
+        run: |
+          if [ -z "$AGENTE_URL" ]; then echo "Falta AGENTE_URL: el agente todavía no está publicado"; exit 0; fi
+          cd fabrica && python exportar.py
+          curl -sf -X POST "$AGENTE_URL/api/leads" -H "Authorization: Bearer $AGENTE_TOKEN" -H "Content-Type: application/json" --data-binary @../salida/leads.json
