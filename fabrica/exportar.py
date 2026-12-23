@@ -15,7 +15,7 @@ TPL_CAIDA = (ROOT / "fabrica/mensaje_web_caida.txt").read_text(encoding="utf-8")
 BENEFICIO = {
     "escribania": "más clara y rápida, para que quien ya los busca o viene recomendado encuentre sus datos y trámites al instante",
     "abogados": "más clara y rápida, para que quien los busca entienda en qué los pueden ayudar y los contacte fácil",
-    "odontologia": "pensada para que más pacientes los encuentren y les escriban directo",
+    "odontologia": "pensada para que quien los busca pida turno y les escriba directo",
 }
 
 
