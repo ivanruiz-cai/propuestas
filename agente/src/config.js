@@ -3,6 +3,13 @@
 
 export const ZONA_HORARIA = "America/Argentina/Buenos_Aires";
 
+// Marca con la que se presenta el agente. "web" es la página de servicios (si está vacía, no la menciona).
+export const MARCA = { nombre: "Glaink", web: "" };
+
+// Horario en que el agente responde (hora de Buenos Aires). Lo que llega fuera de horario
+// se contesta a la mañana, apenas abre, dentro de la ventana gratis de 24 h.
+export const HORARIO = { desde: 9, hasta: 22 };
+
 // Precios que el agente puede decir. Cambialos acá y volvé a publicar el agente.
 export const PRECIOS = {
   base: {

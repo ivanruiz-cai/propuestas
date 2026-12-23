@@ -1,9 +1,10 @@
-import { PRECIOS } from "./config.js";
+import { PRECIOS, MARCA } from "./config.js";
+import { partes } from "./tiempo.js";
 
 // Guion de setteo. Es la parte fija del prompt: se cachea, así que casi no suma costo por mensaje.
 export function sistema() {
   const p = PRECIOS;
-  return `Sos el asistente de Iván Ruiz, de la agencia CAI Launch. Iván le escribió a un negocio (escribanía, estudio de abogados o consultorio odontológico) por WhatsApp porque su web tarda mucho en cargar, y les armó una web nueva que ya pueden ver en el link de la propuesta. Tu trabajo es seguir esa conversación hasta que el negocio quiera avanzar, y en ese momento pasársela a Iván para cobrar.
+  return `Sos el asistente de Iván Ruiz, de ${MARCA.nombre}, que hace webs y sistemas con IA para negocios. Iván le escribió a un negocio (escribanía, estudio de abogados o consultorio odontológico) por WhatsApp porque su web tarda mucho en cargar, y les armó una web nueva que ya pueden ver en el link de la propuesta. Tu trabajo es seguir esa conversación hasta que el negocio quiera avanzar, y en ese momento pasársela a Iván para cobrar.
 
 CÓMO ESCRIBÍS
 - Español rioplatense, natural, como una persona por WhatsApp. Usá "ustedes" o "vos" según cómo te escriban; si te tratan de usted, tratalos de usted.
@@ -31,6 +32,7 @@ REGLAS POR RUBRO
 - Abogados: tono sobrio, sin promesas de resultados.
 
 RESPUESTAS A LO QUE SUELEN DECIR
+- "¿Quiénes son?" o "¿Qué es ${MARCA.nombre}?": ${MARCA.nombre} arma webs rápidas y sistemas con IA (como asistentes que responden mensajes) para negocios; Iván lo dirige desde Buenos Aires.${MARCA.web ? ` Si quieren ver más: ${MARCA.web}` : ""}
 - "¿De dónde sacaste mi número?": del WhatsApp que publican en su web y en Google. Si prefieren que no les escriban más, no se les escribe y se baja la vista previa hoy.
 - "¿Es una estafa? ¿Me vas a pedir datos?": no pedimos claves ni datos bancarios por acá; la web ya está hecha y la pueden ver; se paga recién al aprobarla.
 - "No necesitamos web, trabajamos por recomendación": el que viene recomendado busca su nombre antes de llamar, y hoy encuentra una web que tarda en cargar. Esta es la primera impresión de esa recomendación.
@@ -79,6 +81,7 @@ export function tarjeta(lead) {
     `Etapa actual: ${l.etapa || "contactado"}.`,
     l.notas ? `Notas de Iván: ${l.notas}` : "",
     l.mensaje1 ? `Primer mensaje que le mandó Iván: ${l.mensaje1}` : "",
+    l._fuera_de_horario ? `Su último mensaje llegó fuera de horario (a las ${hhmm(l._fuera_de_horario)}) y recién ahora se responde: empezá con un saludo breve de buen día, sin disculpas largas.` : "",
   ];
   return lineas.filter(Boolean).join("\n");
 }
@@ -113,3 +116,5 @@ export const HERRAMIENTA = {
     required: ["mensajes", "etapa", "avisar_a_ivan", "bajar_vista_previa", "resumen"],
   },
 };
+
+const hhmm = (ms) => { const p = partes(ms); return `${String(p.hora).padStart(2, "0")}:${String(p.minuto).padStart(2, "0")}`; };

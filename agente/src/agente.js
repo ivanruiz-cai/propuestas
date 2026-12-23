@@ -1,9 +1,11 @@
-import { PAUSA_SI_ESCRIBE_IVAN_HORAS } from "./config.js";
+import { PAUSA_SI_ESCRIBE_IVAN_HORAS, HORARIO } from "./config.js";
 import { ahora, clave, lead, leadPorSlug, actualizar, cambiarEtapa, guardarMensaje, evento, getEstado, setEstado, historial } from "./db.js";
-import { enviarTexto, enviarPlantilla, leidoYEscribiendo, lineaPorDefecto, linkWa } from "./whatsapp.js";
+import { enviarTexto, enviarPlantilla, leidoYEscribiendo, lineaPorDefecto, linkWa, recordarContactoMc } from "./whatsapp.js";
 import { decidir } from "./claude.js";
 import { reporteDia, listaRecontactos, ayuda, fichaLead } from "./reportes.js";
-import { HORA } from "./tiempo.js";
+import { HORA, partes } from "./tiempo.js";
+
+export const enHorario = (ms = Date.now()) => { const h = partes(ms).hora; return h >= HORARIO.desde && h < HORARIO.hasta; };
 
 const dormir = (ms) => new Promise((r) => setTimeout(r, ms));
 const esIvan = (env, phone) => env.IVAN_PHONE && clave(phone) === clave(env.IVAN_PHONE);
@@ -15,6 +17,7 @@ export async function procesar(env, ev) {
   }
   if (ev.tipo === "eco") return eco(env, ev);
   if (ev.tipo === "entrante") {
+    if (ev.sub) await recordarContactoMc(env, ev.lineaId, ev.de, ev.sub);
     if (esIvan(env, ev.de)) return comandoIvan(env, ev);
     return entrante(env, ev);
   }
@@ -56,6 +59,12 @@ async function entrante(env, ev) {
     return;
   }
 
+  // Fuera de horario no se responde: el cron lo contesta apenas abre, dentro de la ventana gratis.
+  if (!enHorario(ev.ts)) {
+    await evento(env, l.clave, "fuera_de_horario", recortar(ev.texto, 80));
+    return;
+  }
+
   const linea = l.linea || ev.lineaId || lineaPorDefecto(env);
   await leidoYEscribiendo(env, linea, ev.wamid);
 
@@ -64,9 +73,15 @@ async function entrante(env, ev) {
   const ult = await env.DB.prepare("SELECT wamid FROM mensajes WHERE clave = ? AND dir = 'in' ORDER BY ts DESC, id DESC LIMIT 1").bind(l.clave).first();
   if (ult && ult.wamid !== ev.wamid) return;
 
+  await responder(env, await lead(env, ev.de), linea);
+}
+
+// Decide y manda la respuesta a un lead. La usan el webhook (en el momento) y el cron (lo que llegó de noche).
+export async function responder(env, l, linea, opciones = {}) {
+  await actualizar(env, l.clave, { atendido_in: l.ultimo_in });
   let d;
   try {
-    d = await decidir(env, l);
+    d = await decidir(env, opciones.fueraDeHorario ? { ...l, _fuera_de_horario: l.ultimo_in } : l);
   } catch (e) {
     await evento(env, l.clave, "error", String(e).slice(0, 300));
     await avisarIvan(env, `No pude responderle a ${l.nombre} (${String(e).slice(0, 80)}). Respondé vos: ${linkWa(l.phone, "")}`);
@@ -90,7 +105,7 @@ async function entrante(env, ev) {
   if (d.bajar_vista_previa) avisos.push(`Bajar la vista previa de ${l.nombre} (${l.slug}).`);
   if (d.etapa === "no_contactar") avisos.push(`${l.nombre} pidió que no le escribamos más.`);
   if (d.avisar_a_ivan && d.motivo_aviso && d.etapa !== "listo") avisos.push(`${l.nombre}: ${d.motivo_aviso}`);
-  if (avisos.length) await avisarIvan(env, `${[...new Set(avisos)].join(" ")} Chat: ${linkWa(l.phone, "")}`);
+  if (avisos.length) await avisarIvan(env, `${[...new Set(avisos)].join(" ")} Chat: ${linkWa(l.phone, "")}`, { urgente: d.etapa === "listo" });
 }
 
 // Iván le escribe al agente desde su número personal. Abrir la charla deja la ventana de 24 h abierta: los avisos salen gratis.
@@ -114,6 +129,7 @@ async function comandoIvan(env, ev) {
   else if (c === "suelto") r = await conLead(async (l) => { await actualizar(env, l.clave, { humano_hasta: null }); return `El agente vuelve a responderle a ${l.nombre}.`; });
   else if (["pagado", "publicada", "perdido", "listo"].includes(c)) r = await conLead(async (l) => { await cambiarEtapa(env, l, c); return `${l.nombre}: etapa ${c}.`; });
   else if (c === "nota") r = await conLead(async (l) => { const n = arg.split(":").slice(1).join(":").trim(); await actualizar(env, l.clave, { notas: n }); return `Nota guardada para ${l.nombre}. El agente la va a tener en cuenta.`; });
+  else if (["envie", "envié", "enviados"].includes(c)) r = await marcarEnviados(env, arg);
   else if (c === "pausa") { await setEstado(env, "pausa", "1"); r = "Agente en pausa: no responde a nadie hasta que escribas \"seguir\"."; }
   else if (c === "seguir") { await setEstado(env, "pausa", "0"); r = "El agente vuelve a responder."; }
   else r = ayuda();
@@ -126,9 +142,30 @@ async function comandoIvan(env, ev) {
   for (const parte of partir(r)) await enviarTexto(env, linea, ev.de, parte);
 }
 
-export async function avisarIvan(env, texto) {
+// "envie 10" marca como contactados los 10 primeros sin contactar (mismo orden que el dashboard, por puntaje).
+// "envie chudnovsky picasso" marca esos. Sirve cuando la línea no avisa sola lo que mandaste desde la app.
+async function marcarEnviados(env, arg) {
+  const t = (arg || "").trim().toLowerCase();
+  let lista = [];
+  if (/^\d+$/.test(t)) {
+    const { results } = await env.DB.prepare("SELECT * FROM leads WHERE etapa = 'sin_contactar' ORDER BY puntaje DESC, nombre LIMIT ?").bind(Number(t)).all();
+    lista = results || [];
+  } else {
+    for (const slug of t.split(/[\s,]+/).filter(Boolean)) { const l = await leadPorSlug(env, slug); if (l) lista.push(l); }
+  }
+  for (const l of lista) if (l.etapa === "sin_contactar") await cambiarEtapa(env, l, "contactado", { contactado_at: ahora() });
+  return lista.length ? `Marqué ${lista.length} como contactados: ${lista.map((l) => l.slug).join(", ")}. Los recontactos te aparecen en la lista de las 9.` : 'No encontré a quién marcar. Escribí "envie 10" o "envie slug1 slug2".';
+}
+
+export async function avisarIvan(env, texto, opciones = {}) {
   await evento(env, null, "aviso", texto);
   if (!env.IVAN_PHONE) return;
+  // De noche no se le escribe a Iván salvo que sea urgente: queda para la lista de las 9.
+  if (!opciones.urgente && !enHorario()) {
+    const prev = await getEstado(env, "avisos_pendientes", "");
+    await setEstado(env, "avisos_pendientes", `${prev ? prev + "\n" : ""}- ${texto}`.slice(-3500));
+    return;
+  }
   const linea = lineaPorDefecto(env);
   const ultimo = Number(await getEstado(env, "ivan_ultimo_in", 0));
   try {

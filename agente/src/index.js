@@ -1,7 +1,7 @@
 // Agente de setteo de CAI Launch: escucha las 2 líneas de WhatsApp, responde a los leads,
 // sigue el embudo y le reporta a Iván por WhatsApp y en /panel.
-import { leerWebhook } from "./whatsapp.js";
-import { procesar, avisarIvan } from "./agente.js";
+import { leerWebhook, leerManychat, lineas } from "./whatsapp.js";
+import { procesar, avisarIvan, responder } from "./agente.js";
 import { cargarLeads } from "./db.js";
 import { cron, embudo } from "./reportes.js";
 import { autorizado, login, pantallaLogin, panel, panelLead } from "./panel.js";
@@ -40,6 +40,21 @@ export default {
       return new Response("ok");
     }
 
+    // ManyChat: la automatización "Respuesta por defecto" de WhatsApp hace una Solicitud externa a
+    // /manychat/<WEBHOOK_CLAVE>/<línea> con el contacto y su último mensaje. Se contesta al instante
+    // (ManyChat espera 10 segundos como mucho) y la respuesta sale después por la API de ManyChat.
+    const mc = ruta.match(/^\/manychat\/([^/]+)\/([a-z0-9_-]+)$/i);
+    if (mc && req.method === "POST") {
+      if (mc[1] !== env.WEBHOOK_CLAVE) return new Response("No encontrado", { status: 404 });
+      if (lineas(env)[mc[2]]?.proveedor !== "manychat") return json({ error: "línea" }, 400);
+      let body;
+      try { body = await req.json(); } catch { return json({ error: "json" }, 400); }
+      const ev = leerManychat(body, mc[2]);
+      if (!ev) return json({ error: "faltan subscriber_id o telefono" }, 400);
+      ctx.waitUntil(procesar(env, ev).catch((e) => console.error(e)));
+      return json({ ok: true });
+    }
+
     if (ruta === "/api/leads" && req.method === "POST") {
       if (!conToken(req, env)) return json({ error: "token" }, 401);
       const lista = await req.json();
@@ -62,6 +77,6 @@ export default {
   },
 
   async scheduled(evento, env, ctx) {
-    ctx.waitUntil(cron(env, (texto) => avisarIvan(env, texto)));
+    ctx.waitUntil(cron(env, (texto) => avisarIvan(env, texto), Date.now(), responder));
   },
 };

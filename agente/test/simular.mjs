@@ -5,7 +5,7 @@ import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import worker from "../src/index.js";
 import { cron } from "../src/reportes.js";
-import { avisarIvan } from "../src/agente.js";
+import { avisarIvan, responder } from "../src/agente.js";
 import { tarjeta, sistema } from "../src/prompt.js";
 
 // --- D1 sobre SQLite ---
@@ -25,11 +25,22 @@ const DB = {
   },
 };
 
+// --- Reloj fijo: miércoles a las 10 de Buenos Aires, avanza 1 segundo por consulta ---
+const BASE = Date.parse("2026-12-23T13:00:00Z");
+let reloj = BASE;
+Date.now = () => (reloj += 1000);
+const irA = (ms) => { reloj = ms; };
+
 // --- WhatsApp simulado ---
 const enviados = [];
 globalThis.fetch = async (url, opt) => {
   const b = JSON.parse(opt.body);
   if (b.status === "read") return new Response("{}", { status: 200 });
+  if (String(url).includes("api.manychat.com")) {
+    const ruta = String(url).split("/fb")[1];
+    enviados.push({ url: String(url), to: "mc:" + b.subscriber_id, tipo: ruta, texto: b.data?.content?.messages?.[0]?.text || b.field_value || b.flow_ns || "" });
+    return new Response(JSON.stringify({ status: "success" }), { status: 200 });
+  }
   enviados.push({ url: String(url), to: b.to, tipo: b.type, texto: b.text?.body || `[plantilla ${b.template?.name}] ${b.template?.components?.[0]?.parameters?.[0]?.text || ""}` });
   return new Response(JSON.stringify({ messages: [{ id: "wamid.out" + enviados.length }] }), { status: 200 });
 };
@@ -50,8 +61,8 @@ const claude = async (body) => {
 const IVAN = "5491100000001";
 const env = {
   DB, __claude: claude, ESPERA_MS: "30", ENTRE_MENSAJES_MS: "0",
-  LINEAS: JSON.stringify({ "111": { nombre: "Línea A", proveedor: "meta", secreto: "WA_A" }, "222": { nombre: "Línea B", proveedor: "360dialog", secreto: "WA_B" } }),
-  WA_A: "x", WA_B: "y", IVAN_PHONE: IVAN, WEBHOOK_CLAVE: "secreta", VERIFY_TOKEN: "vt", AGENTE_TOKEN: "tok", PANEL_CLAVE: "clave-panel",
+  LINEAS: JSON.stringify({ "111": { nombre: "Línea A", proveedor: "meta", secreto: "WA_A" }, "222": { nombre: "Línea B", proveedor: "360dialog", secreto: "WA_B" }, "mc": { nombre: "Línea ManyChat", proveedor: "manychat", secreto: "MC_TOKEN", flujo_aviso: "content20261223" } }),
+  WA_A: "x", WA_B: "y", MC_TOKEN: "m", IVAN_PHONE: IVAN, WEBHOOK_CLAVE: "secreta", VERIFY_TOKEN: "vt", AGENTE_TOKEN: "tok", PANEL_CLAVE: "clave-panel",
   PLANTILLA_AVISO: "aviso_agente", PANEL_URL: "https://x/panel",
 };
 const pendientes = [];
@@ -201,6 +212,61 @@ assert.equal(enviados.length, e14); ok("el cron no repite empujón ni lista");
   assert.ok(p.includes("Embudo") && p.includes("Centro Odontológico")); ok("panel con clave → embudo y conversaciones");
   const pl = await (await worker.fetch(new Request("https://agente/panel/lead/chudnovsky", { headers: { Cookie: cookie } }), env, ctx)).text();
   assert.ok(pl.includes("Conversación") && pl.includes("avancemos")); ok("panel de un lead → conversación completa");
+}
+
+// 15. ManyChat: la Solicitud externa entra, se contesta 200 al instante y la respuesta sale por la API de ManyChat
+const M = leads.find((x) => x.slug === "picasso");
+const mcPost = async (cuerpo, clave = "secreta", linea = "mc") => {
+  const r = await worker.fetch(new Request(`https://agente/manychat/${clave}/${linea}`, { method: "POST", body: JSON.stringify(cuerpo) }), env, ctx);
+  await esperar();
+  return r;
+};
+{
+  irA(BASE + 3600e3);
+  assert.equal((await mcPost({}, "otra")).status, 404); ok("ManyChat con clave equivocada → 404");
+  assert.equal((await mcPost({ subscriber_id: 1 })).status, 400); ok("ManyChat sin teléfono → 400");
+  const e = enviados.length;
+  const r = await mcPost({ id: 987654, whatsapp_phone: "+" + M.whatsapp, first_name: "Picasso", last_input_text: "Hola, ¿cuánto sale?" });
+  assert.equal(r.status, 200);
+  const salida = enviados.slice(e);
+  assert.ok(salida.length === 2 && salida.every((x) => x.to === "mc:987654" && x.tipo === "/sending/sendContent")); ok("ManyChat (datos completos del contacto) → responde por sendContent al id del contacto");
+  assert.equal(lead("picasso").etapa, "oferta"); ok("la conversación de ManyChat sigue el mismo embudo");
+}
+
+// 16. Fuera de horario: a las 23:30 no responde; a las 9:05 el cron contesta con saludo de buen día
+{
+  irA(Date.parse("2026-12-24T02:30:00Z")); // 23:30 de Buenos Aires
+  const e = enviados.length, l0 = llamadasClaude.length;
+  await mcPost({ subscriber_id: "987654", telefono: M.whatsapp, texto: "Dale, avancemos" });
+  assert.equal(llamadasClaude.length, l0); assert.equal(enviados.length, e); ok("23:30 → no responde ni llama a Claude");
+  await entrante(IVAN, "hola"); // de noche Iván igual puede usar comandos
+  irA(Date.parse("2026-12-24T12:05:00Z")); // 9:05
+  sql.prepare("DELETE FROM estado WHERE k IN ('lista_fecha','reporte_fecha')").run();
+  const e2 = enviados.length;
+  await cron(env, (t) => avisarIvan(env, t), Date.now(), responder);
+  const nuevos = enviados.slice(e2);
+  assert.ok(nuevos.some((x) => x.to === "mc:987654" && x.texto.includes("seña"))); ok("9:05 → el cron le responde lo que escribió de noche");
+  assert.ok(llamadasClaude.at(-1).messages[0].content.includes("fuera de horario")); ok("el modelo sabe que respondió a la mañana (saludo de buen día)");
+  assert.equal(lead("picasso").etapa, "listo"); ok("lead de la noche → listo y aviso urgente");
+  const l1 = llamadasClaude.length;
+  await cron(env, (t) => avisarIvan(env, t), Date.now() + 15 * 60e3, responder);
+  assert.equal(llamadasClaude.length, l1); ok("el cron no vuelve a responder lo ya atendido");
+}
+
+// 17. Aviso no urgente de noche → queda para las 9; comando envie
+{
+  irA(Date.parse("2026-12-25T03:00:00Z")); // 00:00
+  const e = enviados.length;
+  await avisarIvan(env, "Prueba de aviso nocturno");
+  assert.equal(enviados.length, e); ok("aviso no urgente de noche → no despierta a Iván");
+  irA(Date.parse("2026-12-25T12:01:00Z"));
+  sql.prepare("DELETE FROM estado WHERE k IN ('lista_fecha')").run();
+  const e2 = enviados.length;
+  await cron(env, (t) => avisarIvan(env, t), Date.now(), responder);
+  assert.ok(enviados.slice(e2).some((x) => x.to === IVAN && x.texto.includes("Mientras dormías") && x.texto.includes("Prueba de aviso nocturno"))); ok("a las 9 le llega con la lista del día");
+  const e3 = enviados.length;
+  await entrante(IVAN, "envie 5");
+  assert.ok(enviados.slice(e3).some((x) => x.texto.includes("Marqué 5 como contactados"))); ok('comando "envie 5" → 5 contactados por puntaje');
 }
 
 const uso = sql.prepare("SELECT SUM(llamadas) n, SUM(usd) usd FROM uso").get();

@@ -1,4 +1,4 @@
-import { RECONTACTO_DIAS, EMPUJON_HORAS, HORA_LISTA_MANANA, HORA_REPORTE_NOCHE, ETAPAS } from "./config.js";
+import { RECONTACTO_DIAS, EMPUJON_HORAS, HORA_LISTA_MANANA, HORA_REPORTE_NOCHE, ETAPAS, HORARIO } from "./config.js";
 import { ahora, getEstado, setEstado, actualizar, cambiarEtapa, guardarMensaje, evento, historial } from "./db.js";
 import { enviarTexto, linkWa } from "./whatsapp.js";
 import { partes, hoy, dias, HORA, cuando } from "./tiempo.js";
@@ -99,6 +99,7 @@ export const ayuda = () => [
   "Comandos:",
   "estado → reporte del día y embudo",
   "hoy → a quién recontactar hoy",
+  "envie 10 → marca como contactados los 10 primeros de la lista (o envie slug1 slug2)",
   "lead <slug> → cómo va un lead",
   "tomo <slug> → lo llevás vos; suelto <slug> → vuelve el agente",
   "pagado <slug> · publicada <slug> · perdido <slug>",
@@ -115,8 +116,20 @@ const EMPUJON = {
 
 // Corre cada 15 minutos.
 // avisarIvan(texto): función que le manda un aviso a Iván.
-export async function cron(env, avisarIvan, ms = ahora()) {
+export async function cron(env, avisarIvan, ms = ahora(), responder = null) {
   const { fecha, hora } = partes(ms);
+
+  // 0. Lo que escribieron fuera de horario (o quedó sin responder por un error): se contesta apenas abre,
+  //    mientras la ventana gratis de 24 h sigue abierta. Solo mensajes de hace más de 2 minutos, para no pisar al webhook.
+  if (responder && hora >= HORARIO.desde && hora < HORARIO.hasta && (await getEstado(env, "pausa")) !== "1") {
+    const { results } = await env.DB.prepare(`SELECT * FROM leads WHERE etapa IN ('respondio','interesado','oferta','negociando')
+      AND ultimo_in IS NOT NULL AND ultimo_in > COALESCE(atendido_in, 0) AND (humano_hasta IS NULL OR humano_hasta < ?)
+      AND ? - ultimo_in BETWEEN ? AND ? AND linea IS NOT NULL ORDER BY ultimo_in LIMIT 20`).bind(ms, ms, 2 * 60e3, 23 * HORA).all();
+    for (const l of results || []) {
+      try { await responder(env, l, l.linea, { fueraDeHorario: !enHorarioEn(l.ultimo_in) }); }
+      catch (e) { await evento(env, l.clave, "error", String(e).slice(0, 300)); }
+    }
+  }
 
   // 1. Un único empujón dentro de la ventana gratis de 24 h, de 9 a 21.
   if (hora >= 9 && hora < 21) {
@@ -143,10 +156,14 @@ export async function cron(env, avisarIvan, ms = ahora()) {
   // 3. Lista de la mañana y reporte de la noche, una vez por día.
   if (hora >= HORA_LISTA_MANANA && (await getEstado(env, "lista_fecha")) !== fecha) {
     await setEstado(env, "lista_fecha", fecha);
-    await avisarIvan(await listaRecontactos(env, ms));
+    const noche = await getEstado(env, "avisos_pendientes", "");
+    if (noche) await setEstado(env, "avisos_pendientes", "");
+    await avisarIvan(`${noche ? `Mientras dormías:\n${noche}\n\n` : ""}${await listaRecontactos(env, ms)}`);
   }
   if (hora >= HORA_REPORTE_NOCHE && (await getEstado(env, "reporte_fecha")) !== fecha) {
     await setEstado(env, "reporte_fecha", fecha);
     await avisarIvan(await reporteDia(env, fecha));
   }
 }
+
+function enHorarioEn(ms) { const h = partes(ms).hora; return h >= HORARIO.desde && h < HORARIO.hasta; }

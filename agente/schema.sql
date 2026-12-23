@@ -17,6 +17,7 @@ CREATE TABLE IF NOT EXISTS leads (
   notas TEXT, resumen TEXT,
   contactado_at INTEGER, ultimo_in INTEGER, ultimo_out INTEGER, empujon_at INTEGER,
   humano_hasta INTEGER, volver_a TEXT, vista_bajada INTEGER DEFAULT 0,
+  atendido_in INTEGER,             -- último mensaje entrante que el agente ya procesó
   actualizado INTEGER
 );
 
